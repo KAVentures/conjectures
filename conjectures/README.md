@@ -17,5 +17,6 @@
 | [Seggelin five-rotation prime conjecture (2003 entry)](seggelin-rotation-primes/) | Sharp decimal upper bound of four iterations; universal upper bound in even bases | candidate-date-unverified | [Paper](seggelin-rotation-primes/paper/paper.md) · [Sources](seggelin-rotation-primes/SOURCES.md) |
 | [Hegarty–Larsson greedy difference permutations, Conjecture 6.4 (2006)](hegarty-larsson-6-4/) | Full three-parameter bounded-error proof and counting discrepancy | candidate | [Paper](hegarty-larsson-6-4/paper/paper.md) · [Sources](hegarty-larsson-6-4/SOURCES.md) |
 | [Cloitre polynomial-form divisor mean conjectures (2002 entries)](cloitre-polynomial-divisors/) | Both log-log mean conjectures disproved; convergent mean and limiting distribution for every fixed degree | candidate-date-unverified | [Paper](cloitre-polynomial-divisors/paper/paper.md) · [Sources](cloitre-polynomial-divisors/SOURCES.md) |
+| [Cloitre prime-counting limit (A072923, 2002 entry)](cloitre-prime-counting-limit/) | Exact linear limit, corrected numerical constant and uniform output distribution | candidate-date-unverified | [Paper](cloitre-prime-counting-limit/paper/paper.md) · [Sources](cloitre-prime-counting-limit/SOURCES.md) |
 
 [Status policy](../STATUS.md) · [Novelty audit](../NOVELTY.md)

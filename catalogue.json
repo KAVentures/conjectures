@@ -331,6 +331,28 @@
       "expected": "conjectures/cloitre-polynomial-divisors/expected.txt",
       "runtime": "node",
       "evidence_category": "candidate-date-unverified"
+    },
+    {
+      "id": "cloitre-prime-counting-limit",
+      "subject": "Cloitre prime-counting limit (A072923, 2002 entry)",
+      "documented_year": 2002,
+      "date_evidence": "OEIS A072923 created August 11 2002; conjecture comment date not verified",
+      "original_statement": "Linear asymptotic with suggested constant 0.47...",
+      "source": "https://oeis.org/A072923",
+      "credit": "Benoît Cloitre (conjecture); Rosser and Schoenfeld (explicit prime-counting bounds)",
+      "result": "Explicit limiting series, certified 0.46064 < C < 0.46173, uniform output distribution",
+      "mathematical_status": "complete_candidate",
+      "open_status": "comment_date_unverified",
+      "priority": "unconfirmed",
+      "priority_note": "No earlier exact resolution found in bounded searches; comment age not established.",
+      "human_review": "pending",
+      "ai_assisted": true,
+      "formal_verification": false,
+      "path": "conjectures/cloitre-prime-counting-limit",
+      "checker": "conjectures/cloitre-prime-counting-limit/verify.cjs",
+      "expected": "conjectures/cloitre-prime-counting-limit/expected.txt",
+      "runtime": "node",
+      "evidence_category": "candidate-date-unverified"
     }
   ],
   "audit_date": "2026-11-27",

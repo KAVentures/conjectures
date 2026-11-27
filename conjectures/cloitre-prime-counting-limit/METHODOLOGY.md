@@ -1,0 +1,5 @@
+# Methodology and contributions
+
+The human requester directed the investigation of older non-Graffiti conjectures and authorized upload. ChatGPT GPT-6.2 generated the distribution proof, prime-tail bounds and computational enclosure in the conversation of 2026-11-27. The mathematical argument and interval calculation were reviewed in preparing this package. The prior Rosser–Schoenfeld inequalities are explicitly credited.
+
+For this upload a fresh deterministic BigInt interval verifier was written and its function body executed. Every numerical endpoint is outward-rounded using integer arithmetic, and the final decimal inequalities are checked exactly. The prime sieve is deterministic. The test verifies the explicit finite calculation and analytic-tail constants, not the universal distribution theorem (which has a separate analytical proof). The Node subprocess wrapper and full repository CI were not independently executed during this upload. No formal proof assistant or independent human reviewer was used. Human authorship remains pending. Publication priority and the conjecture-comment date are unconfirmed.

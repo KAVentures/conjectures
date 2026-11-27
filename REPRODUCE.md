@@ -79,3 +79,7 @@ Run `node conjectures/hegarty-larsson-6-4/verify.cjs` or the combined verifier. 
 ## Cloitre polynomial-divisor means
 
 Run `node conjectures/cloitre-polynomial-divisors/verify.cjs` or the combined verifier. Exact function body executed: `PASS modular roots and 10000-term lower-rounded sums (d2=2.801406414442, d3=2.198335015052); direct totals N=600 (d2:1597, d3:1288, d4:1083, d5:1018); 2586 off-diagonal pairs in 2555 dyadic quotient groups`. Constants are finite lower approximations, not certified infinite-tail estimates. The universal results are analytic, not inferred from finite experiments.
+
+## Cloitre prime-counting limit
+
+Run `node conjectures/cloitre-prime-counting-limit/verify.cjs` or the combined verifier. Exact BigInt interval function body executed: `PASS Q=100000; primes=9592; 0.4571623253779 < partial sum < 0.4571623253781; 0.0034853 < tail < 0.0045591; 0.46064 < C < 0.46173`. The analytical distribution theorem and tail proof are in the manuscript. No floating-point logarithms are used in the certificate.

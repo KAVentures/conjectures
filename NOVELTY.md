@@ -98,3 +98,7 @@ The following supersedes earlier intake descriptions for Turau and Tang–Liu–
 ## Cloitre polynomial-divisor means — 2026-11-27
 
 [Source audit](conjectures/cloitre-polynomial-divisors/SOURCES.md). Both primary statements checked directly; entries date to 2002 but exact comment dates unverified. Rational spacing yields a general mean and level-set density theorem. Ordinary polynomial divisor sums are distinct; no exact earlier proof was located in bounded searches. Classified candidate-date-unverified, not certified novelty.
+
+## Cloitre prime-counting limit (A072923, 2002 entry) — 2026-11-27
+
+[Source audit](conjectures/cloitre-prime-counting-limit/SOURCES.md). Linear asymptotic proved with an explicit prime series and rigorous interval excluding a decimal beginning 0.47; a uniform distribution theorem is also proved. Rosser–Schoenfeld's prior explicit bounds credited. OEIS entry creation date is verified but conjecture-comment age is not. Classified candidate-date-unverified; priority unconfirmed. Not counted as a verified 20-year-old resolution.
