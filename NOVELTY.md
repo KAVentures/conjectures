@@ -66,3 +66,7 @@ The following supersedes earlier intake descriptions for Turau and Tang–Liu–
 - [Turau flooding](historical/turau-flooding/): an archived local draft bears the date 27 August 2026. On 27 November 2026 the search located an AI Proof Watch report crediting Jaime Nistal's project with the same numerical witness and a matching family scope, registered 26 November 2026. The original discovery date of that project is not separately established. Neither private draft dating nor report registration establishes comparative priority. This entry is intentionally excluded from the novelty count.
 - [Finite Zarankiewicz results](historical/README.md): the public preprint and separate certificate repository already exist. These results are not a general conjecture resolution. The later claimed z(13,19;3,3)=120 has not been re-audited here.
 
+
+## Cloitre largest-prime-factor recurrence — 2026-11-27
+
+[Source audit](conjectures/cloitre-prime-factor/SOURCES.md). Dated 2003 conjecture verified. Prime-seed formulas and prime-gap characterization already recorded in 2008 and 2022. The universal logarithmic assertion is already refutable using the seed-2 formula and Westzynthius's theorem. The candidate contribution is the all-seed stabilization proof, including composite seeds, and the resulting stronger conclusions. Classified prior-related; no first-resolution claim.

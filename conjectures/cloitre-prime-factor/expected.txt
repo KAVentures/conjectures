@@ -1,0 +1,1 @@
+PASS 9999 seeds, 99990 stable transitions, 103554 total transitions, max transient 4, 1024 direct block checks (seeds 2..100)

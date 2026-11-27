@@ -47,3 +47,7 @@ The harmonious verifier checks the concrete witness and obstruction arithmetic; 
 For the recovered positive p-energy verifier, install dependencies in an isolated environment and use the command in its [package](historical/positive-p-energy/). Its floating-point checks are supplementary to the exact certificate and analytic proof. No claims are made here about re-execution of that historical script.
 
 Do not use Python's -O flag, which disables assertions. Compare results with package expected outputs. No network is needed for the standard-library scripts.
+
+## Cloitre recurrence addition
+
+Run `node conjectures/cloitre-prime-factor/verify.cjs` or the combined verifier. The function body was executed during the upload; recorded output: `PASS 9999 seeds, 99990 stable transitions, 103554 total transitions, max transient 4, 1024 direct block checks (seeds 2..100)`. It checks exact integer transitions for 9,999 seeds and independently checks literal recurrence blocks for seeds 2–100. The analytic stabilization theorem is not inferred from finite experiments. Combined CI status is separate.

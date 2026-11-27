@@ -9,5 +9,6 @@
 | [Structure of Quet’s greedy coprimality triangle](quet-triangle/) | Four claims proved; fourth proved for p≥5 with literal exceptions p=2,3 | candidate | [Paper](quet-triangle/paper/paper.md) · [Sources](quet-triangle/SOURCES.md) |
 | [Two-term logarithmic growth of OEIS A085765](stephan-growth/) | Proof and sharper logarithmic asymptotic | candidate-date-unverified | [Paper](stephan-growth/paper/paper.md) · [Sources](stephan-growth/SOURCES.md) |
 | [Many irreducible partitions into five squares or triangular numbers](irreducible-partitions/) | Both limits proved with Ω(n^(3/2)) distinct five-part partitions | candidate-date-unverified | [Paper](irreducible-partitions/paper/paper.md) · [Sources](irreducible-partitions/SOURCES.md) |
+| [Cloitre largest-prime-factor recurrence: arbitrary-seed stabilization](cloitre-prime-factor/) | General stabilization for all seeds; logarithmic error false for every seed; infinitely many prime hits | candidate-prior-related | [Paper](cloitre-prime-factor/paper/paper.md) · [Sources](cloitre-prime-factor/SOURCES.md) |
 
 [Status policy](../STATUS.md) · [Novelty audit](../NOVELTY.md)

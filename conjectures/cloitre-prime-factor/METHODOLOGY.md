@@ -1,0 +1,3 @@
+# Methodology and contribution disclosure
+
+The human maintainer requested an old non-Graffiti conjecture, a full solution and repository upload with honest attribution. ChatGPT (GPT-6.2) selected the problem, developed and internally re-read the stabilization argument, checked the primary OEIS entries and prior contributions, and generated and executed the finite checker function body. No independent human derivation, review, formal proof kernel verification or separate conjecture-harness execution is claimed. The checker uses safe integer arithmetic and trial division; its bounded direct recurrence check is independent of the block prediction. No finite data are needed for the analytic proof. No priority claim or approved human author designation is made.

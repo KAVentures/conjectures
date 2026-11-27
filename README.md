@@ -2,7 +2,7 @@
 
 A research archive for non-Graffiti conjectures. Inspired by the structure and evidence policy of [Graffiti.pc](https://github.com/KAVentures/Graffiti.pc.c179), but kept separate.
 
-**Seven research packages; zero independently certified first resolutions.** One existing package has a checked 2026 primary-source open marker; two additional candidate packages have dated source statements, two are prior-related classical-method notes and two have unverified conjecture-comment dates. None is a peer-reviewed publication. These categories do not prove novelty or independently certify correctness.
+**Eight research packages; zero independently certified first resolutions.** One existing package has a checked 2026 primary-source open marker; two additional candidate packages have dated source statements, three are prior-related notes and two have unverified conjecture-comment dates. None is a peer-reviewed publication. These categories do not prove novelty or independently certify correctness.
 
 [Status policy](STATUS.md) · [Novelty audit and intake log](NOVELTY.md) · [Reproduction guide](REPRODUCE.md) · [Subject index](conjectures/README.md) · [Machine-readable catalogue](catalogue.json)
 
@@ -15,6 +15,7 @@ A research archive for non-Graffiti conjectures. Inspired by the structure and e
 | [Structure of Quet’s greedy coprimality triangle](conjectures/quet-triangle/) | Four claims proved; fourth proved for p≥5 with literal exceptions p=2,3 | candidate | [Paper](conjectures/quet-triangle/paper/paper.md) · [Sources](conjectures/quet-triangle/SOURCES.md) |
 | [Two-term logarithmic growth of OEIS A085765](conjectures/stephan-growth/) | Proof and sharper logarithmic asymptotic | candidate-date-unverified | [Paper](conjectures/stephan-growth/paper/paper.md) · [Sources](conjectures/stephan-growth/SOURCES.md) |
 | [Many irreducible partitions into five squares or triangular numbers](conjectures/irreducible-partitions/) | Both limits proved with Ω(n^(3/2)) distinct five-part partitions | candidate-date-unverified | [Paper](conjectures/irreducible-partitions/paper/paper.md) · [Sources](conjectures/irreducible-partitions/SOURCES.md) |
+| [Cloitre largest-prime-factor recurrence: arbitrary-seed stabilization](conjectures/cloitre-prime-factor/) | General stabilization for all seeds; logarithmic error false for every seed; infinitely many prime hits | candidate-prior-related | [Paper](conjectures/cloitre-prime-factor/paper/paper.md) · [Sources](conjectures/cloitre-prime-factor/SOURCES.md) |
 
 ## Research integrity
 
@@ -30,4 +31,4 @@ Each package preserves the statement, full draft proof, source and credit audit,
 | Zarankiewicz finite slices | Earlier preprint and separate certificate repository; not the general conjecture | [Bibliographic index](historical/README.md) |
 
 
-Earlier works are excluded from the seven-package count and from any first-resolution claims.
+Earlier works are excluded from the eight-package count and from any first-resolution claims.

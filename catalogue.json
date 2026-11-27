@@ -150,6 +150,28 @@
       "expected": "conjectures/irreducible-partitions/expected.txt",
       "runtime": "node",
       "evidence_category": "candidate-date-unverified"
+    },
+    {
+      "id": "cloitre-prime-factor",
+      "subject": "Cloitre largest-prime-factor recurrence: arbitrary-seed stabilization",
+      "documented_year": 2003,
+      "date_evidence": "OEIS A076973 comment explicitly dated June 4, 2003; A083370 and A083371 directly checked",
+      "original_statement": "Cloitre’s two assertions for arbitrary initial integer m≥2",
+      "source": "https://oeis.org/A076973",
+      "credit": "Amarnath Murthy; Benoit Cloitre; Max Alekseyev (2008 seed 2); Don Reble (2022 prime seeds); Westzynthius (1931)",
+      "result": "General stabilization for all seeds; logarithmic error false for every seed; infinitely many prime hits",
+      "mathematical_status": "complete_candidate",
+      "open_status": "prior_related_priority_unresolved",
+      "priority": "unconfirmed",
+      "priority_note": "Prime-seed formula and gap characterization are known; candidate contribution limited to universal stabilization and full-seed consequences.",
+      "human_review": "pending",
+      "ai_assisted": true,
+      "formal_verification": false,
+      "path": "conjectures/cloitre-prime-factor",
+      "checker": "conjectures/cloitre-prime-factor/verify.cjs",
+      "expected": "conjectures/cloitre-prime-factor/expected.txt",
+      "runtime": "node",
+      "evidence_category": "candidate-prior-related"
     }
   ],
   "audit_date": "2026-11-27",
