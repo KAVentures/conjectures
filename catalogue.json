@@ -3,7 +3,6 @@
   "entries": [
     {
       "id": "harmonious-sequential",
-      "subject": "graph labeling / additive combinatorics",
       "documented_year": 1988,
       "result": "counterexample",
       "mathematical_status": "complete_candidate",
@@ -14,6 +13,39 @@
       "path": "conjectures/harmonious-sequential",
       "vertices": 5250,
       "edges": 10100
+    },
+    {
+      "id": "positive-p-energy",
+      "documented_year": 2025,
+      "result": "counterexample_family",
+      "mathematical_status": "earlier_preprint_claim",
+      "priority": "not_reaudited",
+      "path": "historical/positive-p-energy",
+      "arxiv": "2609.13476"
+    },
+    {
+      "id": "domination-edge-domination",
+      "documented_year": 2019,
+      "result": "counterexample",
+      "mathematical_status": "earlier_preprint_claim_exact_audit_replayed",
+      "priority": "not_reaudited",
+      "path": "historical/domination-edge-domination",
+      "arxiv": "2609.10783"
+    },
+    {
+      "id": "turau-flooding",
+      "documented_year": 2020,
+      "result": "counterexample_family",
+      "mathematical_status": "historical_reconstructed_proof",
+      "priority": "overlapping_public_result",
+      "path": "historical/turau-flooding"
+    },
+    {
+      "id": "zarankiewicz-finite-slices",
+      "mathematical_status": "earlier_finite_results_not_general_solution",
+      "priority": "not_reaudited",
+      "arxiv": "2608.08154",
+      "path": "historical/README.md"
     }
   ]
 }

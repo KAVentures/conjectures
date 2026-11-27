@@ -1,0 +1,2 @@
+clause subsets=1048576 residual=5931 min residual total=16
+gamma=16, gamma_e=15
