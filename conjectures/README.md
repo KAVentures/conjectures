@@ -13,5 +13,6 @@
 | [Lee–Tong–Seah total-graph statements (1999)](lee-tong-seah-total-graphs/) | Pendant-cycle obstruction; historical interpretation unresolved | conditional-source-interpretation | [Paper](lee-tong-seah-total-graphs/paper/paper.md) · [Sources](lee-tong-seah-total-graphs/SOURCES.md) |
 | [Riskin–Weidman odd-copy edge-gracefulness (2006)](riskin-weidman/) | Constructive proof without coprimality or striation restrictions | candidate-primary-open-marker | [Paper](riskin-weidman/paper/paper.md) · [Sources](riskin-weidman/SOURCES.md) |
 | [Cloitre balanced distinct prime factors modulo four (2003)](cloitre-balanced-prime-factors/) | Disproof of linear growth; exact counting asymptotic and uniform absolute local limit | candidate-prior-related | [Paper](cloitre-balanced-prime-factors/paper/paper.md) · [Sources](cloitre-balanced-prime-factors/SOURCES.md) |
+| [Cloitre higher-order Conway power law (2004)](cloitre-conway-power-law/) | Disproof of every pure sublinear power law at fixed depth >=2 | candidate | [Paper](cloitre-conway-power-law/paper/paper.md) · [Sources](cloitre-conway-power-law/SOURCES.md) |
 
 [Status policy](../STATUS.md) · [Novelty audit](../NOVELTY.md)

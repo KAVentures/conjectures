@@ -82,3 +82,7 @@ The following supersedes earlier intake descriptions for Turau and Tang–Liu–
 ## Cloitre balanced prime-factor conjecture — 2026-11-27
 
 [Source audit](conjectures/cloitre-balanced-prime-factors/SOURCES.md). Dated 2003 conjecture; classical generalized Erdős–Kac already disproves its linear-growth assertion. The exact asymptotic and uniform absolute local limit are a direct application of uniform Selberg–Delange. Classified prior-related; no first-resolution or novel-theorem claim. The modern Selberg–Delange reference's proof and hypotheses were checked, including the apparent typographical error in its displayed remainder.
+
+## Cloitre higher-order Conway power law (2004) — 2026-11-27
+
+[Source audit](conjectures/cloitre-conway-power-law/SOURCES.md). OEIS A087817 contains Cloitre's explicitly dated 5 June 2004 conjecture. The proposed general disproof uses a descending-chain telescope to force incompatible exponent and leading-constant conditions. Bagula's recurrence and known higher-depth generalizations are credited. No earlier exact proof was located in bounded searches. Classified candidate; priority unconfirmed. The true growth rate and the existence of a logarithmic exponent limit are not resolved.

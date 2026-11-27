@@ -2,7 +2,7 @@
 
 A research archive for non-Graffiti conjectures. Inspired by the structure and evidence policy of [Graffiti.pc](https://github.com/KAVentures/Graffiti.pc.c179), but kept separate.
 
-**Eleven research packages (including one conditional source-interpretation note); zero independently certified first resolutions.** Two packages have a checked 2026 primary-source open marker; two additional candidate packages have dated source statements, four are prior-related notes and two have unverified conjecture-comment dates. None is a peer-reviewed publication. These categories do not prove novelty or independently certify correctness.
+**Twelve research packages (including one conditional source-interpretation note); zero independently certified first resolutions.** Two packages have a checked 2026 primary-source open marker; three additional candidate packages have dated source statements, four are prior-related notes and two have unverified conjecture-comment dates. None is a peer-reviewed publication. These categories do not prove novelty or independently certify correctness.
 
 [Status policy](STATUS.md) · [Novelty audit and intake log](NOVELTY.md) · [Reproduction guide](REPRODUCE.md) · [Subject index](conjectures/README.md) · [Machine-readable catalogue](catalogue.json)
 
@@ -19,6 +19,7 @@ A research archive for non-Graffiti conjectures. Inspired by the structure and e
 | [Lee–Tong–Seah total-graph statements (1999)](conjectures/lee-tong-seah-total-graphs/) | Pendant-cycle obstruction; historical interpretation unresolved | conditional-source-interpretation | [Paper](conjectures/lee-tong-seah-total-graphs/paper/paper.md) · [Sources](conjectures/lee-tong-seah-total-graphs/SOURCES.md) |
 | [Riskin–Weidman odd-copy edge-gracefulness (2006)](conjectures/riskin-weidman/) | Constructive proof without coprimality or striation restrictions | candidate-primary-open-marker | [Paper](conjectures/riskin-weidman/paper/paper.md) · [Sources](conjectures/riskin-weidman/SOURCES.md) |
 | [Cloitre balanced distinct prime factors modulo four (2003)](conjectures/cloitre-balanced-prime-factors/) | Disproof of linear growth; exact counting asymptotic and uniform absolute local limit | candidate-prior-related | [Paper](conjectures/cloitre-balanced-prime-factors/paper/paper.md) · [Sources](conjectures/cloitre-balanced-prime-factors/SOURCES.md) |
+| [Cloitre higher-order Conway power law (2004)](conjectures/cloitre-conway-power-law/) | Disproof of every pure sublinear power law at fixed depth >=2 | candidate | [Paper](conjectures/cloitre-conway-power-law/paper/paper.md) · [Sources](conjectures/cloitre-conway-power-law/SOURCES.md) |
 
 The conditional note is excluded from conjecture-resolution and novelty counts.
 
@@ -36,4 +37,4 @@ Each package preserves the statement, full draft proof, source and credit audit,
 | Zarankiewicz finite slices | Earlier preprint and separate certificate repository; not the general conjecture | [Bibliographic index](historical/README.md) |
 
 
-Earlier works are excluded from the eleven-package count and from any first-resolution claims.
+Earlier works are excluded from the twelve-package count and from any first-resolution claims.

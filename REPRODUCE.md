@@ -63,3 +63,7 @@ Run `node conjectures/riskin-weidman/verify.cjs` or the combined verifier. Deter
 ## Cloitre balanced prime factors
 
 Run `node conjectures/cloitre-balanced-prime-factors/verify.cjs` or the combined verifier. Exact function body executed: `PASS distinct-prime imbalance sieve through 1000000; trial-division agreement through 10000; B(x) 100:22, 1000:259, 10000:2623, 100000:25032, 1000000:242055`. The sieve counts distinct odd prime factors and is cross-checked against trial division. Finite counts do not prove the asymptotic or novelty; see the manuscript for the analytic argument.
+
+## Cloitre higher-order Conway power law
+
+Run `node conjectures/cloitre-conway-power-law/verify.cjs` or the combined verifier. The function body was executed during archive preparation; see [expected output](conjectures/cloitre-conway-power-law/expected.txt) for exact integer sample values and totals. Checks include four million generated terms, literal recurrence agreement, OEIS prefix and exact descending-chain telescopes. The universal theorem is analytical, not inferred from these checks.

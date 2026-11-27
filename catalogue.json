@@ -239,6 +239,28 @@
       "expected": "conjectures/cloitre-balanced-prime-factors/expected.txt",
       "runtime": "node",
       "evidence_category": "candidate-prior-related"
+    },
+    {
+      "id": "cloitre-conway-power-law",
+      "subject": "Cloitre higher-order Conway power law (2004)",
+      "documented_year": 2004,
+      "date_evidence": "OEIS A087817 comment explicitly dated June 5 2004; indexed entry text retrieved",
+      "original_statement": "a(n) asymptotic to n^c with c=0.677...",
+      "source": "https://oeis.org/A087817",
+      "credit": "Roger L. Bagula (recurrence); Benoît Cloitre (conjecture); OEIS contributors (higher depths and computations)",
+      "result": "Disproof of pure sublinear power asymptotics for all fixed depths >=2",
+      "mathematical_status": "complete_candidate",
+      "open_status": "dated_source_statement_checked",
+      "priority": "unconfirmed",
+      "priority_note": "No earlier exact impossibility proof found in bounded search; true growth and logarithmic exponent limit not determined.",
+      "human_review": "pending",
+      "ai_assisted": true,
+      "formal_verification": false,
+      "path": "conjectures/cloitre-conway-power-law",
+      "checker": "conjectures/cloitre-conway-power-law/verify.cjs",
+      "expected": "conjectures/cloitre-conway-power-law/expected.txt",
+      "runtime": "node",
+      "evidence_category": "candidate"
     }
   ],
   "audit_date": "2026-11-27",
