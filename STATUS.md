@@ -13,3 +13,5 @@ Do not count partial bounds, failed attempts, rediscoveries or unverified argume
 - `excluded`: known prior implication/enumeration or inadequate evidence for a new contribution. Tracked in NOVELTY.md only.
 
 No entry is a certified first resolution. Finite tests supplement the proofs; the Quet proof specifically requires its finite base and analytic induction. The six new packages are provisional; do not promote them based on green CI.
+
+- `conditional-source-interpretation`: complete theorem for explicitly stated definitions, but original conjecture scope or terminology not verified and source conflict unresolved. Excluded from conjecture-resolution, verified-open and novelty counts. A passing verifier does not resolve source interpretation.

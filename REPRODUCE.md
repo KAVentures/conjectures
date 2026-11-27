@@ -51,3 +51,7 @@ Do not use Python's -O flag, which disables assertions. Compare results with pac
 ## Cloitre recurrence addition
 
 Run `node conjectures/cloitre-prime-factor/verify.cjs` or the combined verifier. The function body was executed during the upload; recorded output: `PASS 9999 seeds, 99990 stable transitions, 103554 total transitions, max transient 4, 1024 direct block checks (seeds 2..100)`. It checks exact integer transitions for 9,999 seeds and independently checks literal recurrence blocks for seeds 2–100. The analytic stabilization theorem is not inferred from finite experiments. Combined CI status is separate.
+
+## Lee–Tong–Seah conditional note
+
+Run `node conjectures/lee-tong-seah-total-graphs/verify.cjs` or the combined verifier. Exact function body executed during preparation: `PASS 97 pendant-cycle orders for both graph operations; 98 cycle orders for source-consistency check`. The checker verifies graph construction and congruences, not the original authors' definitions or publication priority.

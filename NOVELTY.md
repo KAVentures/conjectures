@@ -70,3 +70,7 @@ The following supersedes earlier intake descriptions for Turau and Tang–Liu–
 ## Cloitre largest-prime-factor recurrence — 2026-11-27
 
 [Source audit](conjectures/cloitre-prime-factor/SOURCES.md). Dated 2003 conjecture verified. Prime-seed formulas and prime-gap characterization already recorded in 2008 and 2022. The universal logarithmic assertion is already refutable using the seed-2 formula and Westzynthius's theorem. The candidate contribution is the all-seed stabilization proof, including composite seeds, and the resulting stronger conclusions. Classified prior-related; no first-resolution claim.
+
+## Lee–Tong–Seah total-graph statements (1999) — 2026-11-27
+
+[Source audit](conjectures/lee-tong-seah-total-graphs/SOURCES.md). The theorem for explicit standard total and middle graphs is complete, but the original full article is unavailable and Gallian's reported cycle result conflicts with Lo's necessary condition for standard total graphs. Classified conditional-source-interpretation, not counted as a resolution. The classical necessary conditions predate the conjecture. No novelty or priority claim.

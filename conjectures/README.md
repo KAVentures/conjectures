@@ -11,4 +11,6 @@
 | [Many irreducible partitions into five squares or triangular numbers](irreducible-partitions/) | Both limits proved with Ω(n^(3/2)) distinct five-part partitions | candidate-date-unverified | [Paper](irreducible-partitions/paper/paper.md) · [Sources](irreducible-partitions/SOURCES.md) |
 | [Cloitre largest-prime-factor recurrence: arbitrary-seed stabilization](cloitre-prime-factor/) | General stabilization for all seeds; logarithmic error false for every seed; infinitely many prime hits | candidate-prior-related | [Paper](cloitre-prime-factor/paper/paper.md) · [Sources](cloitre-prime-factor/SOURCES.md) |
 
+| [Lee–Tong–Seah total-graph statements (1999)](lee-tong-seah-total-graphs/) | Pendant-cycle obstruction; historical interpretation unresolved | conditional-source-interpretation | [Paper](lee-tong-seah-total-graphs/paper/paper.md) · [Sources](lee-tong-seah-total-graphs/SOURCES.md) |
+
 [Status policy](../STATUS.md) · [Novelty audit](../NOVELTY.md)

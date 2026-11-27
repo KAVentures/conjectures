@@ -172,6 +172,28 @@
       "expected": "conjectures/cloitre-prime-factor/expected.txt",
       "runtime": "node",
       "evidence_category": "candidate-prior-related"
+    },
+    {
+      "id": "lee-tong-seah-total-graphs",
+      "subject": "Lee–Tong–Seah total-graph statements (1999)",
+      "documented_year": 1999,
+      "date_evidence": "bibliographic record and survey reports; original full text unavailable",
+      "original_statement": "Reported parity assertions, graph operation not verified",
+      "source": "https://www.combinatorics.org/ds6",
+      "credit": "Lee, Tong, Seah; S. P. Lo (1985); Lee, Seah, Tan (1992)",
+      "result": "Complete obstruction for explicitly defined total and middle graphs; historical claim conditional",
+      "mathematical_status": "complete_theorem_conditional_historical_identification",
+      "open_status": "source_interpretation_unresolved",
+      "priority": "unconfirmed",
+      "human_review": "pending",
+      "ai_assisted": true,
+      "formal_verification": false,
+      "path": "conjectures/lee-tong-seah-total-graphs",
+      "checker": "conjectures/lee-tong-seah-total-graphs/verify.cjs",
+      "expected": "conjectures/lee-tong-seah-total-graphs/expected.txt",
+      "runtime": "node",
+      "evidence_category": "conditional-source-interpretation",
+      "counts_as_resolution": false
     }
   ],
   "audit_date": "2026-11-27",
