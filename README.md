@@ -19,3 +19,15 @@ A research archive for non-Graffiti conjectures. Inspired by the structure and e
 ## Research integrity
 
 Each package preserves the statement, full draft proof, source and credit audit, AI methodology disclosure, executable finite checks and expected output. The binary-reciprocal manuscript explicitly credits Greg Kuperberg's 2010 probabilistic approach and distinguishes its rigorous completion from independent discovery. The original harmonious–sequential package and prior intake log are preserved. The six added manuscripts and checks were generated with ChatGPT (GPT-6.2) under human direction; human authorship and independent validation are pending. No formal certification or priority claim is made. Corrections and earlier references are welcome. Cite a specific package and commit, and cite the original conjecture and prior work. See the status and source audits before citing any result.
+
+## Earlier work (separate status)
+
+| Problem | Scope and status | Package |
+|---|---|---|
+| Positive p-energy edge-addition monotonicity | Earlier public preprint (2026); full claimed disproof of the high-exponent extension | [Archive and preprint](historical/positive-p-energy/) |
+| Domination versus edge domination of regular graphs | Earlier public preprint (2026); prior graph credited, ordinary domination computed exactly | [Archive and preprint](historical/domination-edge-domination/) |
+| Turau's flooding radius bound | Earlier private draft; matching public result located; priority unconfirmed | [Proof and verifier](historical/turau-flooding/) |
+| Zarankiewicz finite slices | Earlier preprint and separate certificate repository; not the general conjecture | [Bibliographic index](historical/README.md) |
+
+
+Earlier works are excluded from the seven-package count and from any first-resolution claims.

@@ -1,0 +1,4 @@
+# Historical package dependencies; original pinned versions not recovered.
+sympy
+numpy
+mpmath

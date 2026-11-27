@@ -1,0 +1,2 @@
+family sample: 25 instances passed
+24 vertices, radius=10, optimal flooding=3
