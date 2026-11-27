@@ -71,3 +71,7 @@ Run `node conjectures/cloitre-conway-power-law/verify.cjs` or the combined verif
 ## Seggelin rotation primes
 
 Run `node conjectures/seggelin-rotation-primes/verify.cjs` or the combined verifier. Exact function body executed: `PASS sharp decimal witness: 5 primes then composite; 250498 central digits in 499 even bases; 70000 exact rotation states`. Trial division certifies the five primes in the known sharpness example; the finite carry and rotation tests supplement the analytic proof, not replace it.
+
+## Hegarty–Larsson Conjecture 6.4
+
+Run `node conjectures/hegarty-larsson-6-4/verify.cjs` or the combined verifier. Function body executed: `PASS 512 parameter triples; 5120000 permutation values; 102400 literal greedy comparisons; maximum observed branch-floor error 7`. Exact finite comparisons are supplementary to the analytical theorem; the observed maximum is not a universal bound.

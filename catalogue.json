@@ -283,6 +283,28 @@
       "expected": "conjectures/seggelin-rotation-primes/expected.txt",
       "runtime": "node",
       "evidence_category": "candidate-date-unverified"
+    },
+    {
+      "id": "hegarty-larsson-6-4",
+      "subject": "Hegarty–Larsson greedy difference permutations, Conjecture 6.4 (2006)",
+      "documented_year": 2006,
+      "date_evidence": "INTEGERS 6 A03, published February 13 2006; original p. 24 visually checked",
+      "original_statement": "Conjecture 6.4, full three-parameter bounded distance from two linear branches",
+      "source": "https://math.colgate.edu/~integers/g3/g3.pdf",
+      "credit": "Peter Hegarty and Urban Larsson (statement, monotonicity, asymptotic slopes and normalized-density fixed point); Fraenkel and Peled (prior two-parameter approximate linearity)",
+      "result": "Bounded errors on both branches and upper-branch counting discrepancy",
+      "mathematical_status": "complete_candidate",
+      "open_status": "dated_source_statement_checked",
+      "priority": "unconfirmed",
+      "priority_note": "No earlier full three-parameter proof identified in bounded searches; k=1 and other special cases prior; no current authoritative open marker.",
+      "human_review": "pending",
+      "ai_assisted": true,
+      "formal_verification": false,
+      "path": "conjectures/hegarty-larsson-6-4",
+      "checker": "conjectures/hegarty-larsson-6-4/verify.cjs",
+      "expected": "conjectures/hegarty-larsson-6-4/expected.txt",
+      "runtime": "node",
+      "evidence_category": "candidate"
     }
   ],
   "audit_date": "2026-11-27",

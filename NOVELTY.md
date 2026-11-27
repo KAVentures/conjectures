@@ -90,3 +90,7 @@ The following supersedes earlier intake descriptions for Turau and Tang–Liu–
 ## Seggelin rotation primes — 2026-11-27
 
 [Source audit](conjectures/seggelin-rotation-primes/SOURCES.md). Indexed A086004 and OEIS Wiki confirm the five-rotation conjecture. The entry dates to 2003, but exact comment date is unverified. Mathar's even-length factorization and Wu's four-rotation examples are prior work. A 2023 account refers to a six-iteration obstruction in A261458 comments, which were inaccessible. The decimal carry argument and even-base bound are candidate results, not certified first proofs.
+
+## Hegarty–Larsson Conjecture 6.4 (2006) — 2026-11-27
+
+[Source audit](conjectures/hegarty-larsson-6-4/SOURCES.md). Original p. 24 visually checked; candidate proof refines the authors' normalized-density fixed point into a bounded unnormalized counting-error contraction using uniform branch gaps. The k=1 two-parameter case and earlier special cases are credited. No full prior proof located in bounded searches; recent authoritative open marker not located. Classified candidate; priority unconfirmed.

@@ -1,0 +1,1 @@
+PASS 512 parameter triples; 5120000 permutation values; 102400 literal greedy comparisons; maximum observed branch-floor error 7
