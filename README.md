@@ -1,19 +1,21 @@
 # Conjectures — AI-assisted mathematical research
 
-Research archive for non-Graffiti conjectures. Inspired by the structure and evidence policy of [Graffiti.pc](https://github.com/KAVentures/Graffiti.pc.c179), but kept separate.
+A research archive for non-Graffiti conjectures. Inspired by the structure and evidence policy of [Graffiti.pc](https://github.com/KAVentures/Graffiti.pc.c179), but kept separate.
 
-**1 complete candidate resolution with primary-source open-status evidence; 0 independently certified first resolutions.** All manuscripts are drafts for human and referee review.
+**Seven research packages; zero independently certified first resolutions.** One existing package has a checked 2026 primary-source open marker; two additional candidate packages have dated source statements, two are prior-related classical-method notes and two have unverified conjecture-comment dates. None is a peer-reviewed publication. These categories do not prove novelty or independently certify correctness.
 
-| Problem | Result | Open-status evidence | Package |
+[Status policy](STATUS.md) · [Novelty audit and intake log](NOVELTY.md) · [Reproduction guide](REPRODUCE.md) · [Subject index](conjectures/README.md) · [Machine-readable catalogue](catalogue.json)
+
+| Problem | Result | Evidence category | Materials |
 |---|---|---|---|
-| Harmonious versus sequential graph labeling (documented 1988) | Explicit connected 5,250-vertex, 10,100-edge counterexample | Original 1988 paper and DS6 (2026), §4.1, visually checked | [Overview](conjectures/harmonious-sequential/) · [Proof](conjectures/harmonious-sequential/paper/paper.md) · [Sources](conjectures/harmonious-sequential/SOURCES.md) |
+| [graph labeling / additive combinatorics](conjectures/harmonious-sequential/) | counterexample | candidate-primary-open-marker | [Paper](conjectures/harmonious-sequential/paper/paper.md) · [Sources](conjectures/harmonious-sequential/SOURCES.md) |
+| [Sparse binary power series with normal reciprocals](conjectures/binary-reciprocals/) | Disproof; stronger normality and equidistribution theorem | candidate | [Paper](conjectures/binary-reciprocals/paper/paper.md) · [Sources](conjectures/binary-reciprocals/SOURCES.md) |
+| [An admissible family refuting Cooper’s uniform power-sum bound](conjectures/cooper-power-sums/) | Disproof with linear lower bound for permutation exponents | candidate-prior-related | [Paper](conjectures/cooper-power-sums/paper/paper.md) · [Sources](conjectures/cooper-power-sums/SOURCES.md) |
+| [Square-root lower bounds for arithmetic permutation discrepancy](conjectures/cooper-discrepancy/) | Uniform exponentiation lower bound; worst-case inversion lower bound | candidate-prior-related | [Paper](conjectures/cooper-discrepancy/paper/paper.md) · [Sources](conjectures/cooper-discrepancy/SOURCES.md) |
+| [Structure of Quet’s greedy coprimality triangle](conjectures/quet-triangle/) | Four claims proved; fourth proved for p≥5 with literal exceptions p=2,3 | candidate | [Paper](conjectures/quet-triangle/paper/paper.md) · [Sources](conjectures/quet-triangle/SOURCES.md) |
+| [Two-term logarithmic growth of OEIS A085765](conjectures/stephan-growth/) | Proof and sharper logarithmic asymptotic | candidate-date-unverified | [Paper](conjectures/stephan-growth/paper/paper.md) · [Sources](conjectures/stephan-growth/SOURCES.md) |
+| [Many irreducible partitions into five squares or triangular numbers](conjectures/irreducible-partitions/) | Both limits proved with Ω(n^(3/2)) distinct five-part partitions | candidate-date-unverified | [Paper](conjectures/irreducible-partitions/paper/paper.md) · [Sources](conjectures/irreducible-partitions/SOURCES.md) |
 
-## Start here
+## Research integrity
 
-- [Status and evidence policy](STATUS.md)
-- [Novelty audit and intake log](NOVELTY.md)
-- [Reproduce the results](REPRODUCE.md)
-- [Subject index](conjectures/README.md)
-- [Machine-readable catalogue](catalogue.json)
-
-Each package preserves the statement, full proof, source and credit audit, AI methodology disclosure, executable exact checks and expected output. New packages are admitted only with a complete argument and a defensible novelty audit; older unverified leads are tracked separately, not counted as solutions. Corrections and earlier references are welcome. Cite a specific package and commit rather than asserting certified priority.
+Each package preserves the statement, full draft proof, source and credit audit, AI methodology disclosure, executable finite checks and expected output. The binary-reciprocal manuscript explicitly credits Greg Kuperberg's 2010 probabilistic approach and distinguishes its rigorous completion from independent discovery. The original harmonious–sequential package and prior intake log are preserved. The six added manuscripts and checks were generated with ChatGPT (GPT-6.2) under human direction; human authorship and independent validation are pending. No formal certification or priority claim is made. Corrections and earlier references are welcome. Cite a specific package and commit, and cite the original conjecture and prior work. See the status and source audits before citing any result.

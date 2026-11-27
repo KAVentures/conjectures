@@ -1,0 +1,3 @@
+# Methodology and contribution disclosure
+
+Human direction: the repository maintainer requested old overlooked non-Graffiti conjectures, full solutions, source checking, reproducibility and honest credit. ChatGPT (GPT-6.2) selected the specific target, drafted and re-read the proof, searched the public literature and generated the finite checker. No independent human derivation, review, formal verification or separate harness run is claimed. See [source audit](SOURCES.md) for prior contributions and limitations, [manuscript](paper/paper.md) for the actual argument and [expected output](expected.txt) for the executed finite function's result. The finite checker is not a priority certificate.

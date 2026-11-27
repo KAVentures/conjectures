@@ -1,5 +1,13 @@
 # Subject index
 
-## Graph labeling / additive combinatorics
+| Problem | Result | Evidence category | Materials |
+|---|---|---|---|
+| [graph labeling / additive combinatorics](harmonious-sequential/) | counterexample | candidate-primary-open-marker | [Paper](harmonious-sequential/paper/paper.md) · [Sources](harmonious-sequential/SOURCES.md) |
+| [Sparse binary power series with normal reciprocals](binary-reciprocals/) | Disproof; stronger normality and equidistribution theorem | candidate | [Paper](binary-reciprocals/paper/paper.md) · [Sources](binary-reciprocals/SOURCES.md) |
+| [An admissible family refuting Cooper’s uniform power-sum bound](cooper-power-sums/) | Disproof with linear lower bound for permutation exponents | candidate-prior-related | [Paper](cooper-power-sums/paper/paper.md) · [Sources](cooper-power-sums/SOURCES.md) |
+| [Square-root lower bounds for arithmetic permutation discrepancy](cooper-discrepancy/) | Uniform exponentiation lower bound; worst-case inversion lower bound | candidate-prior-related | [Paper](cooper-discrepancy/paper/paper.md) · [Sources](cooper-discrepancy/SOURCES.md) |
+| [Structure of Quet’s greedy coprimality triangle](quet-triangle/) | Four claims proved; fourth proved for p≥5 with literal exceptions p=2,3 | candidate | [Paper](quet-triangle/paper/paper.md) · [Sources](quet-triangle/SOURCES.md) |
+| [Two-term logarithmic growth of OEIS A085765](stephan-growth/) | Proof and sharper logarithmic asymptotic | candidate-date-unverified | [Paper](stephan-growth/paper/paper.md) · [Sources](stephan-growth/SOURCES.md) |
+| [Many irreducible partitions into five squares or triangular numbers](irreducible-partitions/) | Both limits proved with Ω(n^(3/2)) distinct five-part partitions | candidate-date-unverified | [Paper](irreducible-partitions/paper/paper.md) · [Sources](irreducible-partitions/SOURCES.md) |
 
-- [Harmonious versus sequential (1988)](harmonious-sequential/) — candidate disproof, primary-source open marker.
+[Status policy](../STATUS.md) · [Novelty audit](../NOVELTY.md)

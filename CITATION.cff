@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Cite the specific draft manuscript and commit; credit original conjecture authors and prior work. No first-resolution certification."
+title: "Conjectures: AI-assisted mathematical research drafts"
+type: software
+authors:
+  - name: "KAVentures (repository maintainer)"
+repository-code: "https://github.com/KAVentures/conjectures"
+abstract: "Human-directed, ChatGPT-generated candidate proofs and exact finite checkers; independent review and priority pending."

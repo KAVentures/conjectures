@@ -14,3 +14,42 @@
 - Zarankiewicz z(13,19;3,3): finite-parameter result, not a resolution of the general problem; verify certificate and prior tables before any separate research-note entry.
 
 This intake is based on retrieved prior conversation records, not an exhaustive audit of every past chat. No claim of novelty is made for withheld entries. Graffiti results remain in their separate archive.
+
+---
+
+## Additional intake: current conversation, 2026-11-27
+
+This is a bounded literature/source audit, not a certificate of first discovery. Source pages may be stale. The research packages are candidates only; none is represented as independently confirmed novel. Searches in public web indexes do not replace MathSciNet, zbMATH, citation chaining or consultation with specialists.
+
+## Sparse binary power series with normal reciprocals
+
+Prior probabilistic proposal known; exact rigorous completion not found in bounded search. dated arXiv original, page 4 visually inspected. [Detailed audit](conjectures/binary-reciprocals/SOURCES.md).
+
+## An admissible family refuting Cooper’s uniform power-sum bound
+
+Author already discusses a negative uniform-bound result; specific admissible example not located in bounded search. arXiv v2 page 12 visually inspected; first submission 2003; journal version 2005. [Detailed audit](conjectures/cooper-power-sums/SOURCES.md).
+
+## Square-root lower bounds for arithmetic permutation discrepancy
+
+Classical machinery and substantial related discrepancy literature; exact priority uncertain. arXiv v2 pages 9–10 visually inspected; first submission 2003; journal 2005. [Detailed audit](conjectures/cooper-discrepancy/SOURCES.md).
+
+## Structure of Quet’s greedy coprimality triangle
+
+No earlier exact resolution located; direct OEIS page access and full revision history unavailable. dated Sloane comment retrieved through indexed OEIS text; direct page access blocked. [Detailed audit](conjectures/quet-triangle/SOURCES.md).
+
+## Two-term logarithmic growth of OEIS A085765
+
+Classical asymptotics transferred through a coefficientwise sandwich; priority uncertain. entry creation date only; conjecture comment revision date not retrieved. [Detailed audit](conjectures/stephan-growth/SOURCES.md).
+
+## Many irreducible partitions into five squares or triangular numbers
+
+No earlier exact proof located in bounded searches; comment age and priority not certified. both entry creation dates; conjecture comment revision dates not retrieved. [Detailed audit](conjectures/irreducible-partitions/SOURCES.md).
+
+## Excluded from the upload of research proofs
+
+- **Adin–Brenti–Roichman, Conjectures 5.1–5.3 (2005),** https://arxiv.org/abs/math/0508362. The Gaussian product is a parabolic Weyl-group quotient rank polynomial. Poincaré duality and hard Lefschetz give symmetry and unimodality by the classical argument of Richard P. Stanley, *Weyl Groups, the Hard Lefschetz Theorem, and the Sperner Property* (1980). Earlier theorem predates the conjecture; no credible new theorem claimed.
+- **Burstein inflation conjectures (2005),** Elder–Vatter conference problems, https://arxiv.org/abs/math/0505504. The reversal examples at length seven use pre-existing length-five Wilf enumeration data (Stankova-Frenkel and West, 2001; later studies). No new mathematical priority claimed. Not uploaded as novel results.
+
+## Scope
+
+The additional six entries cover the candidate results from the current conversation only; the previous intake above is retained. No Graffiti entries or unrelated earlier chats were imported. The second binary normality theorem credits the 2010 proposal and is not a separate 20-year-old conjecture. The two classical discrepancy optimality remarks are counted as one package, not two certified new conjectures. The small-prime exceptions in Quet's fourth claim are not advertised as breakthroughs.
