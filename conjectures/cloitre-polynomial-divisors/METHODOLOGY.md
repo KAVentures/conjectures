@@ -1,0 +1,3 @@
+# Methodology and contribution disclosure
+
+The human maintainer requested a full resolution of an overlooked old non-Graffiti conjecture and upload. ChatGPT (GPT-6.2) selected the statements, drafted and internally re-read the analytic proof, checked primary sources, and generated and executed the deterministic checker function body. The earlier conversational partial sums were recalculated with explicit downward rounding. No separate conjecture harness, formal proof kernel, independent human derivation, approved human authorship, peer review or certified priority is claimed. Finite tests corroborate the proof and compute partial sums, not establish the universal limit. The age of the entries is known but the exact comment dates remain unverified.

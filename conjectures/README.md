@@ -16,5 +16,6 @@
 | [Cloitre higher-order Conway power law (2004)](cloitre-conway-power-law/) | Disproof of every pure sublinear power law at fixed depth >=2 | candidate | [Paper](cloitre-conway-power-law/paper/paper.md) · [Sources](cloitre-conway-power-law/SOURCES.md) |
 | [Seggelin five-rotation prime conjecture (2003 entry)](seggelin-rotation-primes/) | Sharp decimal upper bound of four iterations; universal upper bound in even bases | candidate-date-unverified | [Paper](seggelin-rotation-primes/paper/paper.md) · [Sources](seggelin-rotation-primes/SOURCES.md) |
 | [Hegarty–Larsson greedy difference permutations, Conjecture 6.4 (2006)](hegarty-larsson-6-4/) | Full three-parameter bounded-error proof and counting discrepancy | candidate | [Paper](hegarty-larsson-6-4/paper/paper.md) · [Sources](hegarty-larsson-6-4/SOURCES.md) |
+| [Cloitre polynomial-form divisor mean conjectures (2002 entries)](cloitre-polynomial-divisors/) | Both log-log mean conjectures disproved; convergent mean and limiting distribution for every fixed degree | candidate-date-unverified | [Paper](cloitre-polynomial-divisors/paper/paper.md) · [Sources](cloitre-polynomial-divisors/SOURCES.md) |
 
 [Status policy](../STATUS.md) · [Novelty audit](../NOVELTY.md)

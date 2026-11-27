@@ -305,6 +305,32 @@
       "expected": "conjectures/hegarty-larsson-6-4/expected.txt",
       "runtime": "node",
       "evidence_category": "candidate"
+    },
+    {
+      "id": "cloitre-polynomial-divisors",
+      "subject": "Cloitre polynomial-form divisor mean conjectures (2002 entries)",
+      "documented_year": 2002,
+      "date_evidence": "Primary OEIS A066743 and A069929 checked; entry dates January 16 and May 5 2002; exact conjecture-comment dates not recovered",
+      "original_statement": "Mean of a_2(n) and a_3(n) asymptotic to positive constants times log log N",
+      "source": "https://oeis.org/A066743",
+      "additional_sources": [
+        "https://oeis.org/A069929",
+        "https://oeis.org/A066755"
+      ],
+      "credit": "Benoit Cloitre; Amiram Eldar (later related density suggestion); classical CRT and unit-group structure",
+      "result": "Both log-log mean conjectures disproved; convergent mean and limiting distribution for every fixed degree",
+      "mathematical_status": "complete_candidate",
+      "open_status": "comment_date_unverified",
+      "priority": "unconfirmed",
+      "priority_note": "No earlier exact resolution located in bounded searches; original entries date to 2002 but comment dates and priority unverified.",
+      "human_review": "pending",
+      "ai_assisted": true,
+      "formal_verification": false,
+      "path": "conjectures/cloitre-polynomial-divisors",
+      "checker": "conjectures/cloitre-polynomial-divisors/verify.cjs",
+      "expected": "conjectures/cloitre-polynomial-divisors/expected.txt",
+      "runtime": "node",
+      "evidence_category": "candidate-date-unverified"
     }
   ],
   "audit_date": "2026-11-27",

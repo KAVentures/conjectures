@@ -75,3 +75,7 @@ Run `node conjectures/seggelin-rotation-primes/verify.cjs` or the combined verif
 ## Hegarty–Larsson Conjecture 6.4
 
 Run `node conjectures/hegarty-larsson-6-4/verify.cjs` or the combined verifier. Function body executed: `PASS 512 parameter triples; 5120000 permutation values; 102400 literal greedy comparisons; maximum observed branch-floor error 7`. Exact finite comparisons are supplementary to the analytical theorem; the observed maximum is not a universal bound.
+
+## Cloitre polynomial-divisor means
+
+Run `node conjectures/cloitre-polynomial-divisors/verify.cjs` or the combined verifier. Exact function body executed: `PASS modular roots and 10000-term lower-rounded sums (d2=2.801406414442, d3=2.198335015052); direct totals N=600 (d2:1597, d3:1288, d4:1083, d5:1018); 2586 off-diagonal pairs in 2555 dyadic quotient groups`. Constants are finite lower approximations, not certified infinite-tail estimates. The universal results are analytic, not inferred from finite experiments.

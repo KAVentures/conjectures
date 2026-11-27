@@ -94,3 +94,7 @@ The following supersedes earlier intake descriptions for Turau and Tang–Liu–
 ## Hegarty–Larsson Conjecture 6.4 (2006) — 2026-11-27
 
 [Source audit](conjectures/hegarty-larsson-6-4/SOURCES.md). Original p. 24 visually checked; candidate proof refines the authors' normalized-density fixed point into a bounded unnormalized counting-error contraction using uniform branch gaps. The k=1 two-parameter case and earlier special cases are credited. No full prior proof located in bounded searches; recent authoritative open marker not located. Classified candidate; priority unconfirmed.
+
+## Cloitre polynomial-divisor means — 2026-11-27
+
+[Source audit](conjectures/cloitre-polynomial-divisors/SOURCES.md). Both primary statements checked directly; entries date to 2002 but exact comment dates unverified. Rational spacing yields a general mean and level-set density theorem. Ordinary polynomial divisor sums are distinct; no exact earlier proof was located in bounded searches. Classified candidate-date-unverified, not certified novelty.
