@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": "harmonious-sequential",
+      "subject": "graph labeling / additive combinatorics",
+      "documented_year": 1988,
+      "result": "counterexample",
+      "mathematical_status": "complete_candidate",
+      "open_status": "primary_source_page_checked_2026",
+      "priority": "unconfirmed",
+      "human_review": "pending",
+      "ai_assisted": true,
+      "path": "conjectures/harmonious-sequential",
+      "vertices": 5250,
+      "edges": 10100
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+vertices=5250 edges=10100 residues=10100
+short_difference_lower=342378 upper=277695
+PASS: explicit certificate and obstruction arithmetic

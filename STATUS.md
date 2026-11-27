@@ -1,0 +1,5 @@
+# Status and evidence policy
+
+Separate three axes: (1) mathematical completeness, (2) evidence of open status at discovery, (3) publication priority. A complete candidate has a self-contained proof or exact counterexample reviewed internally, not independent referee validation. A primary-source open marker is evidence that a problem was considered unresolved, not proof of novelty. A bounded search cannot establish absence of earlier proofs. Independent certification requires independent expert review and a documented priority assessment. No package is automatically promoted by green CI.
+
+Do not count partial bounds, failed attempts, rediscoveries or unverified arguments as new conjecture resolutions. Corrections must be visible and versioned; do not silently erase prior errors. Distinguish original contributions from existing methods and disclose the model, human role, actual computations and limitations. Do not claim authorship without human approval. Include exact reproducibility commands and distinguish executed checks from proposed checks.
