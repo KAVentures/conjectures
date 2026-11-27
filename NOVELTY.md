@@ -74,3 +74,7 @@ The following supersedes earlier intake descriptions for Turau and Tang–Liu–
 ## Lee–Tong–Seah total-graph statements (1999) — 2026-11-27
 
 [Source audit](conjectures/lee-tong-seah-total-graphs/SOURCES.md). The theorem for explicit standard total and middle graphs is complete, but the original full article is unavailable and Gallian's reported cycle result conflicts with Lo's necessary condition for standard total graphs. Classified conditional-source-interpretation, not counted as a resolution. The classical necessary conditions predate the conjecture. No novelty or priority claim.
+
+## Riskin–Weidman odd-copy edge-gracefulness (2006) — 2026-11-27
+
+[Source audit](conjectures/riskin-weidman/SOURCES.md). Original Conjecture 1 on p. 5 and Gallian DS6 (November 2026), p. 313, visually checked. The candidate proof uses consecutive blocks per edge, removing both earlier restrictions. Riskin and Weidman's Theorem 3 already uses signed factor shifts, and Lemma 2 already proves the converse; both credited. No earlier unrestricted proof was located in bounded searches. Classified candidate-primary-open-marker; publication priority unconfirmed.

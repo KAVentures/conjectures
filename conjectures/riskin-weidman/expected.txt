@@ -1,0 +1,1 @@
+PASS 96 base labelings; 672 odd-copy constructions; 212 outside gcd(r,kp)=1; 74 supplied non-striated labelings; 6 disconnected bases; 384 even-copy obstructions

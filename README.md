@@ -2,7 +2,7 @@
 
 A research archive for non-Graffiti conjectures. Inspired by the structure and evidence policy of [Graffiti.pc](https://github.com/KAVentures/Graffiti.pc.c179), but kept separate.
 
-**Nine research packages (including one conditional source-interpretation note); zero independently certified first resolutions.** One existing package has a checked 2026 primary-source open marker; two additional candidate packages have dated source statements, three are prior-related notes and two have unverified conjecture-comment dates. None is a peer-reviewed publication. These categories do not prove novelty or independently certify correctness.
+**Ten research packages (including one conditional source-interpretation note); zero independently certified first resolutions.** Two packages have a checked 2026 primary-source open marker; two additional candidate packages have dated source statements, three are prior-related notes and two have unverified conjecture-comment dates. None is a peer-reviewed publication. These categories do not prove novelty or independently certify correctness.
 
 [Status policy](STATUS.md) · [Novelty audit and intake log](NOVELTY.md) · [Reproduction guide](REPRODUCE.md) · [Subject index](conjectures/README.md) · [Machine-readable catalogue](catalogue.json)
 
@@ -16,14 +16,14 @@ A research archive for non-Graffiti conjectures. Inspired by the structure and e
 | [Two-term logarithmic growth of OEIS A085765](conjectures/stephan-growth/) | Proof and sharper logarithmic asymptotic | candidate-date-unverified | [Paper](conjectures/stephan-growth/paper/paper.md) · [Sources](conjectures/stephan-growth/SOURCES.md) |
 | [Many irreducible partitions into five squares or triangular numbers](conjectures/irreducible-partitions/) | Both limits proved with Ω(n^(3/2)) distinct five-part partitions | candidate-date-unverified | [Paper](conjectures/irreducible-partitions/paper/paper.md) · [Sources](conjectures/irreducible-partitions/SOURCES.md) |
 | [Cloitre largest-prime-factor recurrence: arbitrary-seed stabilization](conjectures/cloitre-prime-factor/) | General stabilization for all seeds; logarithmic error false for every seed; infinitely many prime hits | candidate-prior-related | [Paper](conjectures/cloitre-prime-factor/paper/paper.md) · [Sources](conjectures/cloitre-prime-factor/SOURCES.md) |
-
 | [Lee–Tong–Seah total-graph statements (1999)](conjectures/lee-tong-seah-total-graphs/) | Pendant-cycle obstruction; historical interpretation unresolved | conditional-source-interpretation | [Paper](conjectures/lee-tong-seah-total-graphs/paper/paper.md) · [Sources](conjectures/lee-tong-seah-total-graphs/SOURCES.md) |
+| [Riskin–Weidman odd-copy edge-gracefulness (2006)](conjectures/riskin-weidman/) | Constructive proof without coprimality or striation restrictions | candidate-primary-open-marker | [Paper](conjectures/riskin-weidman/paper/paper.md) · [Sources](conjectures/riskin-weidman/SOURCES.md) |
 
 The conditional note is excluded from conjecture-resolution and novelty counts.
 
 ## Research integrity
 
-Each package preserves the statement, full draft proof, source and credit audit, AI methodology disclosure, executable finite checks and expected output. The binary-reciprocal manuscript explicitly credits Greg Kuperberg's 2010 probabilistic approach and distinguishes its rigorous completion from independent discovery. The original harmonious–sequential package and prior intake log are preserved. The six added manuscripts and checks were generated with ChatGPT (GPT-6.2) under human direction; human authorship and independent validation are pending. No formal certification or priority claim is made. Corrections and earlier references are welcome. Cite a specific package and commit, and cite the original conjecture and prior work. See the status and source audits before citing any result.
+Each package preserves the statement, full draft proof, source and credit audit, AI methodology disclosure, executable finite checks and expected output. The binary-reciprocal manuscript explicitly credits Greg Kuperberg's 2010 probabilistic approach and distinguishes its rigorous completion from independent discovery. The original harmonious–sequential package and prior intake log are preserved. The new draft manuscripts and checks were generated with ChatGPT (GPT-6.2) under human direction; human authorship and independent validation are pending. No formal certification or priority claim is made. Corrections and earlier references are welcome. Cite a specific package and commit, and cite the original conjecture and prior work. See the status and source audits before citing any result.
 
 ## Earlier work (separate status)
 
@@ -35,4 +35,4 @@ Each package preserves the statement, full draft proof, source and credit audit,
 | Zarankiewicz finite slices | Earlier preprint and separate certificate repository; not the general conjecture | [Bibliographic index](historical/README.md) |
 
 
-Earlier works are excluded from the nine-package count and from any first-resolution claims.
+Earlier works are excluded from the ten-package count and from any first-resolution claims.

@@ -55,3 +55,7 @@ Run `node conjectures/cloitre-prime-factor/verify.cjs` or the combined verifier.
 ## Lee–Tong–Seah conditional note
 
 Run `node conjectures/lee-tong-seah-total-graphs/verify.cjs` or the combined verifier. Exact function body executed during preparation: `PASS 97 pendant-cycle orders for both graph operations; 98 cycle orders for source-consistency check`. The checker verifies graph construction and congruences, not the original authors' definitions or publication priority.
+
+## Riskin–Weidman odd-copy construction
+
+Run `node conjectures/riskin-weidman/verify.cjs` or the combined verifier. Deterministic exact test body executed: `PASS 96 base labelings; 672 odd-copy constructions; 212 outside gcd(r,kp)=1; 74 supplied non-striated labelings; 6 disconnected bases; 384 even-copy obstructions`. Non-striation refers to the tested labeling and factorization, not proof that no striation exists. The earlier conversational random test data were not recovered. The written proof supplies the universal conclusion.
