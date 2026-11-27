@@ -59,3 +59,7 @@ Run `node conjectures/lee-tong-seah-total-graphs/verify.cjs` or the combined ver
 ## Riskin–Weidman odd-copy construction
 
 Run `node conjectures/riskin-weidman/verify.cjs` or the combined verifier. Deterministic exact test body executed: `PASS 96 base labelings; 672 odd-copy constructions; 212 outside gcd(r,kp)=1; 74 supplied non-striated labelings; 6 disconnected bases; 384 even-copy obstructions`. Non-striation refers to the tested labeling and factorization, not proof that no striation exists. The earlier conversational random test data were not recovered. The written proof supplies the universal conclusion.
+
+## Cloitre balanced prime factors
+
+Run `node conjectures/cloitre-balanced-prime-factors/verify.cjs` or the combined verifier. Exact function body executed: `PASS distinct-prime imbalance sieve through 1000000; trial-division agreement through 10000; B(x) 100:22, 1000:259, 10000:2623, 100000:25032, 1000000:242055`. The sieve counts distinct odd prime factors and is cross-checked against trial division. Finite counts do not prove the asymptotic or novelty; see the manuscript for the analytic argument.

@@ -1,0 +1,8 @@
+# Source and novelty audit — 2026-11-27
+
+- Primary OEIS entry https://oeis.org/A078613 and internal format https://oeis.org/A078613/internal: indexed text checked during upload, showing the distinct-prime definition and dated Cloitre comment (Jan 6 2003). Reinhard Zumkeller credited as sequence author from earlier source check.
+- Generalized Erdős–Kac theorem already gives qualitative zero density. No priority claim is made for this implication.
+- B. Chang and G. Martin, https://arxiv.org/abs/1908.00035, Appendix A: Definition A.4 on PDF page 17, Definition A.6 on page 18, Theorem A.13 on page 23 and proof conclusion on page 24 visually checked. Complex coefficient theorem used with majorant zeta; the nonnegative-only Corollary A.14 does not directly apply. The displayed A.13 remainder has an apparent extra x; the final display of the proof explicitly provides the decaying remainder used in the manuscript. Classical Tenenbaum treatment also credited.
+- Modern related literature: Granville and Koukoulopoulos, Beyond the LSD method for the partial sums of multiplicative functions, https://pmc.ncbi.nlm.nih.gov/articles/PMC6555439/; general distribution results for additive functions, https://doi.org/10.1007/s00591-020-00287-z. These are contextual leads, not evidence of novelty.
+
+Bounded search by OEIS identifier, conjecture wording, generalized Erdős–Kac, local limits and Selberg–Delange. No comprehensive citation database audit or independent review. The strong result should be treated as an explicit classical-method application rather than a certified new mathematical theorem.

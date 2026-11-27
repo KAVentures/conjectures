@@ -78,3 +78,7 @@ The following supersedes earlier intake descriptions for Turau and Tang–Liu–
 ## Riskin–Weidman odd-copy edge-gracefulness (2006) — 2026-11-27
 
 [Source audit](conjectures/riskin-weidman/SOURCES.md). Original Conjecture 1 on p. 5 and Gallian DS6 (November 2026), p. 313, visually checked. The candidate proof uses consecutive blocks per edge, removing both earlier restrictions. Riskin and Weidman's Theorem 3 already uses signed factor shifts, and Lemma 2 already proves the converse; both credited. No earlier unrestricted proof was located in bounded searches. Classified candidate-primary-open-marker; publication priority unconfirmed.
+
+## Cloitre balanced prime-factor conjecture — 2026-11-27
+
+[Source audit](conjectures/cloitre-balanced-prime-factors/SOURCES.md). Dated 2003 conjecture; classical generalized Erdős–Kac already disproves its linear-growth assertion. The exact asymptotic and uniform absolute local limit are a direct application of uniform Selberg–Delange. Classified prior-related; no first-resolution or novel-theorem claim. The modern Selberg–Delange reference's proof and hypotheses were checked, including the apparent typographical error in its displayed remainder.

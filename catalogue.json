@@ -217,6 +217,28 @@
       "expected": "conjectures/riskin-weidman/expected.txt",
       "runtime": "node",
       "evidence_category": "candidate-primary-open-marker"
+    },
+    {
+      "id": "cloitre-balanced-prime-factors",
+      "subject": "Cloitre balanced distinct prime factors modulo four (2003)",
+      "documented_year": 2003,
+      "date_evidence": "OEIS A078613 indexed entry and internal format explicitly date comment January 6, 2003",
+      "original_statement": "a(k) asymptotic to c k with c around four",
+      "source": "https://oeis.org/A078613",
+      "credit": "Reinhard Zumkeller; Benoit Cloitre; Erdős–Kac; Selberg–Delange; Tenenbaum; Chang–Martin",
+      "result": "Disproof of linear growth; exact counting asymptotic and uniform absolute local limit",
+      "mathematical_status": "complete_candidate",
+      "open_status": "prior_related_priority_unresolved",
+      "priority": "unconfirmed",
+      "priority_note": "Qualitative disproof follows from classical generalized Erdős–Kac; stronger asymptotic follows from standard Selberg–Delange machinery. No first-resolution claim.",
+      "human_review": "pending",
+      "ai_assisted": true,
+      "formal_verification": false,
+      "path": "conjectures/cloitre-balanced-prime-factors",
+      "checker": "conjectures/cloitre-balanced-prime-factors/verify.cjs",
+      "expected": "conjectures/cloitre-balanced-prime-factors/expected.txt",
+      "runtime": "node",
+      "evidence_category": "candidate-prior-related"
     }
   ],
   "audit_date": "2026-11-27",

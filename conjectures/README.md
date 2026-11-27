@@ -12,5 +12,6 @@
 | [Cloitre largest-prime-factor recurrence: arbitrary-seed stabilization](cloitre-prime-factor/) | General stabilization for all seeds; logarithmic error false for every seed; infinitely many prime hits | candidate-prior-related | [Paper](cloitre-prime-factor/paper/paper.md) · [Sources](cloitre-prime-factor/SOURCES.md) |
 | [Lee–Tong–Seah total-graph statements (1999)](lee-tong-seah-total-graphs/) | Pendant-cycle obstruction; historical interpretation unresolved | conditional-source-interpretation | [Paper](lee-tong-seah-total-graphs/paper/paper.md) · [Sources](lee-tong-seah-total-graphs/SOURCES.md) |
 | [Riskin–Weidman odd-copy edge-gracefulness (2006)](riskin-weidman/) | Constructive proof without coprimality or striation restrictions | candidate-primary-open-marker | [Paper](riskin-weidman/paper/paper.md) · [Sources](riskin-weidman/SOURCES.md) |
+| [Cloitre balanced distinct prime factors modulo four (2003)](cloitre-balanced-prime-factors/) | Disproof of linear growth; exact counting asymptotic and uniform absolute local limit | candidate-prior-related | [Paper](cloitre-balanced-prime-factors/paper/paper.md) · [Sources](cloitre-balanced-prime-factors/SOURCES.md) |
 
 [Status policy](../STATUS.md) · [Novelty audit](../NOVELTY.md)

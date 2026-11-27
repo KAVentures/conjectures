@@ -1,0 +1,3 @@
+# Methodology and contribution disclosure
+
+The human maintainer requested an old overlooked non-Graffiti conjecture and full solution, then requested this upload. ChatGPT (GPT-6.2) selected the target, drafted and internally re-read the analytic argument, checked OEIS and the cited Selberg–Delange theorem including its proof conclusion, and generated and executed the finite checker function body. No human derivation, approved human authorship, peer review, formal proof-kernel verification, separate harness execution, or certified novelty is claimed. The exact checker is supplementary only. Established analytic methods and prior contributions are explicitly credited.
