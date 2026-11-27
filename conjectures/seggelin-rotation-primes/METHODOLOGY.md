@@ -1,0 +1,3 @@
+# Methodology and contribution disclosure
+
+The human maintainer requested a complete solution to an overlooked old non-Graffiti conjecture and upload. ChatGPT (GPT-6.2) selected the problem, developed and internally re-read the parity/carry proof, checked indexed sources, and generated and executed the finite checker function body. The decimal witness and even-length factorization are credited as prior work. No human derivation, approved human authorship, peer review, formal proof-kernel verification, separate harness execution, or certified novelty is claimed. The exact conjecture-comment date and A261458 comments could not be verified. The analytic proof is independent of the finite tests; the sharpness claim uses the explicit trial-division certificate.

@@ -67,3 +67,7 @@ Run `node conjectures/cloitre-balanced-prime-factors/verify.cjs` or the combined
 ## Cloitre higher-order Conway power law
 
 Run `node conjectures/cloitre-conway-power-law/verify.cjs` or the combined verifier. The function body was executed during archive preparation; see [expected output](conjectures/cloitre-conway-power-law/expected.txt) for exact integer sample values and totals. Checks include four million generated terms, literal recurrence agreement, OEIS prefix and exact descending-chain telescopes. The universal theorem is analytical, not inferred from these checks.
+
+## Seggelin rotation primes
+
+Run `node conjectures/seggelin-rotation-primes/verify.cjs` or the combined verifier. Exact function body executed: `PASS sharp decimal witness: 5 primes then composite; 250498 central digits in 499 even bases; 70000 exact rotation states`. Trial division certifies the five primes in the known sharpness example; the finite carry and rotation tests supplement the analytic proof, not replace it.

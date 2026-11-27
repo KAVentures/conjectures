@@ -1,0 +1,1 @@
+PASS sharp decimal witness: 5 primes then composite; 250498 central digits in 499 even bases; 70000 exact rotation states

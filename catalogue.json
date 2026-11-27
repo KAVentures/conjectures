@@ -261,6 +261,28 @@
       "expected": "conjectures/cloitre-conway-power-law/expected.txt",
       "runtime": "node",
       "evidence_category": "candidate"
+    },
+    {
+      "id": "seggelin-rotation-primes",
+      "subject": "Seggelin five-rotation prime conjecture (2003 entry)",
+      "documented_year": 2003,
+      "date_evidence": "OEIS A086004 entry date July 7 2003; exact date of conjecture comment not recovered",
+      "original_statement": "A086004 Conjecture 2: no five-rotation cycle primes",
+      "source": "https://oeis.org/A086004",
+      "credit": "Chuck Seggelin; Richard J. Mathar (even-length factorization, 2009); Chai Wah Wu (four-rotation primes, 2015)",
+      "result": "Sharp decimal upper bound of four iterations; universal upper bound in even bases",
+      "mathematical_status": "complete_candidate",
+      "open_status": "comment_date_unverified",
+      "priority": "unconfirmed",
+      "priority_note": "Indexed conjecture statement verified; A261458 comments inaccessible and could contain earlier proof; 2023 report mentions six-iteration obstruction.",
+      "human_review": "pending",
+      "ai_assisted": true,
+      "formal_verification": false,
+      "path": "conjectures/seggelin-rotation-primes",
+      "checker": "conjectures/seggelin-rotation-primes/verify.cjs",
+      "expected": "conjectures/seggelin-rotation-primes/expected.txt",
+      "runtime": "node",
+      "evidence_category": "candidate-date-unverified"
     }
   ],
   "audit_date": "2026-11-27",

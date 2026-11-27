@@ -86,3 +86,7 @@ The following supersedes earlier intake descriptions for Turau and Tang–Liu–
 ## Cloitre higher-order Conway power law (2004) — 2026-11-27
 
 [Source audit](conjectures/cloitre-conway-power-law/SOURCES.md). OEIS A087817 contains Cloitre's explicitly dated 5 June 2004 conjecture. The proposed general disproof uses a descending-chain telescope to force incompatible exponent and leading-constant conditions. Bagula's recurrence and known higher-depth generalizations are credited. No earlier exact proof was located in bounded searches. Classified candidate; priority unconfirmed. The true growth rate and the existence of a logarithmic exponent limit are not resolved.
+
+## Seggelin rotation primes — 2026-11-27
+
+[Source audit](conjectures/seggelin-rotation-primes/SOURCES.md). Indexed A086004 and OEIS Wiki confirm the five-rotation conjecture. The entry dates to 2003, but exact comment date is unverified. Mathar's even-length factorization and Wu's four-rotation examples are prior work. A 2023 account refers to a six-iteration obstruction in A261458 comments, which were inaccessible. The decimal carry argument and even-base bound are candidate results, not certified first proofs.

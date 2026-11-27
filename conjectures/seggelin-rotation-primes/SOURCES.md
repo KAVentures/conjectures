@@ -1,0 +1,8 @@
+# Source and novelty audit — 2026-11-27
+
+- OEIS A086004, https://oeis.org/A086004 and https://oeis.org/A086004/internal: indexed text checked, including the 2009 even-length factorization and Wu's August 20 2015 comment. Direct primary retrieval returned HTTP 403. The original entry dates to July 7 2003; the exact conjecture comment date is not verified. The indexed conjecture list https://oeis.org/wiki/Talk:Conjectures/List explicitly identifies Conjecture 2 as no five-rotation cycle primes.
+- OEIS A086002 and A086003 corroborate the rotation definition and iterative convention.
+- Credit Richard J. Mathar for the even-length factorization (2009), Chai Wah Wu for the known four-rotation prime examples (2015). A261458, https://oeis.org/A261458, and its internal format were inaccessible, so exact witness attribution within that entry and earlier upper-bound arguments cannot be independently checked. The concrete witness is checked by exact trial division and not claimed as original.
+- https://voodooguru23.blogspot.com/2023/01/rotate-and-add.html (January 2023): describes the operation and reports no known five-iteration example, citing an A261458 comment about impossibility of six iterations. This is a lead to prior art, not certification of openness or priority.
+
+Bounded searches: OEIS identifiers, Seggelin conjecture 2, rotate-and-add primes five rotations and carry arguments. No earlier exact decimal proof or even-base bound located, but the inaccessible A261458 comments are a material gap. No comprehensive citation database audit or independent review. Category: candidate-date-unverified.
