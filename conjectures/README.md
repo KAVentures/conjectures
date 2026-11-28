@@ -33,3 +33,4 @@
 | [Earls palindromic semiprimes (A084189, 2003 entry)](earls-palindromic-semiprimes/) | Sharp minimum-digit bound (sole exception 9); exact restricted-digit classification; general-base obstruction | candidate-date-unverified | [Paper](earls-palindromic-semiprimes/paper/paper.md) · [Sources](earls-palindromic-semiprimes/SOURCES.md) |
 
 [Status policy](../STATUS.md) · [Novelty audit](../NOVELTY.md)
+| [Mohar's Laplacian-angle conjecture (2001)](mohar-laplacian-angle/) | Explicit nonisomorphic 10-vertex 3-connected planar pair with identical Laplacian eigenvalues and vertex angles | candidate-primary-open-marker | [Paper](mohar-laplacian-angle/paper/paper.md) · [Sources](mohar-laplacian-angle/SOURCES.md) |

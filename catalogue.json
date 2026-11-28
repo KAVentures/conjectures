@@ -658,6 +658,24 @@
       "expected": "conjectures/earls-palindromic-semiprimes/expected.txt",
       "runtime": "node",
       "evidence_category": "candidate-date-unverified"
+    },
+    {
+      "id": "mohar-laplacian-angle",
+      "subject": "spectral graph theory / planar graphs",
+      "documented_year": 2001,
+      "result": "counterexample",
+      "mathematical_status": "complete_candidate",
+      "open_status": "primary_source_page_checked_2026",
+      "priority": "unconfirmed",
+      "human_review": "pending",
+      "ai_assisted": true,
+      "path": "conjectures/mohar-laplacian-angle",
+      "vertices": 10,
+      "edges": 17,
+      "checker": "conjectures/mohar-laplacian-angle/verify.py",
+      "expected": "conjectures/mohar-laplacian-angle/expected.txt",
+      "runtime": "python3",
+      "evidence_category": "candidate-primary-open-marker"
     }
   ],
   "audit_date": "2026-11-28",

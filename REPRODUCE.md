@@ -139,3 +139,7 @@ Run `node conjectures/stephan-squarefree-kernel/verify.cjs` or the combined veri
 ## Earls palindromic semiprimes
 
 Run `node conjectures/earls-palindromic-semiprimes/verify.cjs` or the combined verifier. New exact function body executed: `PASS 304 restricted palindromic primes; 46360 unordered pairs; 16 palindromic products; 19507 carry-lemma tests in bases 2..16`. The checker verifies a finite classification and carry criterion, not priority. Combined CI was not executed in this update.
+
+## Mohar Laplacian-angle counterexample
+
+Run `python3 conjectures/mohar-laplacian-angle/verify.py` (standard library only, assertions enabled). The checker verifies two explicit rotation systems, exact integer spectral identities, nonisomorphism and 112 generated/replayed finite-CSP connectivity certificates. Compare stdout to [expected output](conjectures/mohar-laplacian-angle/expected.txt). The separate optional discovery script requires NumPy and NetworkX. See the [methodology](conjectures/mohar-laplacian-angle/METHODOLOGY.md) for what was executed.

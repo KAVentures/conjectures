@@ -158,3 +158,7 @@ Existing package extended without duplication: exact prime-power equidistributio
 ## Earls palindromic semiprimes — 28 November 2026
 
 [Source audit](conjectures/earls-palindromic-semiprimes/SOURCES.md). A084189 conjecture verified in indexed text and scope checked against A046376. Entry dated June 20 2003, exact comment date unverified. Complete classification with sole minimum-digit-3 exception 9. Classical divisibility and related 2002 contest carry arguments credited; broader JRM composite problem not claimed solved. Candidate-date-unverified, no first-resolution claim.
+
+## Mohar Laplacian-angle conjecture (2001)
+
+Complete candidate counterexample; primary conjecture page retrieved 2026-11-28. Classical switching credited; exact earlier witness not located in bounded searches. Independent review and priority pending. [Source audit](conjectures/mohar-laplacian-angle/SOURCES.md).

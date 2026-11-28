@@ -2,7 +2,7 @@
 
 A research archive for non-Graffiti conjectures. Inspired by the structure and evidence policy of [Graffiti.pc](https://github.com/KAVentures/Graffiti.pc.c179), but kept separate.
 
-**29 research packages (including 2 conditional source-interpretation notes); zero independently certified first resolutions.** 2 packages have a checked 2026 primary-source open marker; 6 additional candidate packages have dated source statements, 6 are prior-related notes and 13 have unverified conjecture-comment dates. None is a peer-reviewed publication. These categories do not prove novelty or independently certify correctness.
+**30 research packages (including 2 conditional source-interpretation notes); zero independently certified first resolutions.** 3 packages have a checked 2026 primary-source open marker; 6 additional candidate packages have dated source statements, 6 are prior-related notes and 13 have unverified conjecture-comment dates. None is a peer-reviewed publication. These categories do not prove novelty or independently certify correctness.
 
 [Status policy](STATUS.md) · [Novelty audit and intake log](NOVELTY.md) · [Reproduction guide](REPRODUCE.md) · [Subject index](conjectures/README.md) · [Machine-readable catalogue](catalogue.json)
 
@@ -37,6 +37,7 @@ A research archive for non-Graffiti conjectures. Inspired by the structure and e
 | [Cube-sum permutations (A006063, Gardner 1975 problem)](conjectures/cube-sum-permutations/) | Sharp threshold 173 by reflection induction and exact matching certificates | candidate-date-unverified | [Paper](conjectures/cube-sum-permutations/paper/paper.md) · [Sources](conjectures/cube-sum-permutations/SOURCES.md) |
 | [Stephan squarefree-kernel conjecture (A069187, 2004)](conjectures/stephan-squarefree-kernel/) | Corrected original classification; arbitrary fixed-offset families and X^(1/4) counting asymptotics | candidate-prior-related | [Paper](conjectures/stephan-squarefree-kernel/paper/paper.md) · [Sources](conjectures/stephan-squarefree-kernel/SOURCES.md) |
 | [Earls palindromic semiprimes (A084189, 2003 entry)](conjectures/earls-palindromic-semiprimes/) | Sharp minimum-digit bound (sole exception 9); exact restricted-digit classification; general-base obstruction | candidate-date-unverified | [Paper](conjectures/earls-palindromic-semiprimes/paper/paper.md) · [Sources](conjectures/earls-palindromic-semiprimes/SOURCES.md) |
+| [Mohar's Laplacian-angle conjecture (2001)](conjectures/mohar-laplacian-angle/) | Explicit nonisomorphic 10-vertex 3-connected planar pair with identical Laplacian eigenvalues and vertex angles | candidate-primary-open-marker | [Paper](conjectures/mohar-laplacian-angle/paper/paper.md) · [Sources](conjectures/mohar-laplacian-angle/SOURCES.md) |
 
 The conditional notes are excluded from conjecture-resolution and novelty counts.
 
@@ -54,4 +55,4 @@ Each package preserves the statement, full draft proof, source and credit audit,
 | Zarankiewicz finite slices | Earlier preprint and separate certificate repository; not the general conjecture | [Bibliographic index](historical/README.md) |
 
 
-Earlier works are excluded from the 29-package count and from any first-resolution claims.
+Earlier works are excluded from the 30-package count and from any first-resolution claims.
