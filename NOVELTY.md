@@ -146,3 +146,7 @@ Existing package extended without duplication: exact prime-power equidistributio
 ## Karttunen binary polynomial divisibility (A037096/A037097, 1999 entries) — 2026-11-28
 
 [Source audit](conjectures/karttunen-binary-polynomial/SOURCES.md). Exact multiplicities prove both current conjectures, including the corrected 2026 exponent reference in A037097. The bit-complement argument generalizes to arbitrary odd multipliers and seeds, giving explicit linear complexity and least period. Classical lifting and Games–Chan methods credited. No earlier exact proof located in bounded searches; comment age and priority unconfirmed. Classified candidate-date-unverified.
+
+## Cube-sum permutations (A006063, Gardner 1975 problem) — 2026-11-28
+
+[Source audit](conjectures/cube-sum-permutations/SOURCES.md). The current conjecture and Israel's 2018 finite verification through 1000 are checked. Reflection induction and exact matching/Hall certificates give the universal threshold 173 and all exceptions. No novelty claimed for prior finite classification. Threshold conjecture insertion date and priority unconfirmed; Gardner's original problem dates to 1975. Classified candidate-date-unverified.

@@ -1,0 +1,1 @@
+PASS 240 permutations, 124 Hall obstructions, 192 induction base cases, 638 larger constructive checks

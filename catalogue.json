@@ -581,6 +581,28 @@
       "expected": "conjectures/karttunen-binary-polynomial/expected.txt",
       "runtime": "node",
       "evidence_category": "candidate-date-unverified"
+    },
+    {
+      "id": "cube-sum-permutations",
+      "subject": "Cube-sum permutations (A006063, Gardner 1975 problem)",
+      "documented_year": 1975,
+      "date_evidence": "Original problem cited to Gardner March 1975; OEIS revisions July 2004; threshold conjecture insertion date unverified",
+      "original_statement": "Every size n>=173 admits a permutation p of [n] with i+p(i) a perfect cube",
+      "source": "https://oeis.org/A006063",
+      "credit": "Martin Gardner; N. J. A. Sloane and OEIS contributors; Franklin T. Adams-Watters, Ray Chandler, Robert Israel (prior finite work); Philip Hall (matching criterion)",
+      "result": "Reflection induction plus exact finite certificates proves sharp threshold 173, exactly 124 exceptions and a(k)=k+124 for k>=49",
+      "mathematical_status": "complete_candidate",
+      "open_status": "comment_date_unverified",
+      "priority": "unconfirmed",
+      "priority_note": "Current OEIS conjecture checked; finite verification through 1000 credited to Robert Israel (2018). Earlier exact universal proof not located in bounded searches. Threshold conjecture date and priority unverified.",
+      "human_review": "pending",
+      "ai_assisted": true,
+      "formal_verification": false,
+      "path": "conjectures/cube-sum-permutations",
+      "checker": "conjectures/cube-sum-permutations/verify.cjs",
+      "expected": "conjectures/cube-sum-permutations/expected.txt",
+      "runtime": "node",
+      "evidence_category": "candidate-date-unverified"
     }
   ],
   "audit_date": "2026-11-28",

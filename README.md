@@ -2,7 +2,7 @@
 
 A research archive for non-Graffiti conjectures. Inspired by the structure and evidence policy of [Graffiti.pc](https://github.com/KAVentures/Graffiti.pc.c179), but kept separate.
 
-**26 research packages (including 2 conditional source-interpretation notes); zero independently certified first resolutions.** 2 packages have a checked 2026 primary-source open marker; 6 additional candidate packages have dated source statements, 5 are prior-related notes and 11 have unverified conjecture-comment dates. None is a peer-reviewed publication. These categories do not prove novelty or independently certify correctness.
+**27 research packages (including 2 conditional source-interpretation notes); zero independently certified first resolutions.** 2 packages have a checked 2026 primary-source open marker; 6 additional candidate packages have dated source statements, 5 are prior-related notes and 12 have unverified conjecture-comment dates. None is a peer-reviewed publication. These categories do not prove novelty or independently certify correctness.
 
 [Status policy](STATUS.md) · [Novelty audit and intake log](NOVELTY.md) · [Reproduction guide](REPRODUCE.md) · [Subject index](conjectures/README.md) · [Machine-readable catalogue](catalogue.json)
 
@@ -34,6 +34,7 @@ A research archive for non-Graffiti conjectures. Inspired by the structure and e
 | [Van der Sanden digit-count conjecture (A102827, 2005 entry)](conjectures/van-der-sanden-digit-count/) | Universal disproof for literal recurrence; explicit index bound | candidate-date-unverified | [Paper](conjectures/van-der-sanden-digit-count/paper/paper.md) · [Sources](conjectures/van-der-sanden-digit-count/SOURCES.md) |
 | [Zumkeller repdigit partition first differences (A109969, 2005 associated entry)](conjectures/zumkeller-repdigit-partitions/) | Uniform factorial bound; log-power counting law and asymptotic uniqueness in every base | candidate-date-unverified | [Paper](conjectures/zumkeller-repdigit-partitions/paper/paper.md) · [Sources](conjectures/zumkeller-repdigit-partitions/SOURCES.md) |
 | [Karttunen binary polynomial divisibility (A037096/A037097, 1999 entries)](conjectures/karttunen-binary-polynomial/) | Both conjectures proved; exact multiplicities, odd-base generalization and linear complexity | candidate-date-unverified | [Paper](conjectures/karttunen-binary-polynomial/paper/paper.md) · [Sources](conjectures/karttunen-binary-polynomial/SOURCES.md) |
+| [Cube-sum permutations (A006063, Gardner 1975 problem)](conjectures/cube-sum-permutations/) | Sharp threshold 173 by reflection induction and exact matching certificates | candidate-date-unverified | [Paper](conjectures/cube-sum-permutations/paper/paper.md) · [Sources](conjectures/cube-sum-permutations/SOURCES.md) |
 
 The conditional notes are excluded from conjecture-resolution and novelty counts.
 
@@ -51,4 +52,4 @@ Each package preserves the statement, full draft proof, source and credit audit,
 | Zarankiewicz finite slices | Earlier preprint and separate certificate repository; not the general conjecture | [Bibliographic index](historical/README.md) |
 
 
-Earlier works are excluded from the 26-package count and from any first-resolution claims.
+Earlier works are excluded from the 27-package count and from any first-resolution claims.

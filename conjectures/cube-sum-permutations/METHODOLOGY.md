@@ -1,0 +1,3 @@
+# Methodology
+
+ChatGPT (GPT-6.2) proposed the reflection induction under human direction on 28 November 2026. During upload the OEIS definition, attribution and 2018 finite verification were rechecked. The dependency-free JavaScript verifier was executed in the authoring environment; it constructs and validates explicit permutations and Hall obstructions for every size through 364, then checks the inductive construction on further samples. The finite base is logically necessary for the universal proof; testing larger sizes is only corroboration. No formal proof assistant or independent referee review. Human authorship, conjecture-comment date and priority pending. Repository-wide CI is separate.

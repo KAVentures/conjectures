@@ -127,3 +127,7 @@ Run `node conjectures/zumkeller-repdigit-partitions/verify.cjs` or the combined 
 ## Karttunen binary polynomial divisibility
 
 Run `node conjectures/karttunen-binary-polynomial/verify.cjs`. Expected: `PASS 695 odd-base/seed/bit cases; exact multiplicities, Games-Chan complexity, and 10 published terms`. Exact modular arithmetic, GF(2) coefficient transformation, and independent Games–Chan recursion. The checker body was executed during upload; the analytic proof is universal and combined CI is separate.
+
+## Cube-sum permutations
+
+Run `node conjectures/cube-sum-permutations/verify.cjs`. Expected: `PASS 240 permutations, 124 Hall obstructions, 192 induction base cases, 638 larger constructive checks`. The finite matching certificates for 173..364 are a necessary part of the proof; negative instances give explicit Hall obstructions. Larger construction checks are corroborative. Checker body executed during upload, combined CI not yet verified.

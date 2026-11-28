@@ -28,5 +28,6 @@
 | [Van der Sanden digit-count conjecture (A102827, 2005 entry)](van-der-sanden-digit-count/) | Universal disproof for literal recurrence; explicit index bound | candidate-date-unverified | [Paper](van-der-sanden-digit-count/paper/paper.md) · [Sources](van-der-sanden-digit-count/SOURCES.md) |
 | [Zumkeller repdigit partition first differences (A109969, 2005 associated entry)](zumkeller-repdigit-partitions/) | Uniform factorial bound; log-power counting law and asymptotic uniqueness in every base | candidate-date-unverified | [Paper](zumkeller-repdigit-partitions/paper/paper.md) · [Sources](zumkeller-repdigit-partitions/SOURCES.md) |
 | [Karttunen binary polynomial divisibility (A037096/A037097, 1999 entries)](karttunen-binary-polynomial/) | Both conjectures proved; exact multiplicities, odd-base generalization and linear complexity | candidate-date-unverified | [Paper](karttunen-binary-polynomial/paper/paper.md) · [Sources](karttunen-binary-polynomial/SOURCES.md) |
+| [Cube-sum permutations (A006063, Gardner 1975 problem)](cube-sum-permutations/) | Sharp threshold 173 by reflection induction and exact matching certificates | candidate-date-unverified | [Paper](cube-sum-permutations/paper/paper.md) · [Sources](cube-sum-permutations/SOURCES.md) |
 
 [Status policy](../STATUS.md) · [Novelty audit](../NOVELTY.md)
