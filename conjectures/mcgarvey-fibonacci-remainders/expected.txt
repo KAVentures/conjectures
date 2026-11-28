@@ -1,0 +1,1 @@
+PASS 8 parameters; indices 4..350; 2776 sum comparisons; 243592 Lucas identities; 243592 exact remainder identities; 20 OEIS prefix checks

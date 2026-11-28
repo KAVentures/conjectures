@@ -171,3 +171,7 @@ Run `python3 conjectures/murthy-srikanth-palindrome-digit-sum/verify.py` (standa
 ## Stephan minimax-tree enumeration
 
 Run `node conjectures/stephan-minimax-trees/verify.cjs`. Exact BigInt function body executed: 101 even-index identities through order 200 and 16 prefix checks passed. Compare [expected output](conjectures/stephan-minimax-trees/expected.txt). The proof is analytical and independent of finite checks.
+
+## McGarvey Fibonacci remainder sums
+
+Run `node conjectures/mcgarvey-fibonacci-remainders/verify.cjs`. Exact BigInt function body executed: `PASS 8 parameters; indices 4..350; 2776 sum comparisons; 243592 Lucas identities; 243592 exact remainder identities; 20 OEIS prefix checks`. Compare [expected output](conjectures/mcgarvey-fibonacci-remainders/expected.txt). The proof is analytical and independent of finite checks.

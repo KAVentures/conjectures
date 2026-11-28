@@ -190,3 +190,7 @@ Complete candidate proof with exact finite base, distinct from the unconstrained
 ## Stephan minimax-tree enumeration, conjecture (85) (2004)
 
 [Source audit](conjectures/stephan-minimax-trees/SOURCES.md). Dated OEIS formula, original p. 9 and author's January 2026 correction/open marker checked. Complete elementary even-part proof, with prior Foata–Han enumeration and odd-block EGF credited. No earlier explicit proof identified in bounded searches; implicit prior derivation plausible. Candidate-primary-open-marker; priority and independent review unconfirmed.
+
+## McGarvey Fibonacci remainder-sum conjecture (2004)
+
+[Source audit](conjectures/mcgarvey-fibonacci-remainders/SOURCES.md). OEIS A072523 full dated statement checked. Classical Lucas identities yield exact large-divisor remainders and an exponential error estimate for both conjectured limits, generalized to every fixed positive integer P. No prior explicit resolution identified in bounded searches; classical identities credited. Candidate; priority and independent review unconfirmed.

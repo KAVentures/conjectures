@@ -41,5 +41,6 @@
 | [Murthy–Srikanth palindromic multiples (A084013/A084015, 2003 entries)](murthy-srikanth-palindromic-multiples/) | Both existence assertions proved; at least 10^(n/8) qualifying multiples for n>=64 | candidate-date-unverified | [Paper](murthy-srikanth-palindromic-multiples/paper/paper.md) · [Sources](murthy-srikanth-palindromic-multiples/SOURCES.md) |
 | [Murthy–Srikanth palindromic digit-sum divisibility (A084017, 2003 entry)](murthy-srikanth-palindrome-digit-sum/) | Complete construction for simultaneous divisibility of a palindrome and its digit sum, with exact finite base | candidate-date-unverified | [Paper](murthy-srikanth-palindrome-digit-sum/paper/paper.md) · [Sources](murthy-srikanth-palindrome-digit-sum/SOURCES.md) |
 | [Stephan minimax-tree enumeration, conjecture (85) (2004)](stephan-minimax-trees/) | Even-order identity via even exponential generating functions | candidate-primary-open-marker | [Paper](stephan-minimax-trees/paper/paper.md) · [Sources](stephan-minimax-trees/SOURCES.md) |
+| [McGarvey Fibonacci remainder-sum conjecture (2004)](mcgarvey-fibonacci-remainders/) | Both limits, exponential error and general Lucas family | candidate | [Paper](mcgarvey-fibonacci-remainders/paper/paper.md) · [Sources](mcgarvey-fibonacci-remainders/SOURCES.md) |
 
 [Status policy](../STATUS.md) · [Novelty audit](../NOVELTY.md)

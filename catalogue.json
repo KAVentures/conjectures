@@ -795,6 +795,28 @@
       "expected": "conjectures/stephan-minimax-trees/expected.txt",
       "runtime": "node",
       "evidence_category": "candidate-primary-open-marker"
+    },
+    {
+      "id": "mcgarvey-fibonacci-remainders",
+      "subject": "McGarvey Fibonacci remainder-sum conjecture (2004)",
+      "documented_year": 2004,
+      "date_evidence": "OEIS A072523 full entry explicitly attributes conjecture to Gerald McGarvey, July 14 2004",
+      "original_statement": "F(n)/a(n) tends to sqrt(5)/2 and a(n)/a(n-1) tends to phi",
+      "source": "https://oeis.org/A072523",
+      "credit": "Amarnath Murthy (sequence); Klaus Brockhaus (extension); Gerald McGarvey (conjecture); classical Fibonacci and Lucas identities",
+      "result": "Both limits proved with exponential rate and fixed-parameter Lucas U-sequence generalization",
+      "mathematical_status": "complete_candidate",
+      "open_status": "dated_source_statement_checked",
+      "priority": "unconfirmed",
+      "priority_note": "No earlier explicit resolution identified in bounded searches; standard identities credited; independent review pending.",
+      "human_review": "pending",
+      "ai_assisted": true,
+      "formal_verification": false,
+      "path": "conjectures/mcgarvey-fibonacci-remainders",
+      "checker": "conjectures/mcgarvey-fibonacci-remainders/verify.cjs",
+      "expected": "conjectures/mcgarvey-fibonacci-remainders/expected.txt",
+      "runtime": "node",
+      "evidence_category": "candidate"
     }
   ],
   "audit_date": "2026-11-28",
