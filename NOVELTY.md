@@ -170,3 +170,7 @@ Complete direct bounded-error argument, classified prior-related: established co
 ## Reble factorial-partition conjecture (A085057, 2003)
 
 Complete candidate constructive proof via disjoint prime swaps; indexed dated OEIS statement checked 2026-11-28. No exact prior proof located in bounded searches; open status and priority unconfirmed. [Source audit](conjectures/reble-factorial-partition/SOURCES.md).
+
+## Murthy digit-permutation conjecture (A076070/A076072, 2002 entries)
+
+Complete candidate proof with required exact finite base and a general arbitrary-interval theorem for n>=1000. Both indexed conjecture markers checked 2026-11-28. Sequence attribution dates documented; conjecture-comment dates unverified. Earlier exact proof not located in bounded searches; priority pending. [Source audit](conjectures/murthy-digit-permutation/SOURCES.md).

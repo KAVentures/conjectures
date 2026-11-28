@@ -2,7 +2,7 @@
 
 A research archive for non-Graffiti conjectures. Inspired by the structure and evidence policy of [Graffiti.pc](https://github.com/KAVentures/Graffiti.pc.c179), but kept separate.
 
-**32 research packages (including 2 conditional source-interpretation notes); zero independently certified first resolutions.** 3 packages have a checked 2026 primary-source open marker; 7 additional candidate packages have dated source statements, 7 are prior-related notes and 13 have unverified conjecture-comment dates. None is a peer-reviewed publication. These categories do not prove novelty or independently certify correctness.
+**33 research packages (including 2 conditional source-interpretation notes); zero independently certified first resolutions.** 3 packages have a checked 2026 primary-source open marker; 7 additional candidate packages have dated source statements, 7 are prior-related notes and 14 have unverified conjecture-comment dates. None is a peer-reviewed publication. These categories do not prove novelty or independently certify correctness.
 
 [Status policy](STATUS.md) · [Novelty audit and intake log](NOVELTY.md) · [Reproduction guide](REPRODUCE.md) · [Subject index](conjectures/README.md) · [Machine-readable catalogue](catalogue.json)
 
@@ -40,6 +40,7 @@ A research archive for non-Graffiti conjectures. Inspired by the structure and e
 | [Mohar's Laplacian-angle conjecture (2001)](conjectures/mohar-laplacian-angle/) | Explicit nonisomorphic 10-vertex 3-connected planar pair with identical Laplacian eigenvalues and vertex angles | candidate-primary-open-marker | [Paper](conjectures/mohar-laplacian-angle/paper/paper.md) · [Sources](conjectures/mohar-laplacian-angle/SOURCES.md) |
 | [Layman's generalized greedy pairs (A072061, 2004)](conjectures/layman-greedy-pairs/) | Limit proved for all positive real parameters; explicit uniform-in-index bounded error and O(1/n) convergence | candidate-prior-related | [Paper](conjectures/layman-greedy-pairs/paper/paper.md) · [Sources](conjectures/layman-greedy-pairs/SOURCES.md) |
 | [Reble's factorial-partition conjecture (A085057, 2003)](conjectures/reble-factorial-partition/) | Universal constructive proof by disjoint prime swaps | candidate | [Paper](conjectures/reble-factorial-partition/paper/paper.md) · [Sources](conjectures/reble-factorial-partition/SOURCES.md) |
+| [Murthy's digit-permutation conjecture (A076070/A076072, 2002 entries)](conjectures/murthy-digit-permutation/) | Both nonzero assertions proved by modular adjacent swaps; general theorem for arbitrary consecutive intervals of length >=1000 | candidate-date-unverified | [Paper](conjectures/murthy-digit-permutation/paper/paper.md) · [Sources](conjectures/murthy-digit-permutation/SOURCES.md) |
 
 The conditional notes are excluded from conjecture-resolution and novelty counts.
 
@@ -57,4 +58,4 @@ Each package preserves the statement, full draft proof, source and credit audit,
 | Zarankiewicz finite slices | Earlier preprint and separate certificate repository; not the general conjecture | [Bibliographic index](historical/README.md) |
 
 
-Earlier works are excluded from the 32-package count and from any first-resolution claims.
+Earlier works are excluded from the 33-package count and from any first-resolution claims.

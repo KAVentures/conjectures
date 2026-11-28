@@ -36,5 +36,6 @@
 | [Mohar's Laplacian-angle conjecture (2001)](mohar-laplacian-angle/) | Explicit nonisomorphic 10-vertex 3-connected planar pair with identical Laplacian eigenvalues and vertex angles | candidate-primary-open-marker | [Paper](mohar-laplacian-angle/paper/paper.md) · [Sources](mohar-laplacian-angle/SOURCES.md) |
 | [Layman's generalized greedy pairs (A072061, 2004)](layman-greedy-pairs/) | Limit proved for all positive real parameters; explicit uniform-in-index bounded error and O(1/n) convergence | candidate-prior-related | [Paper](layman-greedy-pairs/paper/paper.md) · [Sources](layman-greedy-pairs/SOURCES.md) |
 | [Reble's factorial-partition conjecture (A085057, 2003)](reble-factorial-partition/) | Universal constructive proof by disjoint prime swaps | candidate | [Paper](reble-factorial-partition/paper/paper.md) · [Sources](reble-factorial-partition/SOURCES.md) |
+| [Murthy's digit-permutation conjecture (A076070/A076072, 2002 entries)](murthy-digit-permutation/) | Both nonzero assertions proved by modular adjacent swaps; general theorem for arbitrary consecutive intervals of length >=1000 | candidate-date-unverified | [Paper](murthy-digit-permutation/paper/paper.md) · [Sources](murthy-digit-permutation/SOURCES.md) |
 
 [Status policy](../STATUS.md) · [Novelty audit](../NOVELTY.md)

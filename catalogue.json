@@ -708,6 +708,22 @@
       "expected": "conjectures/reble-factorial-partition/expected.txt",
       "runtime": "node",
       "evidence_category": "candidate"
+    },
+    {
+      "id": "murthy-digit-permutation",
+      "subject": "number theory / decimal digits",
+      "documented_year": 2002,
+      "result": "constructive_proof_with_finite_certificates",
+      "mathematical_status": "complete_candidate",
+      "open_status": "indexed_conjecture_markers_checked_2026_comment_date_unverified",
+      "priority": "unconfirmed",
+      "human_review": "pending",
+      "ai_assisted": true,
+      "path": "conjectures/murthy-digit-permutation",
+      "checker": "conjectures/murthy-digit-permutation/verify.py",
+      "expected": "conjectures/murthy-digit-permutation/expected.txt",
+      "runtime": "python3",
+      "evidence_category": "candidate-date-unverified"
     }
   ],
   "audit_date": "2026-11-28",

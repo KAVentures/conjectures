@@ -151,3 +151,7 @@ Run `node conjectures/layman-greedy-pairs/verify.cjs` (no dependencies). It chec
 ## Reble factorial partition
 
 Run `node conjectures/reble-factorial-partition/verify.cjs` (no dependencies). It checks 4999 explicit partitions, 54979 disjoint swaps, independently factored ratio exponents and 319 small-range prime requirements. See [expected output](conjectures/reble-factorial-partition/expected.txt) and the [universal proof](conjectures/reble-factorial-partition/paper/paper.md).
+
+## Murthy digit permutation
+
+Run `python3 conjectures/murthy-digit-permutation/verify.py` (standard library only, assertions enabled). The program generates and checks explicit witnesses for 992 indices and verifies seven recorded witnesses, covering n=1,...,999. This finite base is required by the [proof](conjectures/murthy-digit-permutation/paper/paper.md); the arbitrary-interval theorem handles every n>=1000 analytically. See [expected output](conjectures/murthy-digit-permutation/expected.txt).

@@ -1,0 +1,8 @@
+# Sources and priority
+
+- Amarnath Murthy, [OEIS A076070](https://oeis.org/A076070), sequence attribution 5 October 2002. Indexed entry text rechecked on 28 November 2026 explicitly states the nonzero conjecture for the smallest multiple. It credits David Wasserman for additional terms (2005) and Sean A. Irvine for corrections/additional data (2025) and a table through n=74.
+- Amarnath Murthy, [OEIS A076072](https://oeis.org/A076072), sequence attribution 5 October 2002. Indexed entry text rechecked on 28 November 2026 explicitly states the analogous nonzero conjecture for the largest multiple; its PARI example specifies the triangular-number interval. Both existence assertions are equivalent.
+- [OEIS A076071](https://oeis.org/A076071) and [A076073](https://oeis.org/A076073) are companion entries; no extremal-value formula is claimed here.
+- The divisibility rule modulo 9 and elementary growth of a subset-sum set under translation by a generator of a finite cyclic group are classical facts, not claimed as original.
+
+The 2002 dates are documented sequence attribution dates, not certified dates of the conjecture comments; historical revisions were not audited. The indexed comments still label the existence statements conjectures. This is evidence, not proof of current open status. Bounded searches in the discovery conversation did not locate an earlier exact proof; no exhaustive bibliographic or specialist priority audit has been performed. The seven recorded witnesses also appear as terms of A076070; they are not claimed as newly discovered numbers. No first-resolution claim is made.
