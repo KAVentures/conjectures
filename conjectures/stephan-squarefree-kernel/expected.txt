@@ -1,0 +1,1 @@
+PASS 200000 kernels; 10000 independent trial factorizations; 21 offsets; 406 large-kernel family members and 105 small-kernel exceptions; 20 published prefix terms; 26057 square-divisor pairs in 26046 spacing groups

@@ -150,3 +150,7 @@ Existing package extended without duplication: exact prime-power equidistributio
 ## Cube-sum permutations (A006063, Gardner 1975 problem) — 2026-11-28
 
 [Source audit](conjectures/cube-sum-permutations/SOURCES.md). The current conjecture and Israel's 2018 finite verification through 1000 are checked. Reflection induction and exact matching/Hall certificates give the universal threshold 173 and all exceptions. No novelty claimed for prior finite classification. Threshold conjecture insertion date and priority unconfirmed; Gardner's original problem dates to 1975. Classified candidate-date-unverified.
+
+## Stephan squarefree kernel — 28 November 2026
+
+[Source audit](conjectures/stephan-squarefree-kernel/SOURCES.md). Dated 2004 original comment checked. Literal set correction includes removing 0 and adjoining 1 under current comparison offsets. Roldán 2011 structural relationship and classical squarefree estimates explicitly credited. Fixed-offset extension is a candidate contribution; classified prior-related, no first-resolution claim.

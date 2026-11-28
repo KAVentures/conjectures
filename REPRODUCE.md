@@ -131,3 +131,7 @@ Run `node conjectures/karttunen-binary-polynomial/verify.cjs`. Expected: `PASS 6
 ## Cube-sum permutations
 
 Run `node conjectures/cube-sum-permutations/verify.cjs`. Expected: `PASS 240 permutations, 124 Hall obstructions, 192 induction base cases, 638 larger constructive checks`. The finite matching certificates for 173..364 are a necessary part of the proof; negative instances give explicit Hall obstructions. Larger construction checks are corroborative. Checker body executed during upload, combined CI not yet verified.
+
+## Stephan squarefree kernel
+
+Run `node conjectures/stephan-squarefree-kernel/verify.cjs` or the combined verifier. New exact function body executed: `PASS 200000 kernels; 10000 independent trial factorizations; 21 offsets; 406 large-kernel family members and 105 small-kernel exceptions; 20 published prefix terms; 26057 square-divisor pairs in 26046 spacing groups`. The checker verifies the finite classification and spacing inequalities, not the limiting constants or priority. Combined CI was not executed in this update.

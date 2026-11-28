@@ -603,6 +603,34 @@
       "expected": "conjectures/cube-sum-permutations/expected.txt",
       "runtime": "node",
       "evidence_category": "candidate-date-unverified"
+    },
+    {
+      "id": "stephan-squarefree-kernel",
+      "subject": "Stephan squarefree-kernel conjecture (A069187, 2004)",
+      "documented_year": 2004,
+      "date_evidence": "Primary A069187 comment explicitly dated August 18 2004",
+      "original_statement": "A069187 equals A071253 after deleting indices in A049532; current literal sets differ at 0 and 1",
+      "source": "https://oeis.org/A069187",
+      "additional_sources": [
+        "https://oeis.org/A071253",
+        "https://oeis.org/A049532",
+        "https://oeis.org/A189883",
+        "https://arxiv.org/abs/1010.6217"
+      ],
+      "credit": "Ralf Stephan; Benoit Cloitre; Antonio Roldán Martínez; T. Estermann; D. R. Heath-Brown",
+      "result": "Corrected original classification; arbitrary fixed-offset families and X^(1/4) counting asymptotics",
+      "mathematical_status": "complete_candidate",
+      "open_status": "prior_related_priority_unresolved",
+      "priority": "unconfirmed",
+      "priority_note": "2011 related structural characterization and classical squarefree-quadratic estimates credited; novelty limited to potential fixed-offset application. No first-resolution claim.",
+      "human_review": "pending",
+      "ai_assisted": true,
+      "formal_verification": false,
+      "path": "conjectures/stephan-squarefree-kernel",
+      "checker": "conjectures/stephan-squarefree-kernel/verify.cjs",
+      "expected": "conjectures/stephan-squarefree-kernel/expected.txt",
+      "runtime": "node",
+      "evidence_category": "candidate-prior-related"
     }
   ],
   "audit_date": "2026-11-28",
