@@ -114,3 +114,7 @@ The following supersedes earlier intake descriptions for Turau and Tang–Liu–
 ### Propper supplemental theorem (28 November 2026)
 
 Existing package extended without duplication: exact prime-power equidistribution on admissible digit blocks and decimal bound <13p(p−1). See [source audit](conjectures/propper-reverse-concatenation/SOURCES.md) for additional attribution to Stephan and Luca–Teguia Tabuguia. Priority remains unconfirmed.
+
+## Goldberger–Neumann determinant inequality (2004) — 2026-11-28
+
+[Source audit](conjectures/goldberger-neumann-determinant/SOURCES.md). Primary printed equations and coefficient convention checked; exact nonsingular 3x3 counterexample refutes (1.11), (1.6) and the determinant assertion of Theorem 1.9. A rank-two witness identifies the omitted coefficient in Lemma 1.4. No prior exact correction located in bounded searches; current open status and priority unconfirmed. The 2009 weaker result is credited and (1.12) is not resolved here.

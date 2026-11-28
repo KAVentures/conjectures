@@ -397,9 +397,31 @@
       "expected": "conjectures/earls-largest-digit/expected.txt",
       "runtime": "node",
       "evidence_category": "candidate-date-unverified"
+    },
+    {
+      "id": "goldberger-neumann-determinant",
+      "subject": "Goldberger–Neumann determinant inequality (2004)",
+      "documented_year": 2004,
+      "date_evidence": "Original journal paper, p. 779, Conjecture 1.10 (1.11), page image checked",
+      "original_statement": "Coefficient-strengthened determinant upper bound on the nonzero spectrum of a nonnegative matrix, equation (1.11)",
+      "source": "https://dml.cz/handle/10338.dmlcz/127928",
+      "credit": "Assaf Goldberger and Michael Neumann (conjecture); Fiedler and Boyle–Handelman (antecedents)",
+      "result": "Exact nonsingular stochastic 3x3 counterexample family to (1.11), (1.6) and first assertion of Theorem 1.9; rank-reduction proof defect; (1.12) not addressed",
+      "mathematical_status": "complete_candidate",
+      "open_status": "dated_source_statement_checked",
+      "priority": "unconfirmed",
+      "priority_note": "No exact prior correction located in bounded searches; 2009 weaker Boyle–Handelman result credited; recent open marker not found.",
+      "human_review": "pending",
+      "ai_assisted": true,
+      "formal_verification": false,
+      "path": "conjectures/goldberger-neumann-determinant",
+      "checker": "conjectures/goldberger-neumann-determinant/verify.cjs",
+      "expected": "conjectures/goldberger-neumann-determinant/expected.txt",
+      "runtime": "node",
+      "evidence_category": "candidate"
     }
   ],
-  "audit_date": "2026-11-27",
+  "audit_date": "2026-11-28",
   "certified_first_resolutions": 0,
   "historical_entries": [
     {

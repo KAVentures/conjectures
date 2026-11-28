@@ -1,0 +1,7 @@
+# Source and priority audit — 2026-11-28
+
+Primary source: Goldberger and Neumann, 2004, pp. 773–780, [DML-CZ record](https://dml.cz/handle/10338.dmlcz/127928), [original PDF](https://dml.cz/bitstream/handle/10338.dmlcz/127928/CzechMathJ_54-2004-3_19.pdf). Page images of pp. 775, 776 and 779 were inspected: the coefficient convention, lemma, rank-reduction equality and conjecture formula are verified directly. Equation (1.6) on p. 777 was checked in extracted text. The 2004 publication date is documented; no recent authoritative open-status marker was found.
+
+Related work: Goldberger and Neumann, 2009, Proceedings AMS 137, 1529–1538, [journal issue](https://www.jstor.org/stable/i20535892), proves the weaker Boyle–Handelman conjecture. The present witness does not contradict it. Credit to the original authors for the conjecture and to Fiedler and Boyle–Handelman for the antecedent inequalities.
+
+Bounded web searches on 2026-11-28 used the authors' names, title, equation number, determinant inequality, correction/erratum and counterexample terms. No exact earlier counterexample or correction was located in returned results. Citation databases and all subsequent publications were not exhaustively audited; the 2009 paper's full text was not checked. Priority and open status at discovery are unconfirmed. No claim is made to resolve (1.12). Category: candidate, not independently certified.

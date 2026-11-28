@@ -1,0 +1,1 @@
+PASS 6240 exact rational-family checks; 27 > 26; rank-two witness 28 > 26

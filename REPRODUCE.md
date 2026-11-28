@@ -95,3 +95,7 @@ Run `node conjectures/earls-largest-digit/verify.cjs` or the combined verifier. 
 ### Propper supplemental verifier
 
 The existing verifier now also executes exact local-period tests and decimal quadratic-bound constructions. The new function body was executed during the update: `PASS 536 full prime-power periods; 1833467 exact residues; 1226 decimal quadratic bound constructions`. Existing recorded output is retained; the combined wrapper was not re-run during this update.
+
+## Goldberger–Neumann determinant inequality
+
+Run `node conjectures/goldberger-neumann-determinant/verify.cjs`. Expected: `PASS 6240 exact rational-family checks; 27 > 26; rank-two witness 28 > 26`. The checker uses exact integer-scaled determinants and minor sums. The symbolic proof handles all real parameters; no formal certification. Checker body executed during upload; combined CI not yet verified.
