@@ -83,3 +83,7 @@ Run `node conjectures/cloitre-polynomial-divisors/verify.cjs` or the combined ve
 ## Cloitre prime-counting limit
 
 Run `node conjectures/cloitre-prime-counting-limit/verify.cjs` or the combined verifier. Exact BigInt interval function body executed: `PASS Q=100000; primes=9592; 0.4571623253779 < partial sum < 0.4571623253781; 0.0034853 < tail < 0.0045591; 0.46064 < C < 0.46173`. The analytical distribution theorem and tail proof are in the manuscript. No floating-point logarithms are used in the certificate.
+
+## Propper reverse concatenation
+
+Run `node conjectures/propper-reverse-concatenation/verify.cjs` or the combined verifier. Function body executed: `PASS 1227 decimal primes below 10000; largest first witness k=70149 for p=8893; 300 coprime base/prime-power combinations with 900 distinct witnesses; 60 noncoprime combinations; 4500 literal concatenation comparisons`. The analytical proof establishes the infinite result independently of finite searches.

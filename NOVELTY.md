@@ -102,3 +102,7 @@ The following supersedes earlier intake descriptions for Turau and Tang–Liu–
 ## Cloitre prime-counting limit (A072923, 2002 entry) — 2026-11-27
 
 [Source audit](conjectures/cloitre-prime-counting-limit/SOURCES.md). Linear asymptotic proved with an explicit prime series and rigorous interval excluding a decimal beginning 0.47; a uniform distribution theorem is also proved. Rosser–Schoenfeld's prior explicit bounds credited. OEIS entry creation date is verified but conjecture-comment age is not. Classified candidate-date-unverified; priority unconfirmed. Not counted as a verified 20-year-old resolution.
+
+## Propper reverse-concatenation divisibility (2005) — 2026-11-28
+
+[Source audit](conjectures/propper-reverse-concatenation/SOURCES.md). Dated July 29 2005 conjecture confirmed in indexed OEIS text and wiki discussion. Candidate proof uses unit increments on selected digit blocks, and separate triangular-number lifting for exceptional primes. Alexander's prior formula credited. No earlier exact proof located in bounded searches; historical scan access incomplete. Classified candidate; priority unconfirmed.

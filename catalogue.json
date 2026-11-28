@@ -353,6 +353,28 @@
       "expected": "conjectures/cloitre-prime-counting-limit/expected.txt",
       "runtime": "node",
       "evidence_category": "candidate-date-unverified"
+    },
+    {
+      "id": "propper-reverse-concatenation",
+      "subject": "Propper reverse-concatenation divisibility (2005)",
+      "documented_year": 2005,
+      "date_evidence": "OEIS A077183 comment dated July 29 2005, indexed text and wiki discussion; direct fetch blocked",
+      "original_statement": "Every prime with prime index greater than three divides some decimal reverse concatenation",
+      "source": "https://oeis.org/A077183",
+      "credit": "Ryan Propper (conjecture); Sam Alexander (prior concatenation formula); classical modular arithmetic and Hensel lifting",
+      "result": "Infinite prime-power witnesses in arbitrary coprime bases; explicit quadratic decimal first-witness bound",
+      "mathematical_status": "complete_candidate",
+      "open_status": "dated_source_statement_checked",
+      "priority": "unconfirmed",
+      "priority_note": "No earlier exact resolution located in bounded searches; historical scans incompletely accessible.",
+      "human_review": "pending",
+      "ai_assisted": true,
+      "formal_verification": false,
+      "path": "conjectures/propper-reverse-concatenation",
+      "checker": "conjectures/propper-reverse-concatenation/verify.cjs",
+      "expected": "conjectures/propper-reverse-concatenation/expected.txt",
+      "runtime": "node",
+      "evidence_category": "candidate"
     }
   ],
   "audit_date": "2026-11-27",

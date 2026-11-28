@@ -2,7 +2,7 @@
 
 A research archive for non-Graffiti conjectures. Inspired by the structure and evidence policy of [Graffiti.pc](https://github.com/KAVentures/Graffiti.pc.c179), but kept separate.
 
-**Sixteen research packages (including one conditional source-interpretation note); zero independently certified first resolutions.** Two packages have a checked 2026 primary-source open marker; four additional candidate packages have dated source statements, four are prior-related notes and five have unverified conjecture-comment dates. None is a peer-reviewed publication. These categories do not prove novelty or independently certify correctness.
+**Seventeen research packages (including one conditional source-interpretation note); zero independently certified first resolutions.** Two packages have a checked 2026 primary-source open marker; five additional candidate packages have dated source statements, four are prior-related notes and five have unverified conjecture-comment dates. None is a peer-reviewed publication. These categories do not prove novelty or independently certify correctness.
 
 [Status policy](STATUS.md) · [Novelty audit and intake log](NOVELTY.md) · [Reproduction guide](REPRODUCE.md) · [Subject index](conjectures/README.md) · [Machine-readable catalogue](catalogue.json)
 
@@ -24,6 +24,7 @@ A research archive for non-Graffiti conjectures. Inspired by the structure and e
 | [Hegarty–Larsson greedy difference permutations, Conjecture 6.4 (2006)](conjectures/hegarty-larsson-6-4/) | Full three-parameter bounded-error proof and counting discrepancy | candidate | [Paper](conjectures/hegarty-larsson-6-4/paper/paper.md) · [Sources](conjectures/hegarty-larsson-6-4/SOURCES.md) |
 | [Cloitre polynomial-form divisor mean conjectures (2002 entries)](conjectures/cloitre-polynomial-divisors/) | Both log-log mean conjectures disproved; convergent mean and limiting distribution for every fixed degree | candidate-date-unverified | [Paper](conjectures/cloitre-polynomial-divisors/paper/paper.md) · [Sources](conjectures/cloitre-polynomial-divisors/SOURCES.md) |
 | [Cloitre prime-counting limit (A072923, 2002 entry)](conjectures/cloitre-prime-counting-limit/) | Exact linear limit, corrected numerical constant and uniform output distribution | candidate-date-unverified | [Paper](conjectures/cloitre-prime-counting-limit/paper/paper.md) · [Sources](conjectures/cloitre-prime-counting-limit/SOURCES.md) |
+| [Propper reverse-concatenation divisibility (2005)](conjectures/propper-reverse-concatenation/) | Proof, infinitely many prime-power witnesses in arbitrary coprime bases, quadratic decimal bound | candidate | [Paper](conjectures/propper-reverse-concatenation/paper/paper.md) · [Sources](conjectures/propper-reverse-concatenation/SOURCES.md) |
 
 The conditional note is excluded from conjecture-resolution and novelty counts.
 
@@ -41,4 +42,4 @@ Each package preserves the statement, full draft proof, source and credit audit,
 | Zarankiewicz finite slices | Earlier preprint and separate certificate repository; not the general conjecture | [Bibliographic index](historical/README.md) |
 
 
-Earlier works are excluded from the sixteen-package count and from any first-resolution claims.
+Earlier works are excluded from the seventeen-package count and from any first-resolution claims.
