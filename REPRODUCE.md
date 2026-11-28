@@ -175,3 +175,7 @@ Run `node conjectures/stephan-minimax-trees/verify.cjs`. Exact BigInt function b
 ## McGarvey Fibonacci remainder sums
 
 Run `node conjectures/mcgarvey-fibonacci-remainders/verify.cjs`. Exact BigInt function body executed: `PASS 8 parameters; indices 4..350; 2776 sum comparisons; 243592 Lucas identities; 243592 exact remainder identities; 20 OEIS prefix checks`. Compare [expected output](conjectures/mcgarvey-fibonacci-remainders/expected.txt). The proof is analytical and independent of finite checks.
+
+## McGarvey squarefreeness and polygonal conjectures
+
+Run `node conjectures/mcgarvey-squarefreeness/verify.cjs`. Exact function body executed: `PASS 4 modular cycles; 22 cycle edges; 13 positive terms (n=2..14); both polygonal representations; all divisibility classifications; 18/90 density certificate; b_10 has 427 digits and is divisible by 361`. Compare [expected output](conjectures/mcgarvey-squarefreeness/expected.txt). Modular cycles are exact finite certificates; large-integer tests supplement the analytical identities.

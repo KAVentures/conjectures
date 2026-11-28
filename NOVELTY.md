@@ -194,3 +194,7 @@ Complete candidate proof with exact finite base, distinct from the unconstrained
 ## McGarvey Fibonacci remainder-sum conjecture (2004)
 
 [Source audit](conjectures/mcgarvey-fibonacci-remainders/SOURCES.md). OEIS A072523 full dated statement checked. Classical Lucas identities yield exact large-divisor remainders and an exponential error estimate for both conjectured limits, generalized to every fixed positive integer P. No prior explicit resolution identified in bounded searches; classical identities credited. Candidate; priority and independent review unconfirmed.
+
+## McGarvey squarefreeness and polygonal conjectures (2004)
+
+[Source audit](conjectures/mcgarvey-squarefreeness/SOURCES.md). Dated source checked; literal coefficient 8 and example-based coefficient 40 both resolved. Exact modular cycles establish two prime-square residue classes and lower density at least 1/5. Tuenter's March 2026 enumeration directly implies the polygonal assertion; credited as prior, not novel. Candidate-prior-related; priority and independent review unconfirmed.

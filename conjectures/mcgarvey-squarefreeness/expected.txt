@@ -1,0 +1,2 @@
+PASS 4 modular cycles; 22 cycle edges; 13 positive terms (n=2..14); both polygonal representations; all divisibility classifications; 18/90 density certificate
+b_10 has 427 digits and is divisible by 361

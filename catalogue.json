@@ -817,6 +817,28 @@
       "expected": "conjectures/mcgarvey-fibonacci-remainders/expected.txt",
       "runtime": "node",
       "evidence_category": "candidate"
+    },
+    {
+      "id": "mcgarvey-squarefreeness",
+      "subject": "McGarvey squarefreeness and polygonal conjectures (2004)",
+      "documented_year": 2004,
+      "date_evidence": "OEIS A001566 comment explicitly dated August 8 2004, full indexed entry rechecked",
+      "original_statement": "Squarefreeness, alternating divisibility by 55, and heptagonal triangular membership; printed coefficient 8 conflicts with examples requiring 40",
+      "source": "https://oeis.org/A001566",
+      "credit": "Gerald McGarvey (conjectures); classical Lucas identities and documented Lucas representation; Hans J. H. Tuenter (prior polygonal enumeration, March 2026)",
+      "result": "Infinite counterexamples; exact prime-square classes and lower-density bound 1/5; alternating divisibility and polygonal representation proved for example-based transform; literal transform also resolved",
+      "mathematical_status": "complete_candidate",
+      "open_status": "dated_source_statement_checked",
+      "priority": "unconfirmed",
+      "priority_note": "Polygonal assertion is a direct implication of prior enumeration. Source coefficient inconsistency explicitly handled. No priority claim for that part.",
+      "human_review": "pending",
+      "ai_assisted": true,
+      "formal_verification": false,
+      "path": "conjectures/mcgarvey-squarefreeness",
+      "checker": "conjectures/mcgarvey-squarefreeness/verify.cjs",
+      "expected": "conjectures/mcgarvey-squarefreeness/expected.txt",
+      "runtime": "node",
+      "evidence_category": "candidate-prior-related"
     }
   ],
   "audit_date": "2026-11-28",

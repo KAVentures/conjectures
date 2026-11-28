@@ -1,0 +1,5 @@
+# Methodology
+
+The human requester directed investigation of older non-Graffiti conjectures and authorized upload. ChatGPT GPT-6.2 generated the modular-cycle and polygonal arguments in the preceding conversation and rechecked the arithmetic, source typo and prior Lucas enumeration during archive preparation. The original author and prior work are credited.
+
+For this package a fresh deterministic JavaScript verifier was written and its function body executed. It checks all four modular cycles, their edges, the density count over a complete period, the literal-transform divisibility, and both polygonal representations at indices 2 through 14 using BigInt. The recurrence and Fibonacci/Lucas sequences are generated separately. The finite modular cycles are part of the proof; the finite large-integer checks supplement the analytical identities. The Node subprocess wrapper and full repository CI were not independently executed. No formal proof assistant or independent referee was used. Publication priority and human authorship remain pending.

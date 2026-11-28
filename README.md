@@ -2,7 +2,7 @@
 
 A research archive for non-Graffiti conjectures. Inspired by the structure and evidence policy of [Graffiti.pc](https://github.com/KAVentures/Graffiti.pc.c179), but kept separate.
 
-**38 research packages (including 2 conditional source-interpretation notes); zero independently certified first resolutions.** 4 packages have a checked 2026 primary-source open marker; 8 additional candidate packages have dated source statements, 7 are prior-related notes and 17 have unverified conjecture-comment dates. None is a peer-reviewed publication. These categories do not prove novelty or independently certify correctness.
+**39 research packages (including 2 conditional source-interpretation notes); zero independently certified first resolutions.** 4 packages have a checked 2026 primary-source open marker; 8 additional candidate packages have dated source statements, 8 are prior-related notes and 17 have unverified conjecture-comment dates. None is a peer-reviewed publication. These categories do not prove novelty or independently certify correctness.
 
 [Status policy](STATUS.md) · [Novelty audit and intake log](NOVELTY.md) · [Reproduction guide](REPRODUCE.md) · [Subject index](conjectures/README.md) · [Machine-readable catalogue](catalogue.json)
 
@@ -46,6 +46,7 @@ A research archive for non-Graffiti conjectures. Inspired by the structure and e
 | [Murthy–Srikanth palindromic digit-sum divisibility (A084017, 2003 entry)](conjectures/murthy-srikanth-palindrome-digit-sum/) | Complete construction for simultaneous divisibility of a palindrome and its digit sum, with exact finite base | candidate-date-unverified | [Paper](conjectures/murthy-srikanth-palindrome-digit-sum/paper/paper.md) · [Sources](conjectures/murthy-srikanth-palindrome-digit-sum/SOURCES.md) |
 | [Stephan minimax-tree enumeration, conjecture (85) (2004)](conjectures/stephan-minimax-trees/) | Even-order identity via even exponential generating functions | candidate-primary-open-marker | [Paper](conjectures/stephan-minimax-trees/paper/paper.md) · [Sources](conjectures/stephan-minimax-trees/SOURCES.md) |
 | [McGarvey Fibonacci remainder-sum conjecture (2004)](conjectures/mcgarvey-fibonacci-remainders/) | Both limits, exponential error and general Lucas family | candidate | [Paper](conjectures/mcgarvey-fibonacci-remainders/paper/paper.md) · [Sources](conjectures/mcgarvey-fibonacci-remainders/SOURCES.md) |
+| [McGarvey squarefreeness and polygonal conjectures (2004)](conjectures/mcgarvey-squarefreeness/) | Two prime-square divisibility classes, 20% lower-density bound and both source interpretations resolved | candidate-prior-related | [Paper](conjectures/mcgarvey-squarefreeness/paper/paper.md) · [Sources](conjectures/mcgarvey-squarefreeness/SOURCES.md) |
 
 The conditional notes are excluded from conjecture-resolution and novelty counts.
 
@@ -63,4 +64,4 @@ Each package preserves the statement, full draft proof, source and credit audit,
 | Zarankiewicz finite slices | Earlier preprint and separate certificate repository; not the general conjecture | [Bibliographic index](historical/README.md) |
 
 
-Earlier works are excluded from the 38-package count and from any first-resolution claims.
+Earlier works are excluded from the 39-package count and from any first-resolution claims.
