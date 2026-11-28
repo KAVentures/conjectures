@@ -147,3 +147,7 @@ Run `python3 conjectures/mohar-laplacian-angle/verify.py` (standard library only
 ## Layman generalized greedy pairs
 
 Run `node conjectures/layman-greedy-pairs/verify.cjs` (no dependencies). It checks 255 distinct rational parameters and 2,550,000 generated pairs, using integer arithmetic, with certified square-root brackets for the weaker error bound. See [expected output](conjectures/layman-greedy-pairs/expected.txt) and the [proof](conjectures/layman-greedy-pairs/paper/paper.md).
+
+## Reble factorial partition
+
+Run `node conjectures/reble-factorial-partition/verify.cjs` (no dependencies). It checks 4999 explicit partitions, 54979 disjoint swaps, independently factored ratio exponents and 319 small-range prime requirements. See [expected output](conjectures/reble-factorial-partition/expected.txt) and the [universal proof](conjectures/reble-factorial-partition/paper/paper.md).

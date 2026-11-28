@@ -166,3 +166,7 @@ Complete candidate counterexample; primary conjecture page retrieved 2026-11-28.
 ## Layman generalized greedy pairs (A072061, 2004)
 
 Complete direct bounded-error argument, classified prior-related: established complementary-sequence and greedy-permutation results may already imply the limit. Indexed dated statement retrieved; direct OEIS access blocked. Current open status, priority and independent review unconfirmed. [Source audit](conjectures/layman-greedy-pairs/SOURCES.md).
+
+## Reble factorial-partition conjecture (A085057, 2003)
+
+Complete candidate constructive proof via disjoint prime swaps; indexed dated OEIS statement checked 2026-11-28. No exact prior proof located in bounded searches; open status and priority unconfirmed. [Source audit](conjectures/reble-factorial-partition/SOURCES.md).

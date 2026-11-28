@@ -692,6 +692,22 @@
       "expected": "conjectures/layman-greedy-pairs/expected.txt",
       "runtime": "node",
       "evidence_category": "candidate-prior-related"
+    },
+    {
+      "id": "reble-factorial-partition",
+      "subject": "number theory / multiplicative partitions",
+      "documented_year": 2003,
+      "result": "constructive_proof",
+      "mathematical_status": "complete_candidate",
+      "open_status": "dated_indexed_statement_2026_current_open_status_unconfirmed",
+      "priority": "unconfirmed",
+      "human_review": "pending",
+      "ai_assisted": true,
+      "path": "conjectures/reble-factorial-partition",
+      "checker": "conjectures/reble-factorial-partition/verify.cjs",
+      "expected": "conjectures/reble-factorial-partition/expected.txt",
+      "runtime": "node",
+      "evidence_category": "candidate"
     }
   ],
   "audit_date": "2026-11-28",

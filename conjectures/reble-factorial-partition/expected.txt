@@ -1,0 +1,1 @@
+PASS Reble: 4999 partitions, 54979 disjoint swaps, 319 small prime requirements
