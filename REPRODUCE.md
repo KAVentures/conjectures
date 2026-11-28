@@ -119,3 +119,7 @@ Run `node conjectures/van-der-sanden-true-already/verify.cjs` or the combined ve
 ## Van der Sanden digit-count recurrence
 
 Run `node conjectures/van-der-sanden-digit-count/verify.cjs`. Expected: `PASS bases 2..30, 71978 exact transitions, 72 published decimal terms; first multiples 2:4,2; 3:10,6; 4:22,8; 5:42,10; 6:72,12; 7:114,14; 8:170,16; 9:242,18; 10:332,20`. The checker implements exact digit counts and cross-checks literal search in bases 2 through 10. The universal theorem is analytic; checker body executed during upload, combined CI not yet verified.
+
+## Zumkeller repdigit partitions
+
+Run `node conjectures/zumkeller-repdigit-partitions/verify.cjs` or the combined verifier. New exact function body executed: `PASS 100001 decimal DP values; 1089 independent enumeration comparisons; 435 generic vectors checked for uniqueness in bases 2..5; P(60)=38; maximum 378 at 78895; difference range -189..250`. Finite domains supplement the proof; combined CI was not executed in this update.

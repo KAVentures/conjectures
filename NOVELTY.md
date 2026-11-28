@@ -138,3 +138,7 @@ Existing package extended without duplication: exact prime-power equidistributio
 ## Van der Sanden digit-count conjecture (A102827, 2005 entry) — 2026-11-28
 
 [Source audit](conjectures/van-der-sanden-digit-count/SOURCES.md). Complete candidate disproof in every base for the literal minimum-positive recurrence. Decimal Maple implementation supports this interpretation; the published base-four data conflict at index 22, and no claim is made about an increasing-only variant. Exact witnesses and a universal index bound. Entry date established, conjecture-comment insertion date and priority unconfirmed. Classified candidate-date-unverified.
+
+## Zumkeller repdigit partitions — 28 November 2026
+
+[Source audit](conjectures/zumkeller-repdigit-partitions/SOURCES.md). Boundedness in A109969 follows from a uniform factorial bound for A109968; generic vectors are unique by digit-sum arguments, giving an asymptotic count. Associated A109968 dated July 6 2005; exact A109969 comment date and individual authorship unverified. Classified candidate-date-unverified, not certified novelty.

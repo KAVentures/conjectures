@@ -533,6 +533,32 @@
       "expected": "conjectures/van-der-sanden-digit-count/expected.txt",
       "runtime": "node",
       "evidence_category": "candidate-date-unverified"
+    },
+    {
+      "id": "zumkeller-repdigit-partitions",
+      "subject": "Zumkeller repdigit partition first differences (A109969, 2005 associated entry)",
+      "documented_year": 2005,
+      "date_evidence": "A109968 attributed to Reinhard Zumkeller, July 6 2005; conjecture in A109969 checked via OEIS Wiki, exact comment date and individual authorship unverified",
+      "original_statement": "A109969, the first differences of A109968, is bounded",
+      "source": "https://oeis.org/A109969",
+      "additional_sources": [
+        "https://oeis.org/A109968",
+        "https://oeis.org/wiki/Talk:Conjectures/List"
+      ],
+      "credit": "Reinhard Zumkeller (associated partition sequence); OEIS contributors",
+      "result": "Uniform factorial bound; log-power counting law and asymptotic uniqueness in every base",
+      "mathematical_status": "complete_candidate",
+      "open_status": "comment_date_unverified",
+      "priority": "unconfirmed",
+      "priority_note": "Conjecture directly listed in OEIS Wiki; associated 2005 sequence verified, but exact A109969 comment date and authorship not verified. No earlier exact proof identified in bounded searches.",
+      "human_review": "pending",
+      "ai_assisted": true,
+      "formal_verification": false,
+      "path": "conjectures/zumkeller-repdigit-partitions",
+      "checker": "conjectures/zumkeller-repdigit-partitions/verify.cjs",
+      "expected": "conjectures/zumkeller-repdigit-partitions/expected.txt",
+      "runtime": "node",
+      "evidence_category": "candidate-date-unverified"
     }
   ],
   "audit_date": "2026-11-28",

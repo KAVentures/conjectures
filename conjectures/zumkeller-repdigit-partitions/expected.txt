@@ -1,0 +1,1 @@
+PASS 100001 decimal DP values; 1089 independent enumeration comparisons; 435 generic vectors checked for uniqueness in bases 2..5; P(60)=38; maximum 378 at 78895; difference range -189..250
