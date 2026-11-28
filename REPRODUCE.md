@@ -91,3 +91,7 @@ Run `node conjectures/propper-reverse-concatenation/verify.cjs` or the combined 
 ## Earls largest-digit synchronization
 
 Run `node conjectures/earls-largest-digit/verify.cjs` or the combined verifier. Function body executed: `PASS 9 entrance states; max 19 iterations; 41 certificate edges; 882 translated entrance checks; 999999 starting values by backward dynamic programming`. The million-start check uses backward dynamic programming. The finite paths and translation identity prove the universal theorem.
+
+### Propper supplemental verifier
+
+The existing verifier now also executes exact local-period tests and decimal quadratic-bound constructions. The new function body was executed during the update: `PASS 536 full prime-power periods; 1833467 exact residues; 1226 decimal quadratic bound constructions`. Existing recorded output is retained; the combined wrapper was not re-run during this update.

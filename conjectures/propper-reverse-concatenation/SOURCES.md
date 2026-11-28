@@ -6,3 +6,8 @@
 - Euler's theorem, Fermat's little theorem, simple-root Hensel lifting and the geometric-series identities are classical tools.
 
 Bounded searches during investigation and upload included “A077183 conjecture proof divisibility”, “Ryan Propper July 29 2005”, and “Smarandache reverse sequence Sam Alexander 2001 divisibility prime reverse concatenation Propper conjecture”. Related Smarandache sequence literature was retrieved. No exact earlier proof of the prime-power infinite-divisibility theorem or unrestricted decimal conjecture was identified in the returned material. Historical scans, specialist databases, citation chains and unpublished material were not exhaustively audited. No authoritative recent open-status catalogue was found. Classified candidate with dated source statement; no independent first-resolution claim.
+
+## Additional source checks and attribution (28 November 2026)
+
+- Ralf W. Stephan, *Factors and Primes in Two Smarandache Sequences*, Smarandache Notions Journal 9 (1998): earlier computational factorization work, indexed at https://studyres.com/doc/13486173/factors-and-primes-in-two-smarandache-sequences-1 .
+- Florian Luca and Bertrand Teguia Tabuguia, *Concatenations of Terms of an Arithmetic Progression*, https://arxiv.org/abs/2201.07127 (2022 preprint and later revisions), published version https://doi.org/10.1080/10236198.2025.2603385 : prior explicit formulas including reverse Smarandache numbers; not claimed as new here. Indexed abstract and publisher text checked; no exhaustive full-paper priority audit. The proposed contribution is exact local modular periods and the first-witness bound, not the underlying recurrence. A077183's dated Propper comment was reconfirmed in indexed text.

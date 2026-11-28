@@ -110,3 +110,7 @@ The following supersedes earlier intake descriptions for Turau and Tang–Liu–
 ## Earls largest-digit synchronization (A096306, 2004 entry) — 2026-11-28
 
 [Source audit](conjectures/earls-largest-digit/SOURCES.md). The nine entrance offsets after a power-of-ten crossing synchronize at offset 101, giving a complete proof and meeting-value bound. Entry creation date is known; conjecture-comment date is unverified. No earlier identical proof identified in bounded searches. Classified candidate-date-unverified; priority unconfirmed.
+
+### Propper supplemental theorem (28 November 2026)
+
+Existing package extended without duplication: exact prime-power equidistribution on admissible digit blocks and decimal bound <13p(p−1). See [source audit](conjectures/propper-reverse-concatenation/SOURCES.md) for additional attribution to Stephan and Luca–Teguia Tabuguia. Priority remains unconfirmed.

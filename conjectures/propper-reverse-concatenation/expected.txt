@@ -1,1 +1,2 @@
 PASS 1227 decimal primes below 10000; largest first witness k=70149 for p=8893; 300 coprime base/prime-power combinations with 900 distinct witnesses; 60 noncoprime combinations; 4500 literal concatenation comparisons
+PASS 536 full prime-power periods; 1833467 exact residues; 1226 decimal quadratic bound constructions
