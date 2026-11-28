@@ -2,7 +2,7 @@
 
 A research archive for non-Graffiti conjectures. Inspired by the structure and evidence policy of [Graffiti.pc](https://github.com/KAVentures/Graffiti.pc.c179), but kept separate.
 
-**21 research packages (including 1 conditional source-interpretation note); zero independently certified first resolutions.** 2 packages have a checked 2026 primary-source open marker; 6 additional candidate packages have dated source statements, 5 are prior-related notes and 7 have unverified conjecture-comment dates. None is a peer-reviewed publication. These categories do not prove novelty or independently certify correctness.
+**22 research packages (including 1 conditional source-interpretation note); zero independently certified first resolutions.** 2 packages have a checked 2026 primary-source open marker; 6 additional candidate packages have dated source statements, 5 are prior-related notes and 8 have unverified conjecture-comment dates. None is a peer-reviewed publication. These categories do not prove novelty or independently certify correctness.
 
 [Status policy](STATUS.md) · [Novelty audit and intake log](NOVELTY.md) · [Reproduction guide](REPRODUCE.md) · [Subject index](conjectures/README.md) · [Machine-readable catalogue](catalogue.json)
 
@@ -47,4 +47,4 @@ Each package preserves the statement, full draft proof, source and credit audit,
 | Zarankiewicz finite slices | Earlier preprint and separate certificate repository; not the general conjecture | [Bibliographic index](historical/README.md) |
 
 
-Earlier works are excluded from the 21-package count and from any first-resolution claims.
+Earlier works are excluded from the 22-package count and from any first-resolution claims.
