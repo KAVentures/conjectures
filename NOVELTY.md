@@ -178,3 +178,7 @@ Complete candidate proof with required exact finite base and a general arbitrary
 ## Murthy digit-sum multiplicity (A084029, 2003 entry)
 
 Complete candidate proof with exact finite base and exponential lower bound. The wiki conjecture marker and a sequence mirror confirm the literal statement; direct OEIS access blocked on 2026-11-28. Comment date, priority and current open status unconfirmed. [Source audit](conjectures/murthy-digit-sum-multiplicity/SOURCES.md).
+
+## Murthy–Srikanth palindromic multiples (A084013/A084015, 2003 entries)
+
+Complete candidate proof with exact finite base and exponential multiplicity. Indexed full OEIS entries rechecked 2026-11-28. Robert Israel's 2025 fixed-outer-digit construction and previous sequence data credited. Conjecture-comment dates, current open status and priority unconfirmed. [Source audit](conjectures/murthy-srikanth-palindromic-multiples/SOURCES.md).

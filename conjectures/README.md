@@ -38,5 +38,6 @@
 | [Reble's factorial-partition conjecture (A085057, 2003)](reble-factorial-partition/) | Universal constructive proof by disjoint prime swaps | candidate | [Paper](reble-factorial-partition/paper/paper.md) · [Sources](reble-factorial-partition/SOURCES.md) |
 | [Murthy's digit-permutation conjecture (A076070/A076072, 2002 entries)](murthy-digit-permutation/) | Both nonzero assertions proved by modular adjacent swaps; general theorem for arbitrary consecutive intervals of length >=1000 | candidate-date-unverified | [Paper](murthy-digit-permutation/paper/paper.md) · [Sources](murthy-digit-permutation/SOURCES.md) |
 | [Murthy digit-sum multiplicity (A084029, 2003 entry)](murthy-digit-sum-multiplicity/) | Unique zero proved; exponential lower bound on the number of admissible multiples | candidate-date-unverified | [Paper](murthy-digit-sum-multiplicity/paper/paper.md) · [Sources](murthy-digit-sum-multiplicity/SOURCES.md) |
+| [Murthy–Srikanth palindromic multiples (A084013/A084015, 2003 entries)](murthy-srikanth-palindromic-multiples/) | Both existence assertions proved; at least 10^(n/8) qualifying multiples for n>=64 | candidate-date-unverified | [Paper](murthy-srikanth-palindromic-multiples/paper/paper.md) · [Sources](murthy-srikanth-palindromic-multiples/SOURCES.md) |
 
 [Status policy](../STATUS.md) · [Novelty audit](../NOVELTY.md)

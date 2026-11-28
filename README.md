@@ -2,7 +2,7 @@
 
 A research archive for non-Graffiti conjectures. Inspired by the structure and evidence policy of [Graffiti.pc](https://github.com/KAVentures/Graffiti.pc.c179), but kept separate.
 
-**34 research packages (including 2 conditional source-interpretation notes); zero independently certified first resolutions.** 3 packages have a checked 2026 primary-source open marker; 7 additional candidate packages have dated source statements, 7 are prior-related notes and 15 have unverified conjecture-comment dates. None is a peer-reviewed publication. These categories do not prove novelty or independently certify correctness.
+**35 research packages (including 2 conditional source-interpretation notes); zero independently certified first resolutions.** 3 packages have a checked 2026 primary-source open marker; 7 additional candidate packages have dated source statements, 7 are prior-related notes and 16 have unverified conjecture-comment dates. None is a peer-reviewed publication. These categories do not prove novelty or independently certify correctness.
 
 [Status policy](STATUS.md) · [Novelty audit and intake log](NOVELTY.md) · [Reproduction guide](REPRODUCE.md) · [Subject index](conjectures/README.md) · [Machine-readable catalogue](catalogue.json)
 
@@ -42,6 +42,7 @@ A research archive for non-Graffiti conjectures. Inspired by the structure and e
 | [Reble's factorial-partition conjecture (A085057, 2003)](conjectures/reble-factorial-partition/) | Universal constructive proof by disjoint prime swaps | candidate | [Paper](conjectures/reble-factorial-partition/paper/paper.md) · [Sources](conjectures/reble-factorial-partition/SOURCES.md) |
 | [Murthy's digit-permutation conjecture (A076070/A076072, 2002 entries)](conjectures/murthy-digit-permutation/) | Both nonzero assertions proved by modular adjacent swaps; general theorem for arbitrary consecutive intervals of length >=1000 | candidate-date-unverified | [Paper](conjectures/murthy-digit-permutation/paper/paper.md) · [Sources](conjectures/murthy-digit-permutation/SOURCES.md) |
 | [Murthy digit-sum multiplicity (A084029, 2003 entry)](conjectures/murthy-digit-sum-multiplicity/) | Unique zero proved; exponential lower bound on the number of admissible multiples | candidate-date-unverified | [Paper](conjectures/murthy-digit-sum-multiplicity/paper/paper.md) · [Sources](conjectures/murthy-digit-sum-multiplicity/SOURCES.md) |
+| [Murthy–Srikanth palindromic multiples (A084013/A084015, 2003 entries)](conjectures/murthy-srikanth-palindromic-multiples/) | Both existence assertions proved; at least 10^(n/8) qualifying multiples for n>=64 | candidate-date-unverified | [Paper](conjectures/murthy-srikanth-palindromic-multiples/paper/paper.md) · [Sources](conjectures/murthy-srikanth-palindromic-multiples/SOURCES.md) |
 
 The conditional notes are excluded from conjecture-resolution and novelty counts.
 
@@ -59,4 +60,4 @@ Each package preserves the statement, full draft proof, source and credit audit,
 | Zarankiewicz finite slices | Earlier preprint and separate certificate repository; not the general conjecture | [Bibliographic index](historical/README.md) |
 
 
-Earlier works are excluded from the 34-package count and from any first-resolution claims.
+Earlier works are excluded from the 35-package count and from any first-resolution claims.

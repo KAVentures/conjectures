@@ -159,3 +159,7 @@ Run `python3 conjectures/murthy-digit-permutation/verify.py` (standard library o
 ## Murthy digit-sum multiplicity
 
 Run `node conjectures/murthy-digit-sum-multiplicity/verify.cjs` (standard library only). It checks all 23 required finite counts with arbitrary-precision integers and 9977 supplemental parameter inequalities. Compare [expected output](conjectures/murthy-digit-sum-multiplicity/expected.txt). The finite base is required by the [proof](conjectures/murthy-digit-sum-multiplicity/paper/paper.md); n>=24 is handled analytically.
+
+## Murthy–Srikanth palindromic multiples
+
+Run `python3 conjectures/murthy-srikanth-palindromic-multiples/verify.py` (standard library only, assertions enabled). The 23 required finite witnesses, 977 additional witnesses and 937 parameter checks were rerun successfully. Compare [expected output](conjectures/murthy-srikanth-palindromic-multiples/expected.txt). The finite base is required by the [proof](conjectures/murthy-srikanth-palindromic-multiples/paper/paper.md); existence for n>=24 and the exponential bound for n>=64 are analytic.
