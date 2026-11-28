@@ -111,3 +111,7 @@ Run `node conjectures/cloitre-quadratic-floor-iteration/verify.cjs` or the combi
 ## Murthy–Srikanth greedy composite gaps
 
 Run `node conjectures/murthy-srikanth-composite-gaps/verify.cjs`. Expected: `PASS 54 published terms, 6000 exact greedy transitions, six seeds and eligible gaps through 100`. Exact trial division and literal greedy search. Finite corroboration only; universal proof is analytic. Checker body executed during upload; combined CI not yet verified.
+
+## Van der Sanden True Already
+
+Run `node conjectures/van-der-sanden-true-already/verify.cjs` or the combined verifier. New exact function body executed: `PASS 39 bases (2..40); 223938 transitions; 1008 independent candidate searches; decimal a(332)=20, base-four a(22)=8; examples 2:4:2,3:10:6,4:22:8,5:42:10,8:170:16,10:332:20,16:1362:32,32:10914:64,40:21322:80`. Independent candidate searches verify the first counterexamples, not historical intent. Combined CI not run in this session.

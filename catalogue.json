@@ -485,6 +485,32 @@
       "expected": "conjectures/murthy-srikanth-composite-gaps/expected.txt",
       "runtime": "node",
       "evidence_category": "candidate-date-unverified"
+    },
+    {
+      "id": "van-der-sanden-true-already",
+      "subject": "Van der Sanden True Already (A102827, 2005 entry)",
+      "documented_year": 2005,
+      "date_evidence": "Primary A102827 directly checked; entry Feb 26 2005, conjecture-comment date unverified",
+      "original_statement": "Sequence in various bases never includes a term divisible by the base",
+      "source": "https://oeis.org/A102827",
+      "additional_sources": [
+        "https://oeis.org/A102830",
+        "https://oeis.org/A102357"
+      ],
+      "credit": "Hugo van der Sanden; Eric Angelini (motivation); Richard J. Mathar (2014 positive candidate Maple code)",
+      "result": "Literal positive-integer rule disproved in every base; O(b³) bound; original data conflict unresolved",
+      "mathematical_status": "complete_candidate",
+      "open_status": "source_interpretation_unresolved",
+      "priority": "unconfirmed",
+      "priority_note": "Literal positive rule and Maple routine support the theorem, but A102830 data contradict its written rule at n=22. Exact comment age and historical intent not established; excluded from resolution counts.",
+      "human_review": "pending",
+      "ai_assisted": true,
+      "formal_verification": false,
+      "path": "conjectures/van-der-sanden-true-already",
+      "checker": "conjectures/van-der-sanden-true-already/verify.cjs",
+      "expected": "conjectures/van-der-sanden-true-already/expected.txt",
+      "runtime": "node",
+      "evidence_category": "conditional-source-interpretation"
     }
   ],
   "audit_date": "2026-11-28",

@@ -130,3 +130,7 @@ Existing package extended without duplication: exact prime-power equidistributio
 ## Murthy–Srikanth greedy composite gaps (A084759, 2003 entry) — 2026-11-28
 
 [Source audit](conjectures/murthy-srikanth-composite-gaps/SOURCES.md). Primary indexed statement and initial terms checked; least missing gap forces eventual parity rigidity, then bounded distinct gaps or a composite value of a prime-valued quadratic. Complete candidate proof for every finite forbidden set and composite starting point, with quadratic growth bounds. No exact earlier proof located in bounded searches; comment date and priority unconfirmed. Classified candidate-date-unverified. Prime and squarefree variants remain outside scope.
+
+## Van der Sanden True Already — 28 November 2026
+
+[Source audit](conjectures/van-der-sanden-true-already/SOURCES.md). Literal rule yields a universal disproof and polynomial counterexample bound, but published A102830 data disagree with that rule at index 22 and historical intent is unverified. A102827 dated 2005, comment date unverified. Classified conditional-source-interpretation and excluded from resolution/novelty counts. No priority claim.

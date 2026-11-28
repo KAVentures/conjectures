@@ -1,0 +1,1 @@
+PASS 39 bases (2..40); 223938 transitions; 1008 independent candidate searches; decimal a(332)=20, base-four a(22)=8; examples 2:4:2,3:10:6,4:22:8,5:42:10,8:170:16,10:332:20,16:1362:32,32:10914:64,40:21322:80
