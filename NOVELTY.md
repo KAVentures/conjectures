@@ -186,3 +186,7 @@ Complete candidate proof with exact finite base and exponential multiplicity. In
 ## Murthy–Srikanth palindromic digit-sum divisibility (A084017, 2003 entry)
 
 Complete candidate proof with exact finite base, distinct from the unconstrained palindrome problem. Indexed full OEIS entry rechecked 2026-11-28; direct access blocked. Alignment allowance corrected in archived proof. Comment date, open status, priority and independent review remain unconfirmed. [Source audit](conjectures/murthy-srikanth-palindrome-digit-sum/SOURCES.md).
+
+## Stephan minimax-tree enumeration, conjecture (85) (2004)
+
+[Source audit](conjectures/stephan-minimax-trees/SOURCES.md). Dated OEIS formula, original p. 9 and author's January 2026 correction/open marker checked. Complete elementary even-part proof, with prior Foata–Han enumeration and odd-block EGF credited. No earlier explicit proof identified in bounded searches; implicit prior derivation plausible. Candidate-primary-open-marker; priority and independent review unconfirmed.

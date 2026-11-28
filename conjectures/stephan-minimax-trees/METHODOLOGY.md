@@ -1,0 +1,5 @@
+# Methodology
+
+The human requester directed investigation of older non-Graffiti conjectures and authorized upload. ChatGPT GPT-6.2 generated the even-part proof and rechecked the coefficient argument, differential equation, indexing and source attribution during archive preparation. The original paper's typo and the author's later correction are documented in SOURCES.md. The mathematical tools and underlying generating functions are classical.
+
+The fresh deterministic JavaScript verifier uses Pascal's triangle and BigInt to independently generate the two counts from their separate combinatorial recurrences, checks 101 even-index identities through order 200 and compares 16 prefix values with the listed sequences. Its function body was executed during archive preparation. Exact expected output is recorded. The finite checks do not prove the infinite identity; the analytical proof is self-contained. The Node subprocess wrapper and full repository CI were not independently executed. No proof assistant or independent referee was used. Publication priority and human authorship remain pending.

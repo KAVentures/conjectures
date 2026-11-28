@@ -167,3 +167,7 @@ Run `python3 conjectures/murthy-srikanth-palindromic-multiples/verify.py` (stand
 ## Murthy–Srikanth palindromic digit-sum divisibility
 
 Run `python3 conjectures/murthy-srikanth-palindrome-digit-sum/verify.py` (standard library only, assertions enabled). The 127 required exact finite witnesses and 873 supplemental constructive witnesses passed. Compare [expected output](conjectures/murthy-srikanth-palindrome-digit-sum/expected.txt). The [proof](conjectures/murthy-srikanth-palindrome-digit-sum/paper/paper.md) covers n>=128 analytically.
+
+## Stephan minimax-tree enumeration
+
+Run `node conjectures/stephan-minimax-trees/verify.cjs`. Exact BigInt function body executed: 101 even-index identities through order 200 and 16 prefix checks passed. Compare [expected output](conjectures/stephan-minimax-trees/expected.txt). The proof is analytical and independent of finite checks.
