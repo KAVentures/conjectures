@@ -27,5 +27,6 @@
 | [Van der Sanden True Already (A102827, 2005 entry)](van-der-sanden-true-already/) | Literal positive-integer rule disproved in every base; O(b³) bound; original data conflict unresolved | conditional-source-interpretation | [Paper](van-der-sanden-true-already/paper/paper.md) · [Sources](van-der-sanden-true-already/SOURCES.md) |
 | [Van der Sanden digit-count conjecture (A102827, 2005 entry)](van-der-sanden-digit-count/) | Universal disproof for literal recurrence; explicit index bound | candidate-date-unverified | [Paper](van-der-sanden-digit-count/paper/paper.md) · [Sources](van-der-sanden-digit-count/SOURCES.md) |
 | [Zumkeller repdigit partition first differences (A109969, 2005 associated entry)](zumkeller-repdigit-partitions/) | Uniform factorial bound; log-power counting law and asymptotic uniqueness in every base | candidate-date-unverified | [Paper](zumkeller-repdigit-partitions/paper/paper.md) · [Sources](zumkeller-repdigit-partitions/SOURCES.md) |
+| [Karttunen binary polynomial divisibility (A037096/A037097, 1999 entries)](karttunen-binary-polynomial/) | Both conjectures proved; exact multiplicities, odd-base generalization and linear complexity | candidate-date-unverified | [Paper](karttunen-binary-polynomial/paper/paper.md) · [Sources](karttunen-binary-polynomial/SOURCES.md) |
 
 [Status policy](../STATUS.md) · [Novelty audit](../NOVELTY.md)

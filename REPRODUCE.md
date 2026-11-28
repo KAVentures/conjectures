@@ -123,3 +123,7 @@ Run `node conjectures/van-der-sanden-digit-count/verify.cjs`. Expected: `PASS ba
 ## Zumkeller repdigit partitions
 
 Run `node conjectures/zumkeller-repdigit-partitions/verify.cjs` or the combined verifier. New exact function body executed: `PASS 100001 decimal DP values; 1089 independent enumeration comparisons; 435 generic vectors checked for uniqueness in bases 2..5; P(60)=38; maximum 378 at 78895; difference range -189..250`. Finite domains supplement the proof; combined CI was not executed in this update.
+
+## Karttunen binary polynomial divisibility
+
+Run `node conjectures/karttunen-binary-polynomial/verify.cjs`. Expected: `PASS 695 odd-base/seed/bit cases; exact multiplicities, Games-Chan complexity, and 10 published terms`. Exact modular arithmetic, GF(2) coefficient transformation, and independent Games–Chan recursion. The checker body was executed during upload; the analytic proof is universal and combined CI is separate.

@@ -559,6 +559,28 @@
       "expected": "conjectures/zumkeller-repdigit-partitions/expected.txt",
       "runtime": "node",
       "evidence_category": "candidate-date-unverified"
+    },
+    {
+      "id": "karttunen-binary-polynomial",
+      "subject": "Karttunen binary polynomial divisibility (A037096/A037097, 1999 entries)",
+      "documented_year": 1999,
+      "date_evidence": "Both OEIS entries dated Jan 29 1999; conjecture-comment insertion dates unverified; A037097 exponent reference corrected July 24 2026",
+      "original_statement": "Divisibility of full and half vertical bit-polynomials of powers of 3 by specified powers of x+1 over GF(2)",
+      "source": "https://oeis.org/A037096",
+      "credit": "Antti Karttunen; Qiyuan Gu (corrected exponent); classical lifting and Games–Chan linear-complexity methods",
+      "result": "Exact multiplicities for both conjectures; general odd-base and odd-seed formula, least period and linear complexity",
+      "mathematical_status": "complete_candidate",
+      "open_status": "comment_date_unverified",
+      "priority": "unconfirmed",
+      "priority_note": "Current indexed conjectures checked; prior methods classical; no exact earlier proof located in bounded searches. Comment dates and priority unverified.",
+      "human_review": "pending",
+      "ai_assisted": true,
+      "formal_verification": false,
+      "path": "conjectures/karttunen-binary-polynomial",
+      "checker": "conjectures/karttunen-binary-polynomial/verify.cjs",
+      "expected": "conjectures/karttunen-binary-polynomial/expected.txt",
+      "runtime": "node",
+      "evidence_category": "candidate-date-unverified"
     }
   ],
   "audit_date": "2026-11-28",

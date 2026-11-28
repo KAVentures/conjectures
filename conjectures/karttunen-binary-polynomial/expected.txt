@@ -1,0 +1,1 @@
+PASS 695 odd-base/seed/bit cases; exact multiplicities, Games-Chan complexity, and 10 published terms

@@ -142,3 +142,7 @@ Existing package extended without duplication: exact prime-power equidistributio
 ## Zumkeller repdigit partitions — 28 November 2026
 
 [Source audit](conjectures/zumkeller-repdigit-partitions/SOURCES.md). Boundedness in A109969 follows from a uniform factorial bound for A109968; generic vectors are unique by digit-sum arguments, giving an asymptotic count. Associated A109968 dated July 6 2005; exact A109969 comment date and individual authorship unverified. Classified candidate-date-unverified, not certified novelty.
+
+## Karttunen binary polynomial divisibility (A037096/A037097, 1999 entries) — 2026-11-28
+
+[Source audit](conjectures/karttunen-binary-polynomial/SOURCES.md). Exact multiplicities prove both current conjectures, including the corrected 2026 exponent reference in A037097. The bit-complement argument generalizes to arbitrary odd multipliers and seeds, giving explicit linear complexity and least period. Classical lifting and Games–Chan methods credited. No earlier exact proof located in bounded searches; comment age and priority unconfirmed. Classified candidate-date-unverified.
