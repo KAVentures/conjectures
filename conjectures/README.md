@@ -37,5 +37,6 @@
 | [Layman's generalized greedy pairs (A072061, 2004)](layman-greedy-pairs/) | Limit proved for all positive real parameters; explicit uniform-in-index bounded error and O(1/n) convergence | candidate-prior-related | [Paper](layman-greedy-pairs/paper/paper.md) · [Sources](layman-greedy-pairs/SOURCES.md) |
 | [Reble's factorial-partition conjecture (A085057, 2003)](reble-factorial-partition/) | Universal constructive proof by disjoint prime swaps | candidate | [Paper](reble-factorial-partition/paper/paper.md) · [Sources](reble-factorial-partition/SOURCES.md) |
 | [Murthy's digit-permutation conjecture (A076070/A076072, 2002 entries)](murthy-digit-permutation/) | Both nonzero assertions proved by modular adjacent swaps; general theorem for arbitrary consecutive intervals of length >=1000 | candidate-date-unverified | [Paper](murthy-digit-permutation/paper/paper.md) · [Sources](murthy-digit-permutation/SOURCES.md) |
+| [Murthy digit-sum multiplicity (A084029, 2003 entry)](murthy-digit-sum-multiplicity/) | Unique zero proved; exponential lower bound on the number of admissible multiples | candidate-date-unverified | [Paper](murthy-digit-sum-multiplicity/paper/paper.md) · [Sources](murthy-digit-sum-multiplicity/SOURCES.md) |
 
 [Status policy](../STATUS.md) · [Novelty audit](../NOVELTY.md)

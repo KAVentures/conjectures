@@ -174,3 +174,7 @@ Complete candidate constructive proof via disjoint prime swaps; indexed dated OE
 ## Murthy digit-permutation conjecture (A076070/A076072, 2002 entries)
 
 Complete candidate proof with required exact finite base and a general arbitrary-interval theorem for n>=1000. Both indexed conjecture markers checked 2026-11-28. Sequence attribution dates documented; conjecture-comment dates unverified. Earlier exact proof not located in bounded searches; priority pending. [Source audit](conjectures/murthy-digit-permutation/SOURCES.md).
+
+## Murthy digit-sum multiplicity (A084029, 2003 entry)
+
+Complete candidate proof with exact finite base and exponential lower bound. The wiki conjecture marker and a sequence mirror confirm the literal statement; direct OEIS access blocked on 2026-11-28. Comment date, priority and current open status unconfirmed. [Source audit](conjectures/murthy-digit-sum-multiplicity/SOURCES.md).

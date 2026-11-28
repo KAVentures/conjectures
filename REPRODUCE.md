@@ -155,3 +155,7 @@ Run `node conjectures/reble-factorial-partition/verify.cjs` (no dependencies). I
 ## Murthy digit permutation
 
 Run `python3 conjectures/murthy-digit-permutation/verify.py` (standard library only, assertions enabled). The program generates and checks explicit witnesses for 992 indices and verifies seven recorded witnesses, covering n=1,...,999. This finite base is required by the [proof](conjectures/murthy-digit-permutation/paper/paper.md); the arbitrary-interval theorem handles every n>=1000 analytically. See [expected output](conjectures/murthy-digit-permutation/expected.txt).
+
+## Murthy digit-sum multiplicity
+
+Run `node conjectures/murthy-digit-sum-multiplicity/verify.cjs` (standard library only). It checks all 23 required finite counts with arbitrary-precision integers and 9977 supplemental parameter inequalities. Compare [expected output](conjectures/murthy-digit-sum-multiplicity/expected.txt). The finite base is required by the [proof](conjectures/murthy-digit-sum-multiplicity/paper/paper.md); n>=24 is handled analytically.

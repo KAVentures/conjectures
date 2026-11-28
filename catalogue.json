@@ -724,6 +724,22 @@
       "expected": "conjectures/murthy-digit-permutation/expected.txt",
       "runtime": "python3",
       "evidence_category": "candidate-date-unverified"
+    },
+    {
+      "id": "murthy-digit-sum-multiplicity",
+      "subject": "number theory / decimal digits",
+      "documented_year": 2003,
+      "result": "proof_with_exact_finite_base_and_exponential_bound",
+      "mathematical_status": "complete_candidate",
+      "open_status": "indexed_conjecture_list_checked_2026_comment_date_unverified",
+      "priority": "unconfirmed",
+      "human_review": "pending",
+      "ai_assisted": true,
+      "path": "conjectures/murthy-digit-sum-multiplicity",
+      "checker": "conjectures/murthy-digit-sum-multiplicity/verify.cjs",
+      "expected": "conjectures/murthy-digit-sum-multiplicity/expected.txt",
+      "runtime": "node",
+      "evidence_category": "candidate-date-unverified"
     }
   ],
   "audit_date": "2026-11-28",
