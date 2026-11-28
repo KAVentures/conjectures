@@ -30,5 +30,6 @@
 | [Karttunen binary polynomial divisibility (A037096/A037097, 1999 entries)](karttunen-binary-polynomial/) | Both conjectures proved; exact multiplicities, odd-base generalization and linear complexity | candidate-date-unverified | [Paper](karttunen-binary-polynomial/paper/paper.md) · [Sources](karttunen-binary-polynomial/SOURCES.md) |
 | [Cube-sum permutations (A006063, Gardner 1975 problem)](cube-sum-permutations/) | Sharp threshold 173 by reflection induction and exact matching certificates | candidate-date-unverified | [Paper](cube-sum-permutations/paper/paper.md) · [Sources](cube-sum-permutations/SOURCES.md) |
 | [Stephan squarefree-kernel conjecture (A069187, 2004)](stephan-squarefree-kernel/) | Corrected original classification; arbitrary fixed-offset families and X^(1/4) counting asymptotics | candidate-prior-related | [Paper](stephan-squarefree-kernel/paper/paper.md) · [Sources](stephan-squarefree-kernel/SOURCES.md) |
+| [Earls palindromic semiprimes (A084189, 2003 entry)](earls-palindromic-semiprimes/) | Sharp minimum-digit bound (sole exception 9); exact restricted-digit classification; general-base obstruction | candidate-date-unverified | [Paper](earls-palindromic-semiprimes/paper/paper.md) · [Sources](earls-palindromic-semiprimes/SOURCES.md) |
 
 [Status policy](../STATUS.md) · [Novelty audit](../NOVELTY.md)

@@ -154,3 +154,7 @@ Existing package extended without duplication: exact prime-power equidistributio
 ## Stephan squarefree kernel — 28 November 2026
 
 [Source audit](conjectures/stephan-squarefree-kernel/SOURCES.md). Dated 2004 original comment checked. Literal set correction includes removing 0 and adjoining 1 under current comparison offsets. Roldán 2011 structural relationship and classical squarefree estimates explicitly credited. Fixed-offset extension is a candidate contribution; classified prior-related, no first-resolution claim.
+
+## Earls palindromic semiprimes — 28 November 2026
+
+[Source audit](conjectures/earls-palindromic-semiprimes/SOURCES.md). A084189 conjecture verified in indexed text and scope checked against A046376. Entry dated June 20 2003, exact comment date unverified. Complete classification with sole minimum-digit-3 exception 9. Classical divisibility and related 2002 contest carry arguments credited; broader JRM composite problem not claimed solved. Candidate-date-unverified, no first-resolution claim.

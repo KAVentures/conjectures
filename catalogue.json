@@ -631,6 +631,33 @@
       "expected": "conjectures/stephan-squarefree-kernel/expected.txt",
       "runtime": "node",
       "evidence_category": "candidate-prior-related"
+    },
+    {
+      "id": "earls-palindromic-semiprimes",
+      "subject": "Earls palindromic semiprimes (A084189, 2003 entry)",
+      "documented_year": 2003,
+      "date_evidence": "Indexed A084189 author field June 20 2003 and undated conjecture comment; exact comment revision not recovered",
+      "original_statement": "A084189 never exceeds 3, i.e. minimum digit of the two palindromic prime factors of a palindromic semiprime is at most 3",
+      "source": "https://oeis.org/A084189",
+      "additional_sources": [
+        "https://oeis.org/A046376",
+        "https://oeis.org/wiki/Talk:Conjectures/List",
+        "https://hmmt-archive.s3.amazonaws.com/tournaments/2002/feb/team/solutions.pdf"
+      ],
+      "credit": "Jason Earls; older JRM problem as cited by Earls; classical palindrome divisibility; HMMT 2002 related carry arguments",
+      "result": "Sharp minimum-digit bound (sole exception 9); exact restricted-digit classification; general-base obstruction",
+      "mathematical_status": "complete_candidate",
+      "open_status": "comment_date_unverified",
+      "priority": "unconfirmed",
+      "priority_note": "Exact comment age unverified; prior carry arguments credited. The broader JRM composite problem is not claimed solved. No identical earlier classification located in bounded searches.",
+      "human_review": "pending",
+      "ai_assisted": true,
+      "formal_verification": false,
+      "path": "conjectures/earls-palindromic-semiprimes",
+      "checker": "conjectures/earls-palindromic-semiprimes/verify.cjs",
+      "expected": "conjectures/earls-palindromic-semiprimes/expected.txt",
+      "runtime": "node",
+      "evidence_category": "candidate-date-unverified"
     }
   ],
   "audit_date": "2026-11-28",

@@ -135,3 +135,7 @@ Run `node conjectures/cube-sum-permutations/verify.cjs`. Expected: `PASS 240 per
 ## Stephan squarefree kernel
 
 Run `node conjectures/stephan-squarefree-kernel/verify.cjs` or the combined verifier. New exact function body executed: `PASS 200000 kernels; 10000 independent trial factorizations; 21 offsets; 406 large-kernel family members and 105 small-kernel exceptions; 20 published prefix terms; 26057 square-divisor pairs in 26046 spacing groups`. The checker verifies the finite classification and spacing inequalities, not the limiting constants or priority. Combined CI was not executed in this update.
+
+## Earls palindromic semiprimes
+
+Run `node conjectures/earls-palindromic-semiprimes/verify.cjs` or the combined verifier. New exact function body executed: `PASS 304 restricted palindromic primes; 46360 unordered pairs; 16 palindromic products; 19507 carry-lemma tests in bases 2..16`. The checker verifies a finite classification and carry criterion, not priority. Combined CI was not executed in this update.

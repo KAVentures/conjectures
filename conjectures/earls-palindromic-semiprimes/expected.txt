@@ -1,0 +1,1 @@
+PASS 304 restricted palindromic primes; 46360 unordered pairs; 16 palindromic products; 19507 carry-lemma tests in bases 2..16
