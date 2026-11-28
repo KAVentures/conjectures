@@ -441,6 +441,28 @@
       "expected": "conjectures/zumkeller-prefix-code/expected.txt",
       "runtime": "node",
       "evidence_category": "candidate-date-unverified"
+    },
+    {
+      "id": "cloitre-quadratic-floor-iteration",
+      "subject": "Cloitre quadratic floor iteration (A086844, 2003)",
+      "documented_year": 2003,
+      "date_evidence": "Primary OEIS A086844 directly retrieved; both Cloitre comments explicitly dated August 10 2003",
+      "original_statement": "Ultimate periodicity of a_z(n)-4n for every integral z>=1; bounded error 9 proposed for z=2",
+      "source": "https://oeis.org/A086844",
+      "credit": "Philippe Deléham; Benoit Cloitre; Harry Kesten (1966); classical continued-fraction and equidistribution theory",
+      "result": "Disproof for every parameter; exact two-term membership test, logarithmic error and three-gap classification",
+      "mathematical_status": "complete_candidate",
+      "open_status": "prior_related_priority_unresolved",
+      "priority": "unconfirmed",
+      "priority_note": "Classical Kesten discrepancy theorem supplies obstruction after the exact dynamical reduction; candidate contribution limited to reduction and consequences. No earlier explicit proof identified in bounded searches.",
+      "human_review": "pending",
+      "ai_assisted": true,
+      "formal_verification": false,
+      "path": "conjectures/cloitre-quadratic-floor-iteration",
+      "checker": "conjectures/cloitre-quadratic-floor-iteration/verify.cjs",
+      "expected": "conjectures/cloitre-quadratic-floor-iteration/expected.txt",
+      "runtime": "node",
+      "evidence_category": "candidate-prior-related"
     }
   ],
   "audit_date": "2026-11-28",

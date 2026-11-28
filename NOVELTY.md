@@ -122,3 +122,7 @@ Existing package extended without duplication: exact prime-power equidistributio
 ## Zumkeller divisor prefix codes (A090335, 2003 entry) — 2026-11-28
 
 [Source audit](conjectures/zumkeller-prefix-code/SOURCES.md). Complete candidate proof of existence in every base and with prescribed prime exponents; quantitative least-witness logarithmic bounds. Exact witness checks through 65,535 divisors. Older work on ordered-prime-factor prefixes uses a distinct definition. The 2003 entry date is established but conjecture-comment date is unverified. No earlier exact proof located in bounded searches; priority unconfirmed. Classified candidate-date-unverified.
+
+## Cloitre quadratic floor iteration — 28 November 2026
+
+[Source audit](conjectures/cloitre-quadratic-floor-iteration/SOURCES.md). Both original comments directly verified and explicitly dated August 10 2003. The exact two-term recurrence reduces the conjecture to classical half-interval discrepancy (Kesten, 1966); gap classification and the application to every parameter are candidate contributions. Classified prior-related; priority unconfirmed.
