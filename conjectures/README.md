@@ -23,5 +23,6 @@
 | [Goldberger–Neumann determinant inequality (2004)](goldberger-neumann-determinant/) | Counterexample to (1.11) as printed; published determinant bounds also fail | candidate | [Paper](goldberger-neumann-determinant/paper/paper.md) · [Sources](goldberger-neumann-determinant/SOURCES.md) |
 | [Zumkeller divisor prefix codes (A090335, 2003 entry)](zumkeller-prefix-code/) | Universal existence in every base, prescribed prime multiplicities, asymptotic size bounds | candidate-date-unverified | [Paper](zumkeller-prefix-code/paper/paper.md) · [Sources](zumkeller-prefix-code/SOURCES.md) |
 | [Cloitre quadratic floor iteration (A086844, 2003)](cloitre-quadratic-floor-iteration/) | Disproof for every parameter; exact two-term membership test, logarithmic error and three-gap classification | candidate-prior-related | [Paper](cloitre-quadratic-floor-iteration/paper/paper.md) · [Sources](cloitre-quadratic-floor-iteration/SOURCES.md) |
+| [Murthy–Srikanth greedy composite gaps (A084759, 2003 entry)](murthy-srikanth-composite-gaps/) | Completeness for arbitrary composite seed and finite forbidden sets; quadratic growth bounds | candidate-date-unverified | [Paper](murthy-srikanth-composite-gaps/paper/paper.md) · [Sources](murthy-srikanth-composite-gaps/SOURCES.md) |
 
 [Status policy](../STATUS.md) · [Novelty audit](../NOVELTY.md)

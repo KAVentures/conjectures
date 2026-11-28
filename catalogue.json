@@ -463,6 +463,28 @@
       "expected": "conjectures/cloitre-quadratic-floor-iteration/expected.txt",
       "runtime": "node",
       "evidence_category": "candidate-prior-related"
+    },
+    {
+      "id": "murthy-srikanth-composite-gaps",
+      "subject": "Murthy–Srikanth greedy composite gaps (A084759, 2003 entry)",
+      "documented_year": 2003,
+      "date_evidence": "OEIS A084759 entry dated June 17 2003; conjecture comment insertion date unverified",
+      "original_statement": "Every positive integer occurs as a successive gap in the greedy increasing composite sequence with distinct gaps",
+      "source": "https://oeis.org/A084759",
+      "credit": "Amarnath Murthy and Meenakshi Srikanth; David Wasserman for extended terms",
+      "result": "Full elementary proof for every composite starting value and finite forbidden set; explicit quadratic growth bounds",
+      "mathematical_status": "complete_candidate",
+      "open_status": "comment_date_unverified",
+      "priority": "unconfirmed",
+      "priority_note": "Current indexed conjecture comment checked; no exact earlier proof found in bounded searches. Comment insertion date and priority unverified.",
+      "human_review": "pending",
+      "ai_assisted": true,
+      "formal_verification": false,
+      "path": "conjectures/murthy-srikanth-composite-gaps",
+      "checker": "conjectures/murthy-srikanth-composite-gaps/verify.cjs",
+      "expected": "conjectures/murthy-srikanth-composite-gaps/expected.txt",
+      "runtime": "node",
+      "evidence_category": "candidate-date-unverified"
     }
   ],
   "audit_date": "2026-11-28",

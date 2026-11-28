@@ -126,3 +126,7 @@ Existing package extended without duplication: exact prime-power equidistributio
 ## Cloitre quadratic floor iteration — 28 November 2026
 
 [Source audit](conjectures/cloitre-quadratic-floor-iteration/SOURCES.md). Both original comments directly verified and explicitly dated August 10 2003. The exact two-term recurrence reduces the conjecture to classical half-interval discrepancy (Kesten, 1966); gap classification and the application to every parameter are candidate contributions. Classified prior-related; priority unconfirmed.
+
+## Murthy–Srikanth greedy composite gaps (A084759, 2003 entry) — 2026-11-28
+
+[Source audit](conjectures/murthy-srikanth-composite-gaps/SOURCES.md). Primary indexed statement and initial terms checked; least missing gap forces eventual parity rigidity, then bounded distinct gaps or a composite value of a prime-valued quadratic. Complete candidate proof for every finite forbidden set and composite starting point, with quadratic growth bounds. No exact earlier proof located in bounded searches; comment date and priority unconfirmed. Classified candidate-date-unverified. Prime and squarefree variants remain outside scope.

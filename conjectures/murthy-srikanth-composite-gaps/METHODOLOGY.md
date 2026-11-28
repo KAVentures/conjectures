@@ -1,0 +1,3 @@
+# Methodology
+
+ChatGPT (GPT-6.2) developed the missing-gap and parity proof under human direction on 28 November 2026. During upload the original indexed OEIS statement and 54 published terms were checked. The proof was extended explicitly to finite initially forbidden sets, including the corresponding quadratic bound. The exact checker body was executed during upload. Tests provide finite corroboration only; the symbolic proof establishes completeness for every finite seed. No formal proof assistant or independent referee review. Human authorship and priority pending; combined repository CI is separate.

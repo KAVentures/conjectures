@@ -1,0 +1,1 @@
+PASS 54 published terms, 6000 exact greedy transitions, six seeds and eligible gaps through 100

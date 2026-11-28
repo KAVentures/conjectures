@@ -107,3 +107,7 @@ Run `node conjectures/zumkeller-prefix-code/verify.cjs`. Expected: `PASS exact p
 ## Cloitre quadratic floor iteration
 
 Run `node conjectures/cloitre-quadratic-floor-iteration/verify.cjs` or the combined verifier. Exact function body executed: `PASS 2000000 odd seeds, 10000 exact BigInt recurrence steps; all predicted gaps observed for z=1..20; first z=2 violation n=838, a(n)=3363, error=11; maxima 1:11,2:17,3:13,4:19,5:15,6:21,7:17,8:27,9:21,10:31,11:25,12:31,13:29,14:33,15:33,16:35,17:37,18:39,19:41,20:41`. The checker uses integer square roots and independent BigInt recurrence checks. Finite tests supplement the analytic proof; the combined wrapper and CI were not independently executed.
+
+## Murthy–Srikanth greedy composite gaps
+
+Run `node conjectures/murthy-srikanth-composite-gaps/verify.cjs`. Expected: `PASS 54 published terms, 6000 exact greedy transitions, six seeds and eligible gaps through 100`. Exact trial division and literal greedy search. Finite corroboration only; universal proof is analytic. Checker body executed during upload; combined CI not yet verified.
