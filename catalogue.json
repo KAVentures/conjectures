@@ -511,6 +511,28 @@
       "expected": "conjectures/van-der-sanden-true-already/expected.txt",
       "runtime": "node",
       "evidence_category": "conditional-source-interpretation"
+    },
+    {
+      "id": "van-der-sanden-digit-count",
+      "subject": "Van der Sanden digit-count conjecture (A102827, 2005 entry)",
+      "documented_year": 2005,
+      "date_evidence": "OEIS A102827 entry dated Feb 26 2005; conjecture-comment insertion date unverified",
+      "original_statement": "The literal minimum-positive-integer cumulative digit-count sequence never contains a multiple of its base",
+      "source": "https://oeis.org/A102827",
+      "credit": "Hugo van der Sanden; Eric Angelini (inspiration); R. J. Mathar (Maple implementation)",
+      "result": "Universal disproof for every base; first multiple b or 2b for b>=3 by index b^3-2b^2+2b; decimal a(332)=20",
+      "mathematical_status": "complete_candidate",
+      "open_status": "comment_date_unverified",
+      "priority": "unconfirmed",
+      "priority_note": "Current conjecture comment and decimal Maple code checked. Base-four published data conflict with literal rule; result limited to stated recurrence. No exact earlier disproof identified in bounded searches.",
+      "human_review": "pending",
+      "ai_assisted": true,
+      "formal_verification": false,
+      "path": "conjectures/van-der-sanden-digit-count",
+      "checker": "conjectures/van-der-sanden-digit-count/verify.cjs",
+      "expected": "conjectures/van-der-sanden-digit-count/expected.txt",
+      "runtime": "node",
+      "evidence_category": "candidate-date-unverified"
     }
   ],
   "audit_date": "2026-11-28",

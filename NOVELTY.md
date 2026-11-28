@@ -134,3 +134,7 @@ Existing package extended without duplication: exact prime-power equidistributio
 ## Van der Sanden True Already — 28 November 2026
 
 [Source audit](conjectures/van-der-sanden-true-already/SOURCES.md). Literal rule yields a universal disproof and polynomial counterexample bound, but published A102830 data disagree with that rule at index 22 and historical intent is unverified. A102827 dated 2005, comment date unverified. Classified conditional-source-interpretation and excluded from resolution/novelty counts. No priority claim.
+
+## Van der Sanden digit-count conjecture (A102827, 2005 entry) — 2026-11-28
+
+[Source audit](conjectures/van-der-sanden-digit-count/SOURCES.md). Complete candidate disproof in every base for the literal minimum-positive recurrence. Decimal Maple implementation supports this interpretation; the published base-four data conflict at index 22, and no claim is made about an increasing-only variant. Exact witnesses and a universal index bound. Entry date established, conjecture-comment insertion date and priority unconfirmed. Classified candidate-date-unverified.

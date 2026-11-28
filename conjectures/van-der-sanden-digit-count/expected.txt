@@ -1,0 +1,1 @@
+PASS bases 2..30, 71978 exact transitions, 72 published decimal terms; first multiples 2:4,2; 3:10,6; 4:22,8; 5:42,10; 6:72,12; 7:114,14; 8:170,16; 9:242,18; 10:332,20

@@ -2,7 +2,7 @@
 
 A research archive for non-Graffiti conjectures. Inspired by the structure and evidence policy of [Graffiti.pc](https://github.com/KAVentures/Graffiti.pc.c179), but kept separate.
 
-**23 research packages (including 2 conditional source-interpretation notes); zero independently certified first resolutions.** 2 packages have a checked 2026 primary-source open marker; 6 additional candidate packages have dated source statements, 5 are prior-related notes and 8 have unverified conjecture-comment dates. None is a peer-reviewed publication. These categories do not prove novelty or independently certify correctness.
+**24 research packages (including 2 conditional source-interpretation note); zero independently certified first resolutions.** 2 packages have a checked 2026 primary-source open marker; 6 additional candidate packages have dated source statements, 5 are prior-related notes and 9 have unverified conjecture-comment dates. None is a peer-reviewed publication. These categories do not prove novelty or independently certify correctness.
 
 [Status policy](STATUS.md) · [Novelty audit and intake log](NOVELTY.md) · [Reproduction guide](REPRODUCE.md) · [Subject index](conjectures/README.md) · [Machine-readable catalogue](catalogue.json)
 
@@ -31,6 +31,7 @@ A research archive for non-Graffiti conjectures. Inspired by the structure and e
 | [Cloitre quadratic floor iteration (A086844, 2003)](conjectures/cloitre-quadratic-floor-iteration/) | Disproof for every parameter; exact two-term membership test, logarithmic error and three-gap classification | candidate-prior-related | [Paper](conjectures/cloitre-quadratic-floor-iteration/paper/paper.md) · [Sources](conjectures/cloitre-quadratic-floor-iteration/SOURCES.md) |
 | [Murthy–Srikanth greedy composite gaps (A084759, 2003 entry)](conjectures/murthy-srikanth-composite-gaps/) | Completeness for arbitrary composite seed and finite forbidden sets; quadratic growth bounds | candidate-date-unverified | [Paper](conjectures/murthy-srikanth-composite-gaps/paper/paper.md) · [Sources](conjectures/murthy-srikanth-composite-gaps/SOURCES.md) |
 | [Van der Sanden True Already (A102827, 2005 entry)](conjectures/van-der-sanden-true-already/) | Literal positive-integer rule disproved in every base; O(b³) bound; original data conflict unresolved | conditional-source-interpretation | [Paper](conjectures/van-der-sanden-true-already/paper/paper.md) · [Sources](conjectures/van-der-sanden-true-already/SOURCES.md) |
+| [Van der Sanden digit-count conjecture (A102827, 2005 entry)](conjectures/van-der-sanden-digit-count/) | Universal disproof for literal recurrence; explicit index bound | candidate-date-unverified | [Paper](conjectures/van-der-sanden-digit-count/paper/paper.md) · [Sources](conjectures/van-der-sanden-digit-count/SOURCES.md) |
 
 The conditional notes are excluded from conjecture-resolution and novelty counts.
 
@@ -48,4 +49,4 @@ Each package preserves the statement, full draft proof, source and credit audit,
 | Zarankiewicz finite slices | Earlier preprint and separate certificate repository; not the general conjecture | [Bibliographic index](historical/README.md) |
 
 
-Earlier works are excluded from the 23-package count and from any first-resolution claims.
+Earlier works are excluded from the 24-package count and from any first-resolution claims.
