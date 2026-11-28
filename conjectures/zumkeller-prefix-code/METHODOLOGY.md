@@ -1,0 +1,3 @@
+# Methodology
+
+ChatGPT (GPT-6.2) proposed the construction and quantitative argument under human direction on 28 November 2026. The upload preparation rechecked the source statement, the two proofs and the finite witnesses, and distinguished the older prime-factor-list prefix notion. The exact BigInt checker body was executed during upload. The script tests concrete existence witnesses only; universal theorems follow from the mathematical arguments in the paper. No formal proof assistant or independent referee review; human authorship and priority pending. The 11-, 12- and 16-prime examples are not proposed OEIS minimum values.

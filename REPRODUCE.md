@@ -99,3 +99,7 @@ The existing verifier now also executes exact local-period tests and decimal qua
 ## Goldberger–Neumann determinant inequality
 
 Run `node conjectures/goldberger-neumann-determinant/verify.cjs`. Expected: `PASS 6240 exact rational-family checks; 27 > 26; rank-two witness 28 > 26`. The checker uses exact integer-scaled determinants and minor sums. The symbolic proof handles all real parameters; no formal certification. Checker body executed during upload; combined CI not yet verified.
+
+## Zumkeller divisor prefix codes
+
+Run `node conjectures/zumkeller-prefix-code/verify.cjs`. Expected: `PASS exact prime and binary prefix checks for 2047, 4095, 65535 divisors (n=11,12,16)`. Exact trial division and exhaustive BigInt divisor enumeration; lexicographic adjacency suffices for prefix checking. The two universal theorems rely on the analytic proof, not finite computation. Checker body executed during upload; combined CI not yet verified.

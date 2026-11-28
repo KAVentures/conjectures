@@ -1,0 +1,1 @@
+PASS exact prime and binary prefix checks for 2047, 4095, 65535 divisors (n=11,12,16)

@@ -419,6 +419,28 @@
       "expected": "conjectures/goldberger-neumann-determinant/expected.txt",
       "runtime": "node",
       "evidence_category": "candidate"
+    },
+    {
+      "id": "zumkeller-prefix-code",
+      "subject": "Zumkeller divisor prefix-code conjecture (A090335, 2003 entry)",
+      "documented_year": 2003,
+      "date_evidence": "OEIS A090335 entry dated Nov 26 2003; conjecture comment insertion date unverified",
+      "original_statement": "For every n, some integer with exactly n distinct prime factors has prefix-free binary representations of all divisors greater than 1",
+      "source": "https://oeis.org/A090335",
+      "credit": "Reinhard Zumkeller and OEIS contributors; classical PNT and Stirling formula",
+      "result": "Universal existence and infinitely many witnesses in every base with prescribed prime exponents; log minimal witness between n log n-O(n) and 3n log n+2n log log n+O_b(n)",
+      "mathematical_status": "complete_candidate",
+      "open_status": "comment_date_unverified",
+      "priority": "unconfirmed",
+      "priority_note": "No exact earlier proof found in bounded searches; 2000 chapter on prime-factor-list prefixes uses a distinct notion. Comment date unverified.",
+      "human_review": "pending",
+      "ai_assisted": true,
+      "formal_verification": false,
+      "path": "conjectures/zumkeller-prefix-code",
+      "checker": "conjectures/zumkeller-prefix-code/verify.cjs",
+      "expected": "conjectures/zumkeller-prefix-code/expected.txt",
+      "runtime": "node",
+      "evidence_category": "candidate-date-unverified"
     }
   ],
   "audit_date": "2026-11-28",

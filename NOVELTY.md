@@ -118,3 +118,7 @@ Existing package extended without duplication: exact prime-power equidistributio
 ## Goldberger–Neumann determinant inequality (2004) — 2026-11-28
 
 [Source audit](conjectures/goldberger-neumann-determinant/SOURCES.md). Primary printed equations and coefficient convention checked; exact nonsingular 3x3 counterexample refutes (1.11), (1.6) and the determinant assertion of Theorem 1.9. A rank-two witness identifies the omitted coefficient in Lemma 1.4. No prior exact correction located in bounded searches; current open status and priority unconfirmed. The 2009 weaker result is credited and (1.12) is not resolved here.
+
+## Zumkeller divisor prefix codes (A090335, 2003 entry) — 2026-11-28
+
+[Source audit](conjectures/zumkeller-prefix-code/SOURCES.md). Complete candidate proof of existence in every base and with prescribed prime exponents; quantitative least-witness logarithmic bounds. Exact witness checks through 65,535 divisors. Older work on ordered-prime-factor prefixes uses a distinct definition. The 2003 entry date is established but conjecture-comment date is unverified. No earlier exact proof located in bounded searches; priority unconfirmed. Classified candidate-date-unverified.
