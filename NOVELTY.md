@@ -182,3 +182,7 @@ Complete candidate proof with exact finite base and exponential lower bound. The
 ## Murthy–Srikanth palindromic multiples (A084013/A084015, 2003 entries)
 
 Complete candidate proof with exact finite base and exponential multiplicity. Indexed full OEIS entries rechecked 2026-11-28. Robert Israel's 2025 fixed-outer-digit construction and previous sequence data credited. Conjecture-comment dates, current open status and priority unconfirmed. [Source audit](conjectures/murthy-srikanth-palindromic-multiples/SOURCES.md).
+
+## Murthy–Srikanth palindromic digit-sum divisibility (A084017, 2003 entry)
+
+Complete candidate proof with exact finite base, distinct from the unconstrained palindrome problem. Indexed full OEIS entry rechecked 2026-11-28; direct access blocked. Alignment allowance corrected in archived proof. Comment date, open status, priority and independent review remain unconfirmed. [Source audit](conjectures/murthy-srikanth-palindrome-digit-sum/SOURCES.md).

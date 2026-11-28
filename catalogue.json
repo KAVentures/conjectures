@@ -756,6 +756,22 @@
       "expected": "conjectures/murthy-srikanth-palindromic-multiples/expected.txt",
       "runtime": "python3",
       "evidence_category": "candidate-date-unverified"
+    },
+    {
+      "id": "murthy-srikanth-palindrome-digit-sum",
+      "subject": "number theory / palindromes and digit sums",
+      "documented_year": 2003,
+      "result": "constructive_proof_with_exact_finite_base",
+      "mathematical_status": "complete_candidate",
+      "open_status": "indexed_conjecture_marker_checked_2026_comment_date_unverified",
+      "priority": "unconfirmed",
+      "human_review": "pending",
+      "ai_assisted": true,
+      "path": "conjectures/murthy-srikanth-palindrome-digit-sum",
+      "checker": "conjectures/murthy-srikanth-palindrome-digit-sum/verify.py",
+      "expected": "conjectures/murthy-srikanth-palindrome-digit-sum/expected.txt",
+      "runtime": "python3",
+      "evidence_category": "candidate-date-unverified"
     }
   ],
   "audit_date": "2026-11-28",

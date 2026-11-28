@@ -163,3 +163,7 @@ Run `node conjectures/murthy-digit-sum-multiplicity/verify.cjs` (standard librar
 ## Murthy–Srikanth palindromic multiples
 
 Run `python3 conjectures/murthy-srikanth-palindromic-multiples/verify.py` (standard library only, assertions enabled). The 23 required finite witnesses, 977 additional witnesses and 937 parameter checks were rerun successfully. Compare [expected output](conjectures/murthy-srikanth-palindromic-multiples/expected.txt). The finite base is required by the [proof](conjectures/murthy-srikanth-palindromic-multiples/paper/paper.md); existence for n>=24 and the exponential bound for n>=64 are analytic.
+
+## Murthy–Srikanth palindromic digit-sum divisibility
+
+Run `python3 conjectures/murthy-srikanth-palindrome-digit-sum/verify.py` (standard library only, assertions enabled). The 127 required exact finite witnesses and 873 supplemental constructive witnesses passed. Compare [expected output](conjectures/murthy-srikanth-palindrome-digit-sum/expected.txt). The [proof](conjectures/murthy-srikanth-palindrome-digit-sum/paper/paper.md) covers n>=128 analytically.
