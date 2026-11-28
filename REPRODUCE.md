@@ -143,3 +143,7 @@ Run `node conjectures/earls-palindromic-semiprimes/verify.cjs` or the combined v
 ## Mohar Laplacian-angle counterexample
 
 Run `python3 conjectures/mohar-laplacian-angle/verify.py` (standard library only, assertions enabled). The checker verifies two explicit rotation systems, exact integer spectral identities, nonisomorphism and 112 generated/replayed finite-CSP connectivity certificates. Compare stdout to [expected output](conjectures/mohar-laplacian-angle/expected.txt). The separate optional discovery script requires NumPy and NetworkX. See the [methodology](conjectures/mohar-laplacian-angle/METHODOLOGY.md) for what was executed.
+
+## Layman generalized greedy pairs
+
+Run `node conjectures/layman-greedy-pairs/verify.cjs` (no dependencies). It checks 255 distinct rational parameters and 2,550,000 generated pairs, using integer arithmetic, with certified square-root brackets for the weaker error bound. See [expected output](conjectures/layman-greedy-pairs/expected.txt) and the [proof](conjectures/layman-greedy-pairs/paper/paper.md).

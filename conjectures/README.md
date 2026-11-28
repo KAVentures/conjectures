@@ -32,5 +32,8 @@
 | [Stephan squarefree-kernel conjecture (A069187, 2004)](stephan-squarefree-kernel/) | Corrected original classification; arbitrary fixed-offset families and X^(1/4) counting asymptotics | candidate-prior-related | [Paper](stephan-squarefree-kernel/paper/paper.md) · [Sources](stephan-squarefree-kernel/SOURCES.md) |
 | [Earls palindromic semiprimes (A084189, 2003 entry)](earls-palindromic-semiprimes/) | Sharp minimum-digit bound (sole exception 9); exact restricted-digit classification; general-base obstruction | candidate-date-unverified | [Paper](earls-palindromic-semiprimes/paper/paper.md) · [Sources](earls-palindromic-semiprimes/SOURCES.md) |
 
-[Status policy](../STATUS.md) · [Novelty audit](../NOVELTY.md)
+
 | [Mohar's Laplacian-angle conjecture (2001)](mohar-laplacian-angle/) | Explicit nonisomorphic 10-vertex 3-connected planar pair with identical Laplacian eigenvalues and vertex angles | candidate-primary-open-marker | [Paper](mohar-laplacian-angle/paper/paper.md) · [Sources](mohar-laplacian-angle/SOURCES.md) |
+| [Layman's generalized greedy pairs (A072061, 2004)](layman-greedy-pairs/) | Limit proved for all positive real parameters; explicit uniform-in-index bounded error and O(1/n) convergence | candidate-prior-related | [Paper](layman-greedy-pairs/paper/paper.md) · [Sources](layman-greedy-pairs/SOURCES.md) |
+
+[Status policy](../STATUS.md) · [Novelty audit](../NOVELTY.md)

@@ -676,6 +676,22 @@
       "expected": "conjectures/mohar-laplacian-angle/expected.txt",
       "runtime": "python3",
       "evidence_category": "candidate-primary-open-marker"
+    },
+    {
+      "id": "layman-greedy-pairs",
+      "subject": "complementary sequences / greedy algorithms",
+      "documented_year": 2004,
+      "result": "proof_and_bounded_error",
+      "mathematical_status": "complete_candidate",
+      "open_status": "dated_indexed_statement_current_open_status_unconfirmed",
+      "priority": "unconfirmed",
+      "human_review": "pending",
+      "ai_assisted": true,
+      "path": "conjectures/layman-greedy-pairs",
+      "checker": "conjectures/layman-greedy-pairs/verify.cjs",
+      "expected": "conjectures/layman-greedy-pairs/expected.txt",
+      "runtime": "node",
+      "evidence_category": "candidate-prior-related"
     }
   ],
   "audit_date": "2026-11-28",

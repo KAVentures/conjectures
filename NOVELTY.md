@@ -162,3 +162,7 @@ Existing package extended without duplication: exact prime-power equidistributio
 ## Mohar Laplacian-angle conjecture (2001)
 
 Complete candidate counterexample; primary conjecture page retrieved 2026-11-28. Classical switching credited; exact earlier witness not located in bounded searches. Independent review and priority pending. [Source audit](conjectures/mohar-laplacian-angle/SOURCES.md).
+
+## Layman generalized greedy pairs (A072061, 2004)
+
+Complete direct bounded-error argument, classified prior-related: established complementary-sequence and greedy-permutation results may already imply the limit. Indexed dated statement retrieved; direct OEIS access blocked. Current open status, priority and independent review unconfirmed. [Source audit](conjectures/layman-greedy-pairs/SOURCES.md).
