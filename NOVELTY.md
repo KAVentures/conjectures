@@ -106,3 +106,7 @@ The following supersedes earlier intake descriptions for Turau and Tang–Liu–
 ## Propper reverse-concatenation divisibility (2005) — 2026-11-28
 
 [Source audit](conjectures/propper-reverse-concatenation/SOURCES.md). Dated July 29 2005 conjecture confirmed in indexed OEIS text and wiki discussion. Candidate proof uses unit increments on selected digit blocks, and separate triangular-number lifting for exceptional primes. Alexander's prior formula credited. No earlier exact proof located in bounded searches; historical scan access incomplete. Classified candidate; priority unconfirmed.
+
+## Earls largest-digit synchronization (A096306, 2004 entry) — 2026-11-28
+
+[Source audit](conjectures/earls-largest-digit/SOURCES.md). The nine entrance offsets after a power-of-ten crossing synchronize at offset 101, giving a complete proof and meeting-value bound. Entry creation date is known; conjecture-comment date is unverified. No earlier identical proof identified in bounded searches. Classified candidate-date-unverified; priority unconfirmed.

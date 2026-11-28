@@ -1,0 +1,5 @@
+# Methodology
+
+The human requester directed the investigation of older non-Graffiti conjectures and authorized upload. ChatGPT GPT-6.2 generated the threshold synchronization proof in the preceding conversation and rechecked the finite paths and translation identity during archive preparation. The original conjecture and sequence data are credited to the OEIS contributors.
+
+For this package a fresh deterministic verifier was written and its JavaScript function body executed. The million-start check uses backward dynamic programming on the strictly increasing map, not a million separate full trajectory simulations. The 882 translated checks use exact BigInt arithmetic. The finite path certificate is part of the proof; all other computations are supplementary. The Node subprocess wrapper and full repository CI were not independently executed during upload. No formal proof assistant or independent human reviewer was used. Human authorship remains pending. Conjecture-comment date and publication priority are unconfirmed.

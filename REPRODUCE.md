@@ -87,3 +87,7 @@ Run `node conjectures/cloitre-prime-counting-limit/verify.cjs` or the combined v
 ## Propper reverse concatenation
 
 Run `node conjectures/propper-reverse-concatenation/verify.cjs` or the combined verifier. Function body executed: `PASS 1227 decimal primes below 10000; largest first witness k=70149 for p=8893; 300 coprime base/prime-power combinations with 900 distinct witnesses; 60 noncoprime combinations; 4500 literal concatenation comparisons`. The analytical proof establishes the infinite result independently of finite searches.
+
+## Earls largest-digit synchronization
+
+Run `node conjectures/earls-largest-digit/verify.cjs` or the combined verifier. Function body executed: `PASS 9 entrance states; max 19 iterations; 41 certificate edges; 882 translated entrance checks; 999999 starting values by backward dynamic programming`. The million-start check uses backward dynamic programming. The finite paths and translation identity prove the universal theorem.

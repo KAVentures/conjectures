@@ -19,5 +19,6 @@
 | [Cloitre polynomial-form divisor mean conjectures (2002 entries)](cloitre-polynomial-divisors/) | Both log-log mean conjectures disproved; convergent mean and limiting distribution for every fixed degree | candidate-date-unverified | [Paper](cloitre-polynomial-divisors/paper/paper.md) · [Sources](cloitre-polynomial-divisors/SOURCES.md) |
 | [Cloitre prime-counting limit (A072923, 2002 entry)](cloitre-prime-counting-limit/) | Exact linear limit, corrected numerical constant and uniform output distribution | candidate-date-unverified | [Paper](cloitre-prime-counting-limit/paper/paper.md) · [Sources](cloitre-prime-counting-limit/SOURCES.md) |
 | [Propper reverse-concatenation divisibility (2005)](propper-reverse-concatenation/) | Proof, infinitely many prime-power witnesses in arbitrary coprime bases, quadratic decimal bound | candidate | [Paper](propper-reverse-concatenation/paper/paper.md) · [Sources](propper-reverse-concatenation/SOURCES.md) |
+| [Earls largest-digit synchronization (A096306, 2004 entry)](earls-largest-digit/) | Universal synchronization at 10^d+101 and quantitative meeting bound | candidate-date-unverified | [Paper](earls-largest-digit/paper/paper.md) · [Sources](earls-largest-digit/SOURCES.md) |
 
 [Status policy](../STATUS.md) · [Novelty audit](../NOVELTY.md)

@@ -1,0 +1,1 @@
+PASS 9 entrance states; max 19 iterations; 41 certificate edges; 882 translated entrance checks; 999999 starting values by backward dynamic programming

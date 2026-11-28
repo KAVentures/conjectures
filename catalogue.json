@@ -375,6 +375,28 @@
       "expected": "conjectures/propper-reverse-concatenation/expected.txt",
       "runtime": "node",
       "evidence_category": "candidate"
+    },
+    {
+      "id": "earls-largest-digit",
+      "subject": "Earls largest-digit synchronization (A096306, 2004 entry)",
+      "documented_year": 2004,
+      "date_evidence": "OEIS A096306 entry dated June 26 2004; conjecture comment date not verified",
+      "original_statement": "Every positive starting value eventually joins the A045844 trajectory under addition of the largest decimal digit",
+      "source": "https://oeis.org/A096306",
+      "credit": "Jason Earls (conjecture); OEIS A045844 and A096306 contributors",
+      "result": "Universal synchronization at 10^d+101 for d>=3; explicit meeting-value bound",
+      "mathematical_status": "complete_candidate",
+      "open_status": "comment_date_unverified",
+      "priority": "unconfirmed",
+      "priority_note": "No earlier identical proof identified in bounded searches; comment age not established.",
+      "human_review": "pending",
+      "ai_assisted": true,
+      "formal_verification": false,
+      "path": "conjectures/earls-largest-digit",
+      "checker": "conjectures/earls-largest-digit/verify.cjs",
+      "expected": "conjectures/earls-largest-digit/expected.txt",
+      "runtime": "node",
+      "evidence_category": "candidate-date-unverified"
     }
   ],
   "audit_date": "2026-11-27",

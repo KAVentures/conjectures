@@ -1,0 +1,7 @@
+# Source and priority audit — 28 November 2026
+
+- [OEIS A096306](https://oeis.org/A096306), Jason Earls, entry dated June 26, 2004. The indexed September 2026 version retrieved in the preceding investigation records the conjecture that iteration of the largest-digit addition from arbitrary positive starting values eventually joins A045844. The date of the entry does not establish the date of the conjecture comment. Full revision history was not obtained; the conjecture-comment age is unverified.
+- [OEIS A045844](https://oeis.org/A045844), trajectory from 1 under addition of the largest decimal digit. Credits and existing sequence data are retained at the OEIS entry.
+- The digit-padding identity, bounded-step threshold argument and finite paths are given explicitly in the manuscript. No prior mathematical machinery beyond elementary integer arithmetic is needed.
+
+The preceding investigation searched for the conjecture by OEIS identifier, author and largest-digit iteration terminology and did not locate an earlier identical proof in the material returned. This is a bounded public-index search, not an exhaustive audit of OEIS revisions, recreational-mathematics literature, unpublished material or specialist databases. The elementary synchronization phenomenon may have been noticed independently; no first-discovery claim is warranted. Classified candidate-date-unverified. The proof does not address the separate problem of precise growth of the trajectory or optimal synchronization points.
